@@ -57,6 +57,10 @@ param(
     [switch]$NoHttp80,
     [Parameter(Position = -1)]
     [string]$PortalHost = 'access.rt.ru',
+    [Parameter(Position = -1)]
+    [string]$Control = 'gosuslugi.ru',
+    [Parameter(Position = -1)]
+    [switch]$NoControl,
 
     [Parameter(Position = -1)]
     [string]$Out = '',
@@ -217,9 +221,19 @@ function Remove-TempFolder {
 }
 
 function Add-PinnedRoutes {
-    param([int]$Index, [string]$Gateway, [string]$TargetsFile)
+    param([int]$Index, [string]$Gateway, [string]$TargetsFile, [string[]]$ExtraNames = @())
     if (-not (Test-Admin)) { Fail "-PinRoutes требует права администратора" }
     $ips = New-Object 'System.Collections.Generic.HashSet[string]'([StringComparer]::Ordinal)
+    # ExtraNames — контрольный домен: без маршрута он не откроется, если модем
+    # убран из маршрутов хоста (net-guard fix).
+    foreach ($name in @($ExtraNames | Where-Object { $_ })) {
+        try {
+            $answers = Resolve-DnsName -Name $name -Type A -Server $Gateway -ErrorAction SilentlyContinue
+            foreach ($a in @($answers)) {
+                if ($a.Type -eq 'A' -and $a.IPAddress) { [void]$ips.Add([string]$a.IPAddress) }
+            }
+        } catch { }
+    }
     foreach ($line in [IO.File]::ReadAllLines($TargetsFile, [Text.Encoding]::UTF8)) {
         $parts = $line -split "`t"
         if ($parts.Count -lt 3) { continue }
@@ -357,6 +371,26 @@ function Invoke-Doctor {
     $alive = Test-TcpPort -HostName $gw -Port 80 -Milliseconds 1200
     Write-Output "шлюз :80     $(if ($alive) { 'отвечает' } else { 'не отвечает (ICMP/TCP:80)' })"
 
+    if ($NoControl) {
+        Write-Output "контроль:    отключён (-NoControl)"
+    } else {
+        $oldEap = $ErrorActionPreference
+        $ErrorActionPreference = 'Continue'
+        $ctlOut = @(& $Python $PROBE_PY --control-only --control $Control --resolver $gw `
+            --interface-ip $addr.IPAddress --timeout "$Timeout" `
+            --dns-timeout "$DnsTimeout" 2>&1 | ForEach-Object { "$_" })
+        $ctlExit = $LASTEXITCODE
+        $ErrorActionPreference = $oldEap
+        if ($ctlExit -eq 0) {
+            Write-Output "контроль:    $Control открывается через интерфейс (хорошо)"
+        } elseif ($ctlExit -eq 3) {
+            Write-Output "контроль:    $Control НЕ открывается через интерфейс — прогон дал бы ложные blocked_*"
+            $ctlOut | Where-Object { $_ -match '^ошибка:' } | ForEach-Object { Write-Output "             $_" }
+        } else {
+            Write-Output "контроль:    не проверен (probe.py, код $ctlExit)"
+        }
+    }
+
     $routes = @(Get-NetRoute -DestinationPrefix '0.0.0.0/0' -ErrorAction SilentlyContinue |
         Where-Object {
             $_.NextHop -notin @('0.0.0.0', '::') -and
@@ -426,7 +460,10 @@ function Invoke-Check {
         if (-not $SourceIP) { $SourceIP = $addr.IPAddress }
         Write-Info "интерфейс: $($ad.Alias) (Index $($ad.Index)), шлюз $Gateway, источник $SourceIP"
 
-        if ($PinRoutes) { Add-PinnedRoutes -Index $ad.Index -Gateway $Gateway -TargetsFile $inputFile }
+        $controlName = if ($NoControl) { '' } else { $Control }
+        if ($PinRoutes) {
+            Add-PinnedRoutes -Index $ad.Index -Gateway $Gateway -TargetsFile $inputFile -ExtraNames @($controlName)
+        }
 
         $pyArgs = @(
             $PROBE_PY, '--input', $inputFile, '--kind', $Kind,
@@ -439,12 +476,19 @@ function Invoke-Check {
         if ($NoSecondPass) { $pyArgs += '--no-second-pass' }
         if ($FirstIp) { $pyArgs += '--first-ip' }
         if ($NoHttp80) { $pyArgs += '--no-http80' }
+        # Пустую строку PowerShell 5.1 нативной программе не передаёт —
+        # поэтому отключение отдельным флагом, а не --control ''.
+        if ($controlName) { $pyArgs += @('--control', $controlName) } else { $pyArgs += '--no-control' }
 
         $oldEap = $ErrorActionPreference
         $ErrorActionPreference = 'Continue'
         & $Python @pyArgs
         $rc = $LASTEXITCODE
         $ErrorActionPreference = $oldEap
+
+        if ($rc -eq 3) {
+            Fail "прогон не запускался: контрольный домен $controlName не открылся через $($ad.Alias). Другой домен: -Control NAME, без проверки: -NoControl"
+        }
 
         if (-not (Test-Path $resultFile)) { Fail "результат не создан (код $rc)" }
         $rows = @(Get-Rows $resultFile)

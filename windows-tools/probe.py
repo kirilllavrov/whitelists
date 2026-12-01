@@ -462,6 +462,48 @@ def diagnose(name, kind, prev, ips, args):
                 ips=prev["ips"], reason=prev["reason"], ms=ms())
 
 
+CONTROL_FAILED = 3
+
+
+def control_check(args, attempts=3):
+    """Контрольный домен из белого списка должен открыться через интерфейс.
+
+    Если канал не пропускает трафик (раздача отбрасывает ответы, у интерфейса
+    модема нет маршрута, пропала сеть), каждая цель получит blocked_* —
+    прогон выглядит правдоподобно, но врёт.
+    DNS при этом может работать: на него часто отвечает сам модем/телефон.
+    """
+    interface_ip = getattr(args, "interface_ip", "")
+    name = args.control
+    what = "контрольный домен %s" % name
+    status, detail = "error", ""
+    for i in range(attempts):
+        if i:
+            time.sleep(2)
+        rcode, raw = resolve_a(name, args.resolver, args.dns_timeout, interface_ip)
+        ips = [x for x in raw if not any(x.startswith(p) for p in SINK_PREFIXES)
+               and x not in SINK_EXACT]
+        if not ips:
+            status = "blocked_dns" if raw else "dns_error"
+            detail = "DNS %s у %s" % ("заглушка" if raw else (rcode or "timeout"),
+                                       args.resolver)
+            continue
+        allowed, _, last = tls_round(name, ips, args, stop_on_allow=True, sni=name)
+        if allowed:
+            ip, st, _ = allowed[0]
+            print("== %s: %s (%s)" % (what, st, ip), file=sys.stderr, flush=True)
+            return True
+        status, detail = last[0], "%s: %s" % (last[1], last[2])
+    print("ошибка: %s недоступен через интерфейс %s: %s (%s), попыток: %d.\n"
+          "Канал не пропускает трафик — прогон дал бы ложные blocked_* по всем целям.\n"
+          "Проверьте модем/раздачу и маршрут через интерфейс; если этот домен\n"
+          "не входит в белый список оператора, задайте другой (--control) или\n"
+          "отключите проверку (--no-control)."
+          % (what, interface_ip or "по умолчанию", status, detail, attempts),
+          file=sys.stderr, flush=True)
+    return False
+
+
 def expand_targets(lines, kind, max_cidr):
     """Строка входа: «значение» или «источник<TAB>значение»."""
     out = []
@@ -515,7 +557,7 @@ def expand_targets(lines, kind, max_cidr):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input", required=True)
+    ap.add_argument("--input", default="")
     ap.add_argument("--kind", choices=["auto", "domains", "ips"], default="auto")
     ap.add_argument("--resolver", default="192.168.8.1")
     ap.add_argument("--interface-ip", default="",
@@ -537,6 +579,12 @@ def main():
     ap.add_argument("--portal-host", default="access.rt.ru")
     ap.add_argument("--out", default="")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--control", default="gosuslugi.ru",
+                    help="домен из белого списка: до прогона он должен открыться "
+                         "через интерфейс, иначе прогон не запускается")
+    ap.add_argument("--no-control", dest="control", action="store_const", const="")
+    ap.add_argument("--control-only", action="store_true",
+                    help="только проверить контрольный домен (для doctor)")
     args = ap.parse_args()
 
     if args.resolver and not is_ipv4(args.resolver):
@@ -544,6 +592,15 @@ def main():
         return 2
     if args.interface_ip and not is_ipv4(args.interface_ip):
         print("--interface-ip должен быть IPv4-адресом", file=sys.stderr)
+        return 2
+
+    if args.control_only:
+        if not args.control:
+            print("--control-only без контрольного домена", file=sys.stderr)
+            return 2
+        return 0 if control_check(args) else CONTROL_FAILED
+    if not args.input:
+        print("нужен --input", file=sys.stderr)
         return 2
 
     with open(args.input, encoding="utf-8") as f:
@@ -565,6 +622,9 @@ def main():
             sum(1 for _, k, _ in targets if k == "domain"),
             sum(1 for _, k, _ in targets if k == "ip")), file=sys.stderr)
         return 0
+
+    if args.control and not control_check(args):
+        return CONTROL_FAILED
 
     state = []
     interrupted = False
