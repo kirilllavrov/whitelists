@@ -426,7 +426,20 @@ function Invoke-Check {
         if (-not $SourceIP) { $SourceIP = $addr.IPAddress }
         Write-Info "интерфейс: $($ad.Alias) (Index $($ad.Index)), шлюз $Gateway, источник $SourceIP"
 
-        if ($PinRoutes) { Add-PinnedRoutes -Index $ad.Index -Gateway $Gateway -TargetsFile $inputFile }
+        if ($PinRoutes) {
+            # input.txt — сырые строки «источник<TAB>строка» (комментарии, URL,
+            # CIDR). Add-PinnedRoutes ждёт разобранные «источник<TAB>тип<TAB>имя» —
+            # их даёт probe.py --dry-run, тем же разбором, что и сам прогон.
+            $targetsFile = Join-Path $tmp 'targets.tsv'
+            $oldEap = $ErrorActionPreference
+            $ErrorActionPreference = 'Continue'
+            & $Python $PROBE_PY --input $inputFile --kind $Kind --max-cidr "$MaxCidr" `
+                --dry-run --out $targetsFile
+            $dryRc = $LASTEXITCODE
+            $ErrorActionPreference = $oldEap
+            if ($dryRc -ne 0) { Fail "не удалось разобрать входные данные для -PinRoutes (код $dryRc)" }
+            Add-PinnedRoutes -Index $ad.Index -Gateway $Gateway -TargetsFile $targetsFile
+        }
 
         $pyArgs = @(
             $PROBE_PY, '--input', $inputFile, '--kind', $Kind,
