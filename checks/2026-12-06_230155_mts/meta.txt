@@ -1,0 +1,7 @@
+start:    2026-12-06 23:01:55 +0300
+operator: mts (getprop: 25001,25001)
+resolver: 217.74.244.1
+device:   2306EPN60G, Android 16
+code:     54affa2 field/termux
+options:  
+end:      2026-12-07 05:38:14 +0300 rc=0

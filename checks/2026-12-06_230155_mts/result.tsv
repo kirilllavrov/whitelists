@@ -1,0 +1,1474 @@
+input	kind	status	checked_ip	all_ips	reason	ms	source	allowed_ips
+cbr.ru	domain	allow	185.178.208.7	185.178.208.7		437	category-bank-ru	185.178.208.7
+bilet.nspk.ru	domain	allow	185.170.3.61	185.170.3.61		330	category-bank-ru	185.170.3.61
+nspk.ru	domain	allow	194.190.0.23	194.190.0.23		943	category-bank-ru	194.190.0.23
+alfabank.ru	domain	allow	217.12.104.100	217.12.104.100		526	category-bank-ru	217.12.104.100
+alfabank.st	domain	allow	217.12.104.100	217.12.104.100		374	category-bank-ru	217.12.104.100
+alfa.me	domain	allow	217.12.104.100	217.12.104.100		337	category-bank-ru	217.12.104.100
+alfaonline.org	domain	allow	217.12.98.136	217.12.98.136		462	category-bank-ru	217.12.98.136
+alfabank.gcdn.co	domain	blocked_timeout	45.80.213.62	45.80.213.62	tcp connect timeout; попыток: 2	64234	category-bank-ru	
+a-inv.ru	domain	blocked_timeout	195.24.68.10	195.24.68.10	tcp connect timeout; попыток: 2	64295	category-bank-ru	
+alfacapital.ru	domain	blocked_timeout	178.248.235.98	178.248.235.98	tcp connect timeout; попыток: 2	64237	category-bank-ru	
+alfadirect.ru	domain	allow	217.12.96.64	217.12.96.64		467	category-bank-ru	217.12.96.64
+alfaportal.ru	domain	allow	217.12.101.16	217.12.101.16		380	category-bank-ru	217.12.101.16
+goinvest.ru	domain	blocked_timeout	81.161.99.159	81.161.99.159	tcp connect timeout; попыток: 2	64280	category-bank-ru	
+forabank.ru	domain	allow	185.71.64.140	185.71.64.140		351	category-bank-ru	185.71.64.140
+gazprombank.investments	domain	blocked_timeout	178.248.234.156	178.248.234.156	tcp connect timeout; попыток: 2	64554	category-bank-ru	
+gazprombank.ru	domain	allow	82.202.190.240	82.202.190.240		431	category-bank-ru	82.202.190.240
+gpb.ru	domain	allow	82.202.190.99	82.202.190.99		444	category-bank-ru	82.202.190.99
+dbo-dengi.online	domain	allow	185.163.159.218	185.163.159.218		506	category-bank-ru	185.163.159.218
+mtsdengi.ru	domain	allow	185.163.159.154	185.163.159.154		374	category-bank-ru	185.163.159.154
+psb-ocenka.ru	domain	allow	81.163.22.182	81.163.22.182		409	category-bank-ru	81.163.22.182
+psbank.ru	domain	error	193.200.10.123	193.200.10.123	[Errno 103] Software caused connection abort; попыток: 2	52970	category-bank-ru	
+bankline.ru	domain	blocked_timeout	178.130.128.28	178.130.128.28	tcp connect timeout; попыток: 2	18018	category-bank-ru	
+rosbank.ru	domain	blocked_timeout	178.130.129.27	178.130.129.27	tcp connect timeout; попыток: 2	65615	category-bank-ru	
+abr.ru	domain	blocked_timeout	194.226.55.16	194.226.55.16	tcp connect timeout; попыток: 2	64250	category-bank-ru	
+raiffeisen.ru	domain	blocked_timeout	193.28.44.8	193.28.44.8	tcp connect timeout; попыток: 2	64225	category-bank-ru	
+rshb.ru	domain	allow	194.190.12.47	194.190.12.47		425	category-bank-ru	194.190.12.47
+ads.sber.ru	domain	allow	185.163.159.102	185.163.159.102		458	category-bank-ru	185.163.159.102
+clickstream.sberbank.ru	domain	blocked_timeout	84.252.151.172	84.252.151.172	tcp connect timeout; попыток: 2	64251	category-bank-ru	
+sber.ru	domain	allow	84.252.149.198	84.252.149.198		352	category-bank-ru	84.252.149.198
+sberbank.com	domain	allow	84.252.149.206	84.252.149.206		460	category-bank-ru	84.252.149.206
+sberbank.ru	domain	allow	84.252.149.206	84.252.149.206		382	category-bank-ru	84.252.149.206
+sbrf.ru	domain	allow	84.252.149.206	84.252.149.206		1146	category-bank-ru	84.252.149.206
+visor.sberbank.ru	domain	blocked_timeout	84.252.151.171	84.252.151.171	tcp connect timeout; попыток: 2	64203	category-bank-ru	
+4c.ru	domain	allow	178.130.128.40	178.130.128.40		408	category-bank-ru	178.130.128.40
+cdn-tinkoff.ru	domain	allow	193.17.93.194	193.17.93.194		352	category-bank-ru	193.17.93.194
+education.tbank.ru	domain	blocked_timeout	178.130.129.247	178.130.129.247	tcp connect timeout; попыток: 2	64297	category-bank-ru	
+my-tbank.ru	domain	blocked_timeout	178.130.129.101	178.130.129.101	tcp connect timeout; попыток: 2	64384	category-bank-ru	
+t-bank-app.ru	domain	allow	193.17.93.93	193.17.93.93		386	category-bank-ru	193.17.93.93
+t-bank-app.su	domain	allow_tls	193.17.93.93	193.17.93.93	Failed to perform, curl: (35) TLS connect error: error:10000438:SSL routines:OPENSSL_inter	225	category-bank-ru	193.17.93.93
+tbank-online.com	domain	allow	178.130.128.27	178.130.128.27		377	category-bank-ru	178.130.128.27
+tbank.ru	domain	blocked_timeout	132.243.177.54	132.243.177.54	tcp connect timeout; попыток: 2	64244	category-bank-ru	
+tcsbank.ru	domain	allow	178.130.128.27	178.130.128.27		347	category-bank-ru	178.130.128.27
+tinkoff.ru	domain	allow	178.130.128.27	178.130.128.27		361	category-bank-ru	178.130.128.27
+tmiaf.ru	domain	allow	178.130.128.39	178.130.128.39		391	category-bank-ru	178.130.128.39
+xn----8sbkfzespdwig.xn--p1ai	domain	blocked_timeout	5.35.16.82	5.35.16.82	tcp connect timeout; попыток: 2	64513	category-bank-ru	
+xn----8sbwjbxyd.xn--p1ai	domain	blocked_timeout	178.130.128.54	178.130.128.54	tcp connect timeout; попыток: 2	64264	category-bank-ru	
+tochka.com	domain	allow	91.206.127.19	91.206.127.19		668	category-bank-ru	91.206.127.19
+vtb.ru	domain	allow	195.242.82.13	195.242.82.13 195.242.83.13		2628	category-bank-ru	195.242.82.13 195.242.83.13
+www.vtb.ru	domain	allow	195.242.83.13	195.242.83.13		2608	category-bank-ru	195.242.83.13
+online.vtb.ru	domain	allow	185.179.144.43	185.179.144.43		2093	category-bank-ru	185.179.144.43
+m.vtb.ru	domain	allow	178.170.195.49	178.170.195.49 46.243.172.235		11914	category-bank-ru	178.170.195.49
+mos.transport.vtb.ru	domain	allow	91.198.98.140	91.198.98.140		609	category-bank-ru	91.198.98.140
+vtb-grants.fut.ru	domain	allow	185.129.100.112	185.129.100.112		470	category-bank-ru	185.129.100.112
+vtb.com	domain	allow	195.242.82.14	195.242.82.14 195.242.83.14		895	category-bank-ru	195.242.82.14 195.242.83.14
+xn--90ab2c.xn--p1ai	domain	allow	195.242.82.13	195.242.82.13 195.242.83.13		971	category-bank-ru	195.242.82.13 195.242.83.13
+bspb.ru	domain	blocked_timeout	217.195.86.165	213.172.3.49 217.195.86.165	tcp connect timeout; попыток: 2	128372	category-bank-ru	
+domrfbank.ru	domain	blocked_timeout	91.232.6.132	91.232.6.132	tcp connect timeout; попыток: 2	64219	category-bank-ru	
+uralsib.ru	domain	allow	185.71.67.109	185.71.67.109		540	category-bank-ru	185.71.67.109
+mkb.ru	domain	blocked_timeout	93.92.113.12	93.92.113.12	tcp connect timeout; попыток: 2	64284	category-bank-ru	
+halvacard.ru	domain	blocked_timeout	185.65.150.163	185.65.150.163	tcp connect timeout; попыток: 2	64230	category-bank-ru	
+home.bank	domain	blocked_timeout	185.65.151.31	185.65.151.31	tcp connect timeout; попыток: 2	64492	category-bank-ru	
+sovcombank.ru	domain	allow	178.248.233.80	178.248.233.80		355	category-bank-ru	178.248.233.80
+akbars.ru	domain	blocked_timeout	217.198.15.72	217.198.15.72	tcp connect timeout; попыток: 2	64311	category-bank-ru	
+otpbank.ru	domain	allow	91.221.165.177	91.221.165.177		384	category-bank-ru	91.221.165.177
+homecredit.ru	domain	allow	178.248.233.80	178.248.233.80		384	category-bank-ru	178.248.233.80
+bm-bank.ru	domain	allow	178.248.232.192	178.248.232.192		367	category-bank-ru	178.248.232.192
+qiwi.com	domain	blocked_timeout	91.232.230.50	91.232.230.126 91.232.230.139 91.232.230.50	tcp connect timeout; попыток: 2	184601	category-bank-ru	
+databank.ru	domain	allow	31.31.198.144	31.31.198.144		2961	category-bank-ru	31.31.198.144
+kbb.ru	domain	allow	185.65.148.128	185.65.148.128		2545	category-bank-ru	185.65.148.128
+lanta.ru	domain	allow	185.71.67.174	185.71.67.174		2269	category-bank-ru	185.71.67.174
+modulbank.ru	domain	allow	185.169.155.187	185.169.155.187		2205	category-bank-ru	185.169.155.187
+mtsbank.ru	domain	allow	185.163.159.137	185.163.159.137		2173	category-bank-ru	185.163.159.137
+pochtabank.ru	domain	allow	195.242.82.14	195.242.82.14 195.242.83.14		2764	category-bank-ru	195.242.82.14 195.242.83.14
+absolutbank.ru	domain	allow	194.190.0.220	194.190.0.220		2952	category-bank-ru	194.190.0.220
+atb.su	domain	allow	178.248.232.151	178.248.232.151		11360	category-bank-ru	178.248.232.151
+autofinancebank.ru	domain	allow	185.71.67.102	185.71.67.102		471	category-bank-ru	185.71.67.102
+avangard.ru	domain	allow	193.222.109.106	193.222.109.106		587	category-bank-ru	193.222.109.106
+bancaintesa.ru	domain	allow	82.202.189.164	82.202.189.164		652	category-bank-ru	82.202.189.164
+bank-hlynov.ru	domain	allow	217.16.29.145	217.16.29.145 89.208.222.63		8646	category-bank-ru	217.16.29.145
+bankofkazan.ru	domain	allow	82.202.191.2	82.202.191.2		516	category-bank-ru	82.202.191.2
+bcs-bank.ru	domain	allow	91.206.127.208	91.206.127.208		580	category-bank-ru	91.206.127.208
+boc.ru	domain	allow	185.71.67.86	185.71.67.86		471	category-bank-ru	185.71.67.86
+centrinvest.ru	domain	allow	45.155.92.19	45.155.92.19		367	category-bank-ru	45.155.92.19
+creditural.ru	domain	allow	185.71.64.128	185.71.64.128		969	category-bank-ru	185.71.64.128
+derzhava.ru	domain	allow	91.215.42.60	91.215.42.60		1801	category-bank-ru	91.215.42.60
+efbank.ru	domain	allow	185.71.67.96	185.71.67.96		785	category-bank-ru	185.71.67.96
+evrofinance.ru	domain	allow	185.71.64.174	185.71.64.174		787	category-bank-ru	185.71.64.174
+eximbank.ru	domain	allow	82.202.190.107	82.202.190.107		488	category-bank-ru	82.202.190.107
+expobank.ru	domain	allow	185.71.67.65	185.71.67.65		401	category-bank-ru	185.71.67.65
+finambank.ru	domain	allow	185.169.155.231	185.169.155.231		460	category-bank-ru	185.169.155.231
+genbank.ru	domain	allow	178.248.236.139	178.248.236.139		408	category-bank-ru	178.248.236.139
+ingobank.ru	domain	allow	185.71.67.240	185.71.67.240		1137	category-bank-ru	185.71.67.240
+kamkombank.ru	domain	allow	91.215.42.8	91.215.42.8		413	category-bank-ru	91.215.42.8
+koshelev-bank.ru	domain	allow	188.225.19.29	188.225.19.29		525	category-bank-ru	188.225.19.29
+kremlinbank.ru	domain	allow	91.215.42.238	91.215.42.238		545	category-bank-ru	91.215.42.238
+mcbank.ru	domain	allow	185.71.64.167	185.71.64.167		427	category-bank-ru	185.71.64.167
+nico-bank.ru	domain	allow	91.215.42.53	91.215.42.53		1378	category-bank-ru	91.215.42.53
+norvikbank.ru	domain	allow	95.181.181.57	95.181.181.57		442	category-bank-ru	95.181.181.57
+okbank.ru	domain	allow	185.71.64.153	185.71.64.153		926	category-bank-ru	185.71.64.153
+primbank.ru	domain	allow	212.164.140.100	212.164.140.100 212.164.140.110		2681	category-bank-ru	212.164.140.100 212.164.140.110
+priovtb.com	domain	allow	91.215.42.85	91.215.42.85		705	category-bank-ru	91.215.42.85
+pvubank.com	domain	allow	185.215.4.66	185.215.4.66		450	category-bank-ru	185.215.4.66
+rncb.ru	domain	allow	195.242.82.13	195.242.82.13 195.242.83.13		738	category-bank-ru	195.242.82.13 195.242.83.13
+rsb.ru	domain	allow	185.71.67.233	185.71.67.233		577	category-bank-ru	185.71.67.233
+smbfin.ru	domain	allow	87.226.155.72	87.226.155.72		472	category-bank-ru	87.226.155.72
+socium-bank.ru	domain	allow	31.31.198.149	31.31.198.149		498	category-bank-ru	31.31.198.149
+spvb.ru	domain	allow	91.215.41.30	91.215.41.30		861	category-bank-ru	91.215.41.30
+tagbank.ru	domain	allow	31.31.196.77	31.31.196.77		605	category-bank-ru	31.31.196.77
+tatsotsbank.ru	domain	allow	82.202.190.224	82.202.190.224		869	category-bank-ru	82.202.190.224
+tvoyodbo.online	domain	allow	185.163.159.218	185.163.159.218		482	category-bank-ru	185.163.159.218
+vbrr.ru	domain	allow	185.71.64.90	185.71.64.90		470	category-bank-ru	185.71.64.90
+vtbbo.ru	domain	allow	185.179.146.70	185.179.146.70		907	category-bank-ru	185.179.146.70
+wb-bank.ru	domain	allow	185.62.202.6	185.62.202.6		482	category-bank-ru	185.62.202.6
+yb-payment.ru	domain	allow	213.165.196.135	213.165.196.135 213.165.196.237		722	category-bank-ru	213.165.196.135 213.165.196.237
+rencredit.ru	domain	allow	109.238.90.130	109.238.90.130		512	category-bank-ru	109.238.90.130
+rdb.ru	domain	allow	91.215.42.41	91.215.42.41		713	category-bank-ru	91.215.42.41
+sdm.ru	domain	allow	185.71.67.122	185.71.67.122		430	category-bank-ru	185.71.67.122
+bank.yandex.ru	domain	allow	213.165.196.135	213.165.196.135 213.165.196.237		687	category-bank-ru	213.165.196.135 213.165.196.237
+bank131.ru	domain	blocked_timeout	81.161.98.142	81.161.98.142	tcp connect timeout; попыток: 2	64217	category-bank-ru	
+metallinvestbank.ru	domain	blocked_timeout	194.84.190.148	194.84.190.148	tcp connect timeout; попыток: 2	64267	category-bank-ru	
+solid.ru	domain	blocked_timeout	92.255.104.140	92.255.104.140	tcp connect timeout; попыток: 2	64280	category-bank-ru	
+tkbbank.ru	domain	allow	109.238.88.67	109.238.88.67		3720	category-bank-ru	109.238.88.67
+coalmetbank.ru	domain	blocked_timeout	92.53.121.234	92.53.121.234	tcp connect timeout; попыток: 2	64908	category-bank-ru	
+unicreditbank.ru	domain	blocked_timeout	195.19.94.77	195.19.94.77	tcp connect timeout; попыток: 2	64259	category-bank-ru	
+ziraatbank.ru	domain	blocked_timeout	195.177.207.207	195.177.207.207	tcp connect timeout; попыток: 2	64591	category-bank-ru	
+autokreditbank.ru	domain	blocked_timeout	92.255.105.63	92.255.105.63	tcp connect timeout; попыток: 2	64331	category-bank-ru	
+apkbank.ru	domain	blocked_timeout	37.228.112.243	37.228.112.243	tcp connect timeout; попыток: 2	64246	category-bank-ru	
+akcept.ru	domain	blocked_timeout	178.248.238.202	178.248.238.202	tcp connect timeout; попыток: 2	64293	category-bank-ru	
+bmwbank.ru	domain	blocked_timeout	185.65.151.214	185.65.151.214	tcp connect timeout; попыток: 2	64265	category-bank-ru	
+bystrobank.ru	domain	blocked_timeout	185.41.101.5	185.41.101.5	tcp connect timeout; попыток: 2	64292	category-bank-ru	
+itb.ru	domain	blocked_timeout	178.248.238.12	178.248.238.12	tcp connect timeout; попыток: 2	64294	category-bank-ru	
+kubankredit.ru	domain	blocked_timeout	178.248.238.35	178.248.238.35	tcp connect timeout; попыток: 2	64283	category-bank-ru	
+noosferabank.ru	domain	blocked_timeout	185.65.150.164	185.65.150.164	tcp connect timeout; попыток: 2	64298	category-bank-ru	
+resocreditbank.ru	domain	blocked_timeout	77.220.210.20	77.220.210.20	tcp connect timeout; попыток: 2	64261	category-bank-ru	
+svoi.ru	domain	blocked_timeout	78.155.198.39	78.155.198.39	tcp connect timeout; попыток: 2	64253	category-bank-ru	
+finstarbank.ru	domain	blocked_timeout	178.248.239.14	178.248.239.14	tcp connect timeout; попыток: 2	64288	category-bank-ru	
+forshtadt.ru	domain	blocked_timeout	185.178.208.139	185.178.208.139	tcp connect timeout; попыток: 2	64592	category-bank-ru	
+energobank.ru	domain	blocked_timeout	178.248.239.39	178.248.239.39	tcp connect timeout; попыток: 2	64295	category-bank-ru	
+cdnvideo.com	domain	allow	151.236.80.17	151.236.80.17		604	category-cdn-ru	151.236.80.17
+cdnvideo.ru	domain	allow	151.236.80.22	151.236.80.22		2636	category-cdn-ru	151.236.80.22
+trbcdn.net	domain	allow	151.236.80.22	151.236.80.22		2868	category-cdn-ru	151.236.80.22
+edgecenter.ru	domain	allow	95.181.177.64	95.181.177.64		350	category-cdn-ru	95.181.177.64
+servicecdn.ru	domain	allow_tls	193.17.93.93	193.17.93.93	Failed to perform, curl: (35) TLS connect error: error:10000438:SSL routines:OPENSSL_inter	216	category-cdn-ru	193.17.93.93
+gcore.ru	domain	blocked_timeout	45.80.213.62	45.80.213.62	tcp connect timeout; попыток: 2	64247	category-cdn-ru	
+gcorelabs.com	domain	blocked_timeout	45.80.213.62	45.80.213.62	tcp connect timeout; попыток: 2	64309	category-cdn-ru	
+ngenix.net	domain	allow	37.220.165.112	37.220.165.112		907	category-cdn-ru	37.220.165.112
+cloud.vk.com	domain	allow	95.163.254.192	95.163.254.192 95.163.254.193 95.163.254.194 95.163.254.195 95.163.254.196 95.163.254.197		14108	category-cloud-ru	95.163.254.192 95.163.254.193 95.163.254.194 95.163.254.195 95.163.254.196 95.163.254.197
+reg.ru	domain	allow	194.67.72.31	194.67.72.31		374	category-cloud-ru	194.67.72.31
+selectel.ru	domain	blocked_timeout	85.119.149.3	85.119.149.3	tcp connect timeout; попыток: 2	64256	category-cloud-ru	
+timeweb.cloud	domain	blocked_timeout	178.248.239.157	178.248.239.157	tcp connect timeout; попыток: 2	64383	category-cloud-ru	
+timeweb.com	domain	allow	185.65.148.89	185.65.148.89		617	category-cloud-ru	185.65.148.89
+timeweb.tech	domain	allow	185.65.148.89	185.65.148.89		561	category-cloud-ru	185.65.148.89
+timewebcloud.kz	domain	allow	188.225.31.204	188.225.31.204		915	category-cloud-ru	188.225.31.204
+clstorage.net	domain	allow	87.250.251.92	87.250.251.92		479	category-cloud-ru	87.250.251.92
+static-storage.net	domain	allow	87.250.251.92	87.250.251.92		586	category-cloud-ru	87.250.251.92
+yandex.cloud	domain	allow	87.250.250.108	87.250.250.108		331	category-cloud-ru	87.250.250.108
+mcs.mail.ru	domain	allow	95.163.254.192	95.163.254.192 95.163.254.193 95.163.254.194 95.163.254.195 95.163.254.196 95.163.254.197		14173	category-cloud-ru	95.163.254.192 95.163.254.193 95.163.254.194 95.163.254.195 95.163.254.196 95.163.254.197
+cloud.ru	domain	allow	185.71.64.201	185.71.64.201		463	category-cloud-ru	185.71.64.201
+nic.ru	domain	allow	31.177.76.4	31.177.76.4 31.177.80.4		2007	category-cloud-ru	31.177.76.4 31.177.80.4
+sbercloud.ru	domain	allow	185.71.64.201	185.71.64.201		415	category-cloud-ru	185.71.64.201
+vscale.io	domain	allow	176.57.64.55	176.57.64.55		425	category-cloud-ru	176.57.64.55
+xn--90aefb9d.xn--p1ai	domain	blocked_timeout	193.168.47.254	193.168.47.254	tcp connect timeout; попыток: 2	64359	category-cloud-ru	
+t1.cloud	domain	blocked_timeout	81.161.99.145	81.161.99.145	tcp connect timeout; попыток: 2	64649	category-cloud-ru	
+dostavista.ru	domain	allow	185.71.67.112	185.71.67.112		351	category-delivery-ru	185.71.67.112
+kuper.ru	domain	allow	194.190.0.50	194.190.0.50		351	category-delivery-ru	194.190.0.50
+samokat.ru	domain	allow	109.238.88.243	109.238.88.243		367	category-delivery-ru	109.238.88.243
+eda.yandex.ru	domain	allow	87.250.251.213	87.250.251.213		508	category-delivery-ru	87.250.251.213
+lavka.yandex.ru	domain	allow	87.250.250.116	87.250.250.116		1261	category-delivery-ru	87.250.250.116
+delivery-club.ru	domain	allow	87.250.254.102	87.250.254.102		480	category-delivery-ru	87.250.254.102
+sbermarket.ru	domain	allow	195.208.66.164	195.208.66.164		415	category-delivery-ru	195.208.66.164
+foodfox.ru	domain	allow	87.250.251.213	87.250.251.213		473	category-delivery-ru	87.250.251.213
+o-courier.ru	domain	allow	185.73.193.68	185.73.193.68 185.73.194.82		588	category-delivery-ru	185.73.193.68 185.73.194.82
+ocourier.ru	domain	allow	185.73.193.68	185.73.193.68 185.73.194.82		628	category-delivery-ru	185.73.193.68 185.73.194.82
+victoria-group.ru	domain	allow	194.190.0.144	194.190.0.144		3604	category-developer-ru	194.190.0.144
+a101.ru	domain	blocked_timeout	161.104.61.165	161.104.61.165	tcp connect timeout; попыток: 2	64277	category-developer-ru	
+brusnika.ru	domain	blocked_timeout	178.248.234.207	178.248.234.207	tcp connect timeout; попыток: 2	64269	category-developer-ru	
+setlgroup.ru	domain	blocked_timeout	91.214.41.10	91.214.41.10	tcp connect timeout; попыток: 2	64338	category-developer-ru	
+fsk.ru	domain	blocked_timeout	132.243.178.79	132.243.178.79	tcp connect timeout; попыток: 2	64355	category-developer-ru	
+pik.ru	domain	allow	178.248.233.49	178.248.233.49		404	category-developer-ru	178.248.233.49
+lsr.ru	domain	blocked_timeout	91.223.109.85	91.223.109.85	tcp connect timeout; попыток: 2	64295	category-developer-ru	
+aliexpress.ru	domain	blocked_timeout	47.246.133.148	47.246.133.141 47.246.133.142 47.246.133.143 47.246.133.144 47.246.133.147 47.246.133.148	tcp connect timeout; попыток: 2	384934	category-ecommerce-ru	
+avito.ru	domain	allow	176.114.120.24	176.114.120.24 176.114.122.24 176.114.124.24		978	category-ecommerce-ru	176.114.120.24 176.114.122.24 176.114.124.24
+avito.st	domain	allow	176.114.120.6	176.114.120.6 176.114.122.6 176.114.124.6		871	category-ecommerce-ru	176.114.120.6 176.114.122.6 176.114.124.6
+stats.avito.ru	domain	allow	176.114.120.2	176.114.120.2 176.114.122.2 176.114.124.2		702	category-ecommerce-ru	176.114.120.2 176.114.122.2 176.114.124.2
+auto.ru	domain	blocked_timeout	84.201.184.215	84.201.184.215	tcp connect timeout; попыток: 2	64216	category-ecommerce-ru	
+emex.ru	domain	blocked_timeout	83.242.98.105	83.242.98.105	tcp connect timeout; попыток: 2	64276	category-ecommerce-ru	
+api.megamarket.tech	domain	allow	91.206.127.245	91.206.127.245		457	category-ecommerce-ru	91.206.127.245
+api.sbermarket.ru	domain	allow	109.238.90.23	109.238.90.23		460	category-ecommerce-ru	109.238.90.23
+error-tracking.megamarket.tech	domain	allow	91.206.127.218	91.206.127.218		442	category-ecommerce-ru	91.206.127.218
+megamarket.ru	domain	allow	91.206.127.39	91.206.127.39		342	category-ecommerce-ru	91.206.127.39
+sbermegamarket.ru	domain	allow	91.206.127.39	91.206.127.39		401	category-ecommerce-ru	91.206.127.39
+tracing-http.megamarket.tech	domain	allow	91.206.127.218	91.206.127.218		525	category-ecommerce-ru	91.206.127.218
+adv.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		658	category-ecommerce-ru	185.73.194.77 185.73.195.108
+agency-adv.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		604	category-ecommerce-ru	185.73.194.77 185.73.195.108
+analytics-adv.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		596	category-ecommerce-ru	185.73.194.77 185.73.195.108
+beginners-adv.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		596	category-ecommerce-ru	185.73.194.77 185.73.195.108
+finance.ozon.ru	domain	allow	194.9.211.128	194.9.211.128 194.9.211.64 194.9.211.96 31.130.143.131 31.130.143.3 31.130.143.67		1526	category-ecommerce-ru	194.9.211.128 194.9.211.64 194.9.211.96 31.130.143.131 31.130.143.3 31.130.143.67
+google-analytics-suite.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		645	category-ecommerce-ru	185.73.194.77 185.73.195.108
+loyalnost-adv.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		609	category-ecommerce-ru	185.73.194.77 185.73.195.108
+new-adv.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		587	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozon.by	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		635	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozon.com	domain	allow	185.73.193.68	185.73.193.68 185.73.194.82		586	category-ecommerce-ru	185.73.193.68 185.73.194.82
+ozon.com.by	domain	blocked_timeout	185.99.142.185	185.99.142.184 185.99.142.185	tcp connect timeout; попыток: 2	128389	category-ecommerce-ru	
+ozon.dev	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		1116	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozon.express	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		893	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozon.kz	domain	blocked_timeout	188.0.150.134	188.0.150.134	tcp connect timeout; попыток: 2	64270	category-ecommerce-ru	
+ozon.ru	domain	allow	185.73.193.68	185.73.193.68 185.73.194.82		551	category-ecommerce-ru	185.73.193.68 185.73.194.82
+ozon.tech	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		725	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozon.tm	domain	allow	185.73.193.68	185.73.193.68 185.73.194.82		775	category-ecommerce-ru	185.73.193.68 185.73.194.82
+ozoncamp.pro	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		682	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozone.ru	domain	allow	185.73.193.119	185.73.193.119 185.73.195.116		714	category-ecommerce-ru	185.73.193.119 185.73.195.116
+ozonglobalevents.com	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		677	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozonru.co.il	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		752	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozonru.com	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		688	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozonru.eu	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		898	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozonru.me	domain	allow	185.73.195.97	185.73.195.97 185.73.195.98		577	category-ecommerce-ru	185.73.195.97 185.73.195.98
+ozonsport.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		599	category-ecommerce-ru	185.73.194.77 185.73.195.108
+ozonstatus.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		778	category-ecommerce-ru	185.73.194.77 185.73.195.108
+prodvizhenie-adv.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		849	category-ecommerce-ru	185.73.194.77 185.73.195.108
+questions-adv.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		672	category-ecommerce-ru	185.73.194.77 185.73.195.108
+sentry.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		805	category-ecommerce-ru	185.73.194.77 185.73.195.108
+xapi.ozon.by	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		650	category-ecommerce-ru	185.73.194.77 185.73.195.108
+xapi.ozon.com	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		678	category-ecommerce-ru	185.73.194.77 185.73.195.108
+xapi.ozon.kz	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		650	category-ecommerce-ru	185.73.194.77 185.73.195.108
+xapi.ozon.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		847	category-ecommerce-ru	185.73.194.77 185.73.195.108
+xapi.ozonru.me	domain	allow	185.73.195.97	185.73.195.97 185.73.195.98		559	category-ecommerce-ru	185.73.195.97 185.73.195.98
+xn----8sbahiqzthbd0bn.xn--p1ai	domain	allow	185.73.193.68	185.73.193.68 185.73.194.82		693	category-ecommerce-ru	185.73.193.68 185.73.194.82
+xn--80aafgovrgbc7am.xn--p1ai	domain	allow	185.73.193.68	185.73.193.68 185.73.194.82		969	category-ecommerce-ru	185.73.193.68 185.73.194.82
+sberauto.com	domain	allow	185.169.155.9	185.169.155.9		656	category-ecommerce-ru	185.169.155.9
+sentry.sberauto.com	domain	allow	185.169.155.9	185.169.155.9		578	category-ecommerce-ru	185.169.155.9
+ads-gate.wildberries.ru	domain	allow	185.62.202.4	185.62.202.4		327	category-ecommerce-ru	185.62.202.4
+ads-media.wildberries.ru	domain	allow	185.62.202.29	185.62.202.29		343	category-ecommerce-ru	185.62.202.29
+advert-api-sandbox.wildberries.ru	domain	allow	194.1.214.253	194.1.214.253		525	category-ecommerce-ru	194.1.214.253
+advert-api.wildberries.ru	domain	allow	194.1.214.253	194.1.214.253		499	category-ecommerce-ru	194.1.214.253
+advert-media-api.wildberries.ru	domain	allow	194.1.214.253	194.1.214.253		422	category-ecommerce-ru	194.1.214.253
+analytics.wildberries.ru	domain	allow	213.184.155.75	213.184.155.75 85.198.77.15 85.198.79.102		882	category-ecommerce-ru	213.184.155.75 85.198.77.15 85.198.79.102
+marketing-info.wildberries.ru	domain	allow	185.62.202.12	185.62.202.12		509	category-ecommerce-ru	185.62.202.12
+marketplace-sentry.wb.ru	domain	allow	185.62.202.8	185.62.202.8		347	category-ecommerce-ru	185.62.202.8
+mp.world	domain	allow	185.62.202.8	185.62.202.8		319	category-ecommerce-ru	185.62.202.8
+paywb.com	domain	allow	185.62.201.65	185.62.201.65		290	category-ecommerce-ru	185.62.201.65
+rwb.ru	domain	allow	213.184.155.74	213.184.155.74 85.198.77.14 85.198.79.101		1065	category-ecommerce-ru	213.184.155.74 85.198.77.14 85.198.79.101
+sentry.wb.ru	domain	allow	91.230.107.136	91.230.107.136		317	category-ecommerce-ru	91.230.107.136
+velberis.ru	domain	allow	194.1.214.251	194.1.214.251		483	category-ecommerce-ru	194.1.214.251
+vildberis.ru	domain	allow	194.1.214.251	194.1.214.251		496	category-ecommerce-ru	194.1.214.251
+waildberies.ru	domain	allow	194.1.214.251	194.1.214.251		504	category-ecommerce-ru	194.1.214.251
+waldberies.ru	domain	allow	194.1.214.251	194.1.214.251		508	category-ecommerce-ru	194.1.214.251
+waldberis.ru	domain	allow	194.1.214.251	194.1.214.251		448	category-ecommerce-ru	194.1.214.251
+walderis.ru	domain	allow	194.1.214.251	194.1.214.251		512	category-ecommerce-ru	194.1.214.251
+wallberis.ru	domain	allow	194.1.214.251	194.1.214.251		422	category-ecommerce-ru	194.1.214.251
+wb.am	domain	allow	185.138.253.40	185.138.253.40 185.138.255.40 213.184.155.68		894	category-ecommerce-ru	185.138.253.40 185.138.255.40 213.184.155.68
+wb.kg	domain	allow	185.138.253.40	185.138.253.40 185.138.255.40 213.184.155.68		1262	category-ecommerce-ru	185.138.253.40 185.138.255.40 213.184.155.68
+wb.kz	domain	allow	185.138.253.40	185.138.253.40 185.138.255.40 213.184.155.68		817	category-ecommerce-ru	185.138.253.40 185.138.255.40 213.184.155.68
+wb.ru	domain	allow	185.138.253.1	185.138.253.1 185.138.255.1 213.184.155.142		832	category-ecommerce-ru	185.138.253.1 185.138.255.1 213.184.155.142
+wbpay.ru	domain	allow	91.230.107.48	91.230.107.48 91.230.107.49		701	category-ecommerce-ru	91.230.107.48 91.230.107.49
+wbr.by	domain	allow	185.138.253.40	185.138.253.40 185.138.255.40 213.184.155.68		903	category-ecommerce-ru	185.138.253.40 185.138.255.40 213.184.155.68
+weildberries.ru	domain	allow	194.1.214.251	194.1.214.251		468	category-ecommerce-ru	194.1.214.251
+welberris.ru	domain	allow	194.1.214.251	194.1.214.251		475	category-ecommerce-ru	194.1.214.251
+weldberies.ru	domain	allow	194.1.214.251	194.1.214.251		487	category-ecommerce-ru	194.1.214.251
+weldberres.ru	domain	allow	194.1.214.251	194.1.214.251		499	category-ecommerce-ru	194.1.214.251
+weldberric.ru	domain	allow	194.1.214.251	194.1.214.251		425	category-ecommerce-ru	194.1.214.251
+wellberes.ru	domain	allow	194.1.214.251	194.1.214.251		541	category-ecommerce-ru	194.1.214.251
+wellberies.ru	domain	allow	194.1.214.251	194.1.214.251		471	category-ecommerce-ru	194.1.214.251
+wibes.com	domain	allow	194.1.214.251	194.1.214.251		467	category-ecommerce-ru	194.1.214.251
+wibes.ru	domain	allow	185.62.202.1	185.62.202.1		355	category-ecommerce-ru	185.62.202.1
+widberri.ru	domain	allow	194.1.214.251	194.1.214.251		475	category-ecommerce-ru	194.1.214.251
+widberris.ru	domain	allow	194.1.214.251	194.1.214.251		513	category-ecommerce-ru	194.1.214.251
+wieldberris.ru	domain	allow	194.1.214.251	194.1.214.251		507	category-ecommerce-ru	194.1.214.251
+wilberes.ru	domain	allow	194.1.214.251	194.1.214.251		459	category-ecommerce-ru	194.1.214.251
+wilberies.ru	domain	allow	194.1.214.251	194.1.214.251		500	category-ecommerce-ru	194.1.214.251
+wilberris.ru	domain	allow	194.1.214.251	194.1.214.251		544	category-ecommerce-ru	194.1.214.251
+wilberry.ru	domain	allow	194.1.214.251	194.1.214.251		517	category-ecommerce-ru	194.1.214.251
+wildbaries.ru	domain	allow	194.1.214.251	194.1.214.251		456	category-ecommerce-ru	194.1.214.251
+wildbarries.ru	domain	allow	194.1.214.251	194.1.214.251		425	category-ecommerce-ru	194.1.214.251
+wildbeeries.ru	domain	allow	194.1.214.251	194.1.214.251		480	category-ecommerce-ru	194.1.214.251
+wildberdes.ru	domain	allow	194.1.214.251	194.1.214.251		408	category-ecommerce-ru	194.1.214.251
+wildberiss.ru	domain	allow	194.1.214.251	194.1.214.251		658	category-ecommerce-ru	194.1.214.251
+wildberr.ru	domain	allow	194.1.214.251	194.1.214.251		438	category-ecommerce-ru	194.1.214.251
+wildberries.am	domain	allow	185.62.202.7	185.62.202.7		375	category-ecommerce-ru	185.62.202.7
+wildberries.co.il	domain	allow	185.62.202.7	185.62.202.7		805	category-ecommerce-ru	185.62.202.7
+wildberries.es	domain	allow	185.138.253.40	185.138.253.40 185.138.255.40 213.184.155.68		907	category-ecommerce-ru	185.138.253.40 185.138.255.40 213.184.155.68
+wildberries.eu	domain	allow	185.138.253.40	185.138.253.40 185.138.255.40 213.184.155.68		947	category-ecommerce-ru	185.138.253.40 185.138.255.40 213.184.155.68
+wildberries.kg	domain	allow	185.62.202.7	185.62.202.7		871	category-ecommerce-ru	185.62.202.7
+wildberries.kz	domain	allow	185.138.253.40	185.138.253.40 185.138.255.40 213.184.155.68		958	category-ecommerce-ru	185.138.253.40 185.138.255.40 213.184.155.68
+wildberries.lt	domain	allow	185.138.253.40	185.138.253.40 185.138.255.40 213.184.155.68		900	category-ecommerce-ru	185.138.253.40 185.138.255.40 213.184.155.68
+wildberries.ru	domain	allow	185.62.202.2	185.62.202.2		318	category-ecommerce-ru	185.62.202.2
+wildberries.tj	domain	allow	185.62.202.7	185.62.202.7		808	category-ecommerce-ru	185.62.202.7
+wildberries.tm	domain	allow	194.1.214.251	194.1.214.251		704	category-ecommerce-ru	194.1.214.251
+wildberriess.ru	domain	allow	194.1.214.251	194.1.214.251		471	category-ecommerce-ru	194.1.214.251
+wildberrise.ru	domain	allow	194.1.214.251	194.1.214.251		486	category-ecommerce-ru	194.1.214.251
+wildbiries.ru	domain	allow	194.1.214.251	194.1.214.251		471	category-ecommerce-ru	194.1.214.251
+wildbirris.ru	domain	allow	194.1.214.251	194.1.214.251		552	category-ecommerce-ru	194.1.214.251
+wildbress.ru	domain	allow	194.1.214.251	194.1.214.251		518	category-ecommerce-ru	194.1.214.251
+wildbries.ru	domain	allow	194.1.214.251	194.1.214.251		456	category-ecommerce-ru	194.1.214.251
+wildbrris.ru	domain	allow	194.1.214.251	194.1.214.251		468	category-ecommerce-ru	194.1.214.251
+wildeberies.ru	domain	allow	194.1.214.251	194.1.214.251		460	category-ecommerce-ru	194.1.214.251
+wildeberris.ru	domain	allow	194.1.214.251	194.1.214.251		427	category-ecommerce-ru	194.1.214.251
+wiliberes.ru	domain	allow	194.1.214.251	194.1.214.251		420	category-ecommerce-ru	194.1.214.251
+willberiess.ru	domain	allow	194.1.214.251	194.1.214.251		494	category-ecommerce-ru	194.1.214.251
+willberis.ru	domain	allow	194.1.214.251	194.1.214.251		526	category-ecommerce-ru	194.1.214.251
+wldberris.ru	domain	allow	194.1.214.251	194.1.214.251		437	category-ecommerce-ru	194.1.214.251
+wolfberries.ru	domain	allow	194.1.214.251	194.1.214.251		505	category-ecommerce-ru	194.1.214.251
+xn--80acbjgmges7ca.xn--p1ai	domain	allow	213.184.155.74	213.184.155.74 85.198.77.14 85.198.79.101		885	category-ecommerce-ru	213.184.155.74 85.198.77.14 85.198.79.101
+xn--80acbjgsdq2cl.xn--p1ai	domain	allow	213.184.155.74	213.184.155.74 85.198.77.14 85.198.79.101		636	category-ecommerce-ru	213.184.155.74 85.198.77.14 85.198.79.101
+xn--90ab.com	domain	allow	194.1.214.251	194.1.214.251		477	category-ecommerce-ru	194.1.214.251
+beru.ru	domain	allow	87.250.250.250	87.250.250.250		452	category-ecommerce-ru	87.250.250.250
+market.ru	domain	allow	87.250.250.22	87.250.250.22		404	category-ecommerce-ru	87.250.250.22
+market.yandex.ru	domain	allow	87.250.250.22	87.250.250.22		332	category-ecommerce-ru	87.250.250.22
+yandex.market	domain	allow	213.180.204.242	213.180.204.242		571	category-ecommerce-ru	213.180.204.242
+youla.io	domain	allow	185.180.201.252	185.180.201.252		323	category-ecommerce-ru	185.180.201.252
+youla.ru	domain	allow	185.180.201.252	185.180.201.252		2740	category-ecommerce-ru	185.180.201.252
+lamoda.ru	domain	allow	91.221.165.156	91.221.165.156		305	category-ecommerce-ru	91.221.165.156
+drom.ru	domain	allow	185.65.149.115	185.65.149.115		393	category-ecommerce-ru	185.65.149.115
+rdrom.ru	domain	allow	185.65.149.115	185.65.149.115		365	category-ecommerce-ru	185.65.149.115
+flowwow.com	domain	allow	109.238.88.51	109.238.88.51		383	category-ecommerce-ru	109.238.88.51
+avito.com	domain	allow	176.114.120.13	176.114.120.13 176.114.122.13 176.114.124.13		841	category-ecommerce-ru	176.114.120.13 176.114.122.13 176.114.124.13
+avito.tech	domain	allow	185.165.123.36	185.165.123.36		490	category-ecommerce-ru	185.165.123.36
+digital-wb.ru	domain	allow	194.1.214.201	194.1.214.201		532	category-ecommerce-ru	194.1.214.201
+rwbautomation.ru	domain	allow	213.184.155.75	213.184.155.75 85.198.77.15 85.198.79.102		930	category-ecommerce-ru	213.184.155.75 85.198.77.15 85.198.79.102
+rwbautomation.tech	domain	allow	213.184.155.75	213.184.155.75 85.198.77.15 85.198.79.102		899	category-ecommerce-ru	213.184.155.75 85.198.77.15 85.198.79.102
+rwbgeo.ru	domain	allow	185.62.202.4	185.62.202.4		381	category-ecommerce-ru	185.62.202.4
+wbautomation.ru	domain	allow	213.184.155.75	213.184.155.75 85.198.77.15 85.198.79.102		921	category-ecommerce-ru	213.184.155.75 85.198.77.15 85.198.79.102
+wbautomation.tech	domain	allow	213.184.155.75	213.184.155.75 85.198.77.15 85.198.79.102		935	category-ecommerce-ru	213.184.155.75 85.198.77.15 85.198.79.102
+wbkids.ru	domain	allow	185.62.202.4	185.62.202.4		348	category-ecommerce-ru	185.62.202.4
+wbmotivator.ru	domain	allow	213.184.155.75	213.184.155.75 85.198.77.15 85.198.79.102		891	category-ecommerce-ru	213.184.155.75 85.198.77.15 85.198.79.102
+wbtek.ru	domain	allow	185.62.202.4	185.62.202.4		416	category-ecommerce-ru	185.62.202.4
+wbwh.ru	domain	allow	213.184.159.5	213.184.159.5		362	category-ecommerce-ru	213.184.159.5
+wbwh.tech	domain	allow	213.184.159.5	213.184.159.5		779	category-ecommerce-ru	213.184.159.5
+oskelly.ru	domain	blocked_timeout	178.248.234.21	178.248.234.21	tcp connect timeout; попыток: 2	64245	category-ecommerce-ru	
+dnevnik.ru	domain	allow	178.248.232.13	178.248.232.13		438	category-education-ru	178.248.232.13
+foxford.ru	domain	blocked_timeout	178.248.235.201	178.248.235.201	tcp connect timeout; попыток: 2	64238	category-education-ru	
+interneturok.ru	domain	blocked_timeout	178.248.235.158	178.248.235.158	tcp connect timeout; попыток: 2	64255	category-education-ru	
+sferum.ru	domain	allow	79.137.183.48	79.137.183.48 79.137.183.49 79.137.183.50 79.137.183.51 79.137.183.52 79.137.183.53		1944	category-education-ru	79.137.183.48 79.137.183.49 79.137.183.50 79.137.183.51 79.137.183.52 79.137.183.53
+uchi.ru	domain	allow	185.180.200.189	185.180.200.189 217.20.152.192 83.222.28.201		924	category-education-ru	185.180.200.189 217.20.152.192 83.222.28.201
+xn----otbzjdu.xn--p1ai	domain	blocked_timeout	87.236.16.23	87.236.16.23	tcp connect timeout; попыток: 2	64349	category-education-ru	
+yaklass.ru	domain	allow	109.238.88.251	109.238.88.251		430	category-education-ru	109.238.88.251
+infourok.ru	domain	allow	178.248.232.117	178.248.232.117		456	category-education-ru	178.248.232.117
+school.mos.ru	domain	allow	94.79.51.184	94.79.51.184 94.79.51.185 94.79.51.186		831	category-education-ru	94.79.51.184 94.79.51.185 94.79.51.186
+21-school.ru	domain	allow	91.221.165.183	91.221.165.183		1082	category-education-ru	91.221.165.183
+metrics.21-school.ru	domain	allow	91.221.165.183	91.221.165.183		426	category-education-ru	91.221.165.183
+cups.online	domain	allow	95.163.40.140	95.163.40.140		2582	category-education-ru	95.163.40.140
+gb.ru	domain	allow	178.248.232.209	178.248.232.209		631	category-education-ru	178.248.232.209
+skillbox.ru	domain	allow	185.65.148.253	185.65.148.253		355	category-education-ru	185.65.148.253
+azbukainterneta.ru	domain	allow	5.143.229.37	5.143.229.37 5.143.230.37		862	category-education-ru	5.143.229.37 5.143.230.37
+prodcontest.com	domain	allow	176.57.66.227	176.57.66.227		490	category-education-ru	176.57.66.227
+code-class.ru	domain	allow	185.215.4.52	185.215.4.52		473	category-education-ru	185.215.4.52
+edu-74.ru	domain	allow	188.19.122.186	188.19.122.186		786	category-education-ru	188.19.122.186
+skillbox.pro	domain	allow	185.65.148.253	185.65.148.253		380	category-education-ru	185.65.148.253
+tetrika-school.ru	domain	allow	185.169.155.68	185.169.155.68		408	category-education-ru	185.169.155.68
+umschool.net	domain	allow	95.181.177.116	95.181.177.116		471	category-education-ru	95.181.177.116
+lerna.ru	domain	allow	178.248.233.150	178.248.233.150		398	category-education-ru	178.248.233.150
+sky.pro	domain	blocked_timeout	178.248.234.206	178.248.234.206	tcp connect timeout; попыток: 2	64447	category-education-ru	
+skyeng.ru	domain	blocked_timeout	178.248.234.206	178.248.234.206	tcp connect timeout; попыток: 2	64285	category-education-ru	
+algoritmika.org	domain	blocked_timeout	178.248.235.86	178.248.235.86	tcp connect timeout; попыток: 2	64301	category-education-ru	
+yandexlyceum.ru	domain	allow	5.45.196.232	5.45.196.232		441	category-education-ru	5.45.196.232
+hse.ru	domain	blocked_timeout	178.248.234.104	178.248.234.104	tcp connect timeout; попыток: 2	64244	category-education-ru	
+gramotei.online	domain	blocked_timeout	178.248.234.88	178.248.234.88	tcp connect timeout; попыток: 2	64313	category-education-ru	
+karelia.ru	domain	blocked_timeout	195.209.248.214	195.209.248.214	tcp connect timeout; попыток: 2	64372	category-education-ru	
+centraluniversity.ru	domain	blocked_timeout	78.155.198.126	78.155.198.126	tcp connect timeout; попыток: 2	64240	category-education-ru	
+cu.ru	domain	blocked_timeout	78.155.198.112	78.155.198.112	tcp connect timeout; попыток: 2	64264	category-education-ru	
+koronapay.com	domain	blocked_timeout	194.85.18.104	193.232.20.100 193.232.94.100 194.85.18.104	tcp connect timeout; попыток: 2	192968	category-finance-ru	
+moex.com	domain	allow	85.118.181.8	85.118.181.8		442	category-finance-ru	85.118.181.8
+multiqr.ru	domain	blocked_timeout	84.252.147.147	84.252.147.147	tcp connect timeout; попыток: 2	64332	category-finance-ru	
+platiqr.ru	domain	blocked_timeout	84.252.147.184	84.252.147.184	tcp connect timeout; попыток: 2	64362	category-finance-ru	
+sbp.nspk.ru	domain	allow	194.190.0.23	194.190.0.23		434	category-finance-ru	194.190.0.23
+unistream.ru	domain	allow	185.71.67.208	185.71.67.208		581	category-finance-ru	185.71.67.208
+yoobusiness.ru	domain	allow	185.129.100.112	185.129.100.112		535	category-finance-ru	185.129.100.112
+yoomoney.ru	domain	allow	109.235.165.222	109.235.165.222 185.71.78.222		904	category-finance-ru	109.235.165.222 185.71.78.222
+atomyze.ru	domain	allow	178.130.128.40	178.130.128.40		1302	category-finance-ru	178.130.128.40
+atomyze.tech	domain	allow	178.130.128.40	178.130.128.40		549	category-finance-ru	178.130.128.40
+best2pay.net	domain	allow	91.215.41.68	91.215.41.68		789	category-finance-ru	91.215.41.68
+custody.ru	domain	allow	178.130.128.39	178.130.128.39		2634	category-finance-ru	178.130.128.39
+ozon-credit.ru	domain	allow	194.9.211.128	194.9.211.128 194.9.211.64 194.9.211.96 31.130.143.131 31.130.143.3 31.130.143.67		1775	category-finance-ru	194.9.211.128 194.9.211.64 194.9.211.96 31.130.143.131 31.130.143.3 31.130.143.67
+ozoncard.ru	domain	allow	185.73.194.77	185.73.194.77 185.73.195.108		559	category-finance-ru	185.73.194.77 185.73.195.108
+banki.ru	domain	allow	185.71.67.241	185.71.67.241		685	category-finance-ru	185.71.67.241
+bcs.ru	domain	allow	109.238.88.230	109.238.88.230		520	category-finance-ru	109.238.88.230
+gorodpay.ru	domain	allow	82.202.190.155	82.202.190.155		568	category-finance-ru	82.202.190.155
+dolyame.ru	domain	blocked_timeout	178.130.129.253	178.130.129.253	tcp connect timeout; попыток: 2	64220	category-finance-ru	
+nsd.ru	domain	allow	85.118.181.77	85.118.181.77		489	category-finance-ru	85.118.181.77
+broker.ru	domain	allow	91.206.127.208	91.206.127.208		454	category-finance-ru	91.206.127.208
+credistory.ru	domain	allow	91.206.127.169	91.206.127.169		414	category-finance-ru	91.206.127.169
+depository.ru	domain	allow	178.130.128.39	178.130.128.39		712	category-finance-ru	178.130.128.39
+payecom.ru	domain	allow	84.252.146.51	84.252.146.51		773	category-finance-ru	84.252.146.51
+rbcollect.ru	domain	allow	178.130.128.39	178.130.128.39		538	category-finance-ru	178.130.128.39
+rbcredit.ru	domain	allow	178.130.128.39	178.130.128.39		833	category-finance-ru	178.130.128.39
+t-capital-funds.ru	domain	allow	178.130.128.40	178.130.128.40		567	category-finance-ru	178.130.128.40
+t-investlab.ru	domain	allow	178.130.128.27	178.130.128.27		529	category-finance-ru	178.130.128.27
+t.finance	domain	allow	178.130.128.39	178.130.128.39		422	category-finance-ru	178.130.128.39
+tinkoff-group.com	domain	allow	178.130.128.39	178.130.128.39		618	category-finance-ru	178.130.128.39
+tinkoffcapital.ru	domain	allow	178.130.128.40	178.130.128.40		405	category-finance-ru	178.130.128.40
+rncoluminis.ru	domain	allow	90.156.201.103	90.156.201.103 90.156.201.111 90.156.201.36 90.156.201.48		24864	category-finance-ru	90.156.201.103
+sberfactoring.ru	domain	allow	91.221.165.244	91.221.165.244		765	category-finance-ru	91.221.165.244
+sberleasing.ru	domain	allow	185.71.64.66	185.71.64.66		884	category-finance-ru	185.71.64.66
+spbexchange.ru	domain	allow	185.71.64.226	185.71.64.226		521	category-finance-ru	185.71.64.226
+t-dengi.ru	domain	allow	178.130.128.39	178.130.128.39		592	category-finance-ru	178.130.128.39
+t-finance.ru	domain	allow	178.130.128.39	178.130.128.39		420	category-finance-ru	178.130.128.39
+tpension.ru	domain	allow	178.130.128.27	178.130.128.27		331	category-finance-ru	178.130.128.27
+capitalt.ru	domain	allow	178.130.128.40	178.130.128.40		541	category-finance-ru	178.130.128.40
+phoenix-ca.ru	domain	allow	178.130.128.39	178.130.128.39		1378	category-finance-ru	178.130.128.39
+finuslugi.ru	domain	allow	193.232.39.17	193.232.39.17		442	category-finance-ru	193.232.39.17
+era-invest.ru	domain	allow	178.130.128.39	178.130.128.39		774	category-finance-ru	178.130.128.39
+xn----7sbhmncai5a0arm7c1e.xn--p1ai	domain	blocked_timeout	178.130.128.28	178.130.128.28	tcp connect timeout; попыток: 2	64427	category-finance-ru	
+gov.ru	domain	open_http	95.173.128.89	95.173.128.89 95.173.128.90	HTTP 200 ; попыток: 2	112459	category-gov-ru	
+government.ru	domain	open_http	95.173.136.162	95.173.136.162 95.173.136.163 95.173.136.168	HTTP 200 ; попыток: 2	168546	category-gov-ru	
+gosuslugi.ru	domain	allow	213.59.253.7	213.59.253.7 213.59.254.7		662	category-gov-ru	213.59.253.7 213.59.254.7
+gu-st.ru	domain	allow	212.193.152.183	212.193.152.183 212.193.152.230 212.193.152.75 212.193.152.96 212.193.153.0 212.193.153.34 212.193.153.35 212.193.153.45 37.220.161.124 37.220.161.127 37.220.161.222 37.220.161.236 37.220.165.44 37.220.165.59 37.220.165.89		5353	category-gov-ru	212.193.152.183 212.193.152.230 212.193.152.75 212.193.152.96 212.193.153.0 212.193.153.34 212.193.153.35 212.193.153.45 37.220.161.124 37.220.161.127 37.220.161.222 37.220.161.236 37.220.165.44 37.220.165.59 37.220.165.89
+gosweb.gosuslugi.ru	domain	allow	109.207.1.46	109.207.1.46		447	category-gov-ru	109.207.1.46
+emias.info	domain	allow	82.202.189.136	82.202.189.136		417	category-gov-ru	82.202.189.136
+mgfoms.ru	domain	blocked_timeout	195.133.255.86	195.133.255.86	tcp connect timeout; попыток: 2	64291	category-gov-ru	
+ro-edu.ru	domain	blocked_timeout	84.47.134.154	84.47.134.154	tcp connect timeout; попыток: 2	64263	category-gov-ru	
+rosseti.ru	domain	allow	91.214.119.200	91.214.119.200		350	category-gov-ru	91.214.119.200
+rosatom.ru	domain	blocked_timeout	185.179.36.228	185.179.36.228	tcp connect timeout; попыток: 2	64281	category-gov-ru	
+rostec.ru	domain	allow	185.163.159.23	185.163.159.23		762	category-gov-ru	185.163.159.23
+rosneft.ru	domain	allow	91.142.135.123	91.142.135.123		427	category-gov-ru	91.142.135.123
+aoglonass.ru	domain	allow	193.232.47.4	193.232.47.4		556	category-gov-ru	193.232.47.4
+rskrf.ru	domain	allow	185.71.67.15	185.71.67.15		1105	category-gov-ru	185.71.67.15
+rosreestr.gov.ru	domain	blocked_timeout	217.77.104.150	217.77.104.150	tcp connect timeout; попыток: 2	64208	category-gov-ru	
+sfr.gov.ru	domain	allow	195.161.52.80	195.161.52.80		560	category-gov-ru	195.161.52.80
+minzdrav.gov.ru	domain	blocked_timeout	194.0.219.107	194.0.219.107	tcp connect timeout; попыток: 2	64319	category-gov-ru	
+digital.gov.ru	domain	allow	109.207.1.110	109.207.1.110		514	category-gov-ru	109.207.1.110
+mintrud.gov.ru	domain	allow	95.173.157.45	95.173.157.45		2474	category-gov-ru	95.173.157.45
+xn--90adear.xn--p1ai	domain	allow	185.6.47.14	185.6.47.14 185.6.47.15		617	category-gov-ru	185.6.47.14 185.6.47.15
+mchs.gov.ru	domain	allow	84.42.111.247	84.42.111.247 95.173.146.182		1685	category-gov-ru	84.42.111.247 95.173.146.182
+epp.genproc.gov.ru	domain	allow	82.202.190.211	82.202.190.211		851	category-gov-ru	82.202.190.211
+roskazna.gov.ru	domain	allow	194.226.91.205	194.226.91.205		1580	category-gov-ru	194.226.91.205
+fas.gov.ru	domain	blocked_timeout	194.226.26.36	194.226.26.36	tcp connect timeout; попыток: 2	64216	category-gov-ru	
+rospotrebnadzor.ru	domain	allow	82.202.190.187	82.202.190.187		456	category-gov-ru	82.202.190.187
+epd-portal.ru	domain	allow	178.185.169.4	178.185.169.4		742	category-gov-ru	178.185.169.4
+arbitr.ru	domain	allow	95.167.220.237	95.167.220.237		440	category-gov-ru	95.167.220.237
+cdep.ru	domain	blocked_timeout	84.42.111.138	84.42.111.138	tcp connect timeout; попыток: 2	64225	category-gov-ru	
+ssrf.ru	domain	allow	95.167.220.236	95.167.220.236		523	category-gov-ru	95.167.220.236
+sudrf.ru	domain	blocked_timeout	84.42.111.139	84.42.111.139	tcp connect timeout; попыток: 2	64208	category-gov-ru	
+vekrf.ru	domain	allow	95.167.220.236	95.167.220.236		444	category-gov-ru	95.167.220.236
+vkks.ru	domain	allow	95.167.220.236	95.167.220.236		548	category-gov-ru	95.167.220.236
+vsrf.ru	domain	blocked_timeout	95.173.156.120	95.173.156.120	tcp connect timeout; попыток: 2	64257	category-gov-ru	
+cikrf.ru	domain	open_http	5.143.246.137	5.143.246.137	HTTP 200 ; попыток: 2	639	category-gov-ru	
+ebs.ru	domain	allow	95.167.154.115	95.167.154.115		442	category-gov-ru	95.167.154.115
+goskey.ru	domain	allow	193.162.30.87	193.162.30.87		456	category-gov-ru	193.162.30.87
+grfc.ru	domain	blocked_timeout	212.192.156.10	212.192.156.10	tcp connect timeout; попыток: 2	64281	category-gov-ru	
+izbirkom.ru	domain	open_http	5.143.246.137	5.143.246.137	HTTP 200 ; попыток: 2	528	category-gov-ru	
+kremlin.ru	domain	open_http	95.173.136.70	95.173.136.70 95.173.136.71 95.173.136.72	HTTP 200 ; попыток: 2	168708	category-gov-ru	
+mil.ru	domain	allow	212.192.156.38	212.192.156.38		375	category-gov-ru	212.192.156.38
+nalog.ru	domain	allow	195.208.66.236	195.208.66.236		317	category-gov-ru	195.208.66.236
+xn--80ajghhoc2aj1c8b.xn--p1ai	domain	allow	95.129.236.157	95.129.236.157		601	category-gov-ru	95.129.236.157
+xn--b1aew.xn--p1ai	domain	allow	185.6.47.14	185.6.47.14 185.6.47.15		1769	category-gov-ru	185.6.47.14 185.6.47.15
+xn--90aivcdt6dxbc.xn--p1ai	domain	allow	185.169.155.16	185.169.155.16		327	category-gov-ru	185.169.155.16
+moskva-putinu.ru	domain	allow	212.193.153.247	212.193.153.247 37.220.165.127		1080	category-gov-ru	212.193.153.247 37.220.165.127
+mos.ru	domain	allow	212.11.151.57	212.11.151.57		403	category-gov-ru	212.11.151.57
+spb.ru	domain	blocked_timeout	178.210.74.11	178.210.74.11	tcp connect timeout; попыток: 2	64219	category-gov-ru	
+kchr.ru	domain	allow	91.215.43.43	91.215.43.43		544	category-gov-ru	91.215.43.43
+mosreg.ru	domain	allow	185.169.155.145	185.169.155.145		405	category-gov-ru	185.169.155.145
+rkomi.ru	domain	blocked_timeout	91.227.93.52	91.227.93.52	tcp connect timeout; попыток: 2	64300	category-gov-ru	
+tatarstan.ru	domain	allow	85.233.75.12	85.233.75.12		665	category-gov-ru	85.233.75.12
+yanao.ru	domain	blocked_timeout	91.242.171.7	91.242.171.7	tcp connect timeout; попыток: 2	64331	category-gov-ru	
+xn--80aacoonefzg3am8b1fsb.xn--p1ai	domain	allow	195.34.235.86	195.34.235.86		679	category-gov-ru	195.34.235.86
+i-ola.ru	domain	blocked_timeout	45.10.218.34	45.10.218.34	tcp connect timeout; попыток: 2	64294	category-gov-ru	
+kemerovo.ru	domain	blocked_timeout	178.248.239.182	178.248.239.182	tcp connect timeout; попыток: 2	64294	category-gov-ru	
+krd.ru	domain	allow	95.181.181.126	95.181.181.126		366	category-gov-ru	95.181.181.126
+kursk.ru	domain	allow	185.71.67.154	185.71.67.154		399	category-gov-ru	185.71.67.154
+pskov.ru	domain	allow	91.215.42.140	91.215.42.140		394	category-gov-ru	91.215.42.140
+vlc.ru	domain	blocked_timeout	37.200.76.142	37.200.76.142	tcp connect timeout; попыток: 2	64389	category-gov-ru	
+xn--80acgfbsl1azdqr.xn--p1ai	domain	blocked_timeout	194.213.117.42	194.213.117.42	tcp connect timeout; попыток: 2	64300	category-gov-ru	
+er.ru	domain	allow	178.248.232.136	178.248.232.136		15204	category-gov-ru	178.248.232.136
+kprf.ru	domain	blocked_timeout	178.248.237.108	178.248.237.108	tcp connect timeout; попыток: 2	64405	category-gov-ru	
+ldpr.ru	domain	blocked_timeout	46.46.151.76	185.33.175.180 46.46.151.76	tcp connect timeout; попыток: 2	128929	category-gov-ru	
+newpeople.ru	domain	blocked_timeout	178.248.235.127	178.248.235.127	tcp connect timeout; попыток: 2	64243	category-gov-ru	
+rsv.ru	domain	allow	185.71.64.165	185.71.64.165		544	category-gov-ru	185.71.64.165
+xn--90acagbhgpca7c8c7f.xn--p1ai	domain	allow	91.215.41.46	91.215.41.46		475	category-gov-ru	91.215.41.46
+myrosmol.ru	domain	allow	178.185.170.244	178.185.170.244		425	category-gov-ru	178.185.170.244
+tvoyhod.online	domain	allow	195.19.99.168	195.19.99.168		403	category-gov-ru	195.19.99.168
+znanierussia.ru	domain	allow	185.65.150.53	185.65.150.53		384	category-gov-ru	185.65.150.53
+onf.ru	domain	allow	91.215.41.97	91.215.41.97		708	category-gov-ru	91.215.41.97
+altaiobr04.ru	domain	allow	95.215.85.143	95.215.85.143		628	category-gov-ru	95.215.85.143
+volgograd.ru	domain	allow	82.202.190.244	82.202.190.244		440	category-gov-ru	82.202.190.244
+gosdolgi.ru	domain	allow	178.130.128.27	178.130.128.27		343	category-gov-ru	178.130.128.27
+emias.ru	domain	allow	82.202.189.136	82.202.189.136		349	category-gov-ru	82.202.189.136
+irk.ru	domain	allow	91.215.42.22	91.215.42.22		761	category-gov-ru	91.215.42.22
+kaluga.ru	domain	allow	62.148.128.14	62.148.128.14		519	category-gov-ru	62.148.128.14
+sgo41.ru	domain	allow	212.164.137.112	212.164.137.112		1010	category-gov-ru	212.164.137.112
+kirov.ru	domain	allow	87.226.192.100	87.226.192.100		392	category-gov-ru	87.226.192.100
+lipetsk.ru	domain	allow	185.183.175.230	185.183.175.230		605	category-gov-ru	185.183.175.230
+emias.mos.ru	domain	allow	82.202.189.125	82.202.189.125		344	category-gov-ru	82.202.189.125
+transport.mos.ru	domain	allow	178.178.127.20	178.178.127.20		562	category-gov-ru	178.178.127.20
+xn--b1afabzvcegckfhg.xn--p1ai	domain	allow	92.50.233.170	92.50.233.170		749	category-gov-ru	92.50.233.170
+smolensk.ru	domain	allow	46.61.209.7	46.61.209.7		1126	category-gov-ru	46.61.209.7
+surgut.ru	domain	allow	31.31.196.177	31.31.196.177		405	category-gov-ru	31.31.196.177
+tula.ru	domain	open_http	109.207.1.13	109.207.1.13	HTTP 301 http://tula-r71.gosweb.gosuslugi.ru/; попыток: 2	56399	category-gov-ru	
+ulan-ude.ru	domain	allow_tls	81.177.140.28	81.177.140.28	Failed to perform, curl: (35) TLS connect error: error:10000458:SSL routines:OPENSSL_inter	289	category-gov-ru	81.177.140.28
+cap.ru	domain	allow	194.226.90.15	194.226.90.15		5380	category-gov-ru	194.226.90.15
+e-yakutia.ru	domain	allow	91.201.237.94	91.201.237.94		1606	category-gov-ru	91.201.237.94
+veb.ru	domain	blocked_timeout	178.248.239.115	178.248.239.115	tcp connect timeout; попыток: 2	64306	category-gov-ru	
+xn--d1acchc3adyj9k.xn--p1ai	domain	blocked_timeout	31.129.32.242	31.129.32.242	tcp connect timeout; попыток: 2	64263	category-gov-ru	
+tinkoffinsurance.ru	domain	allow	178.130.128.27	178.130.128.27		332	category-insurance-ru	178.130.128.27
+tinsurance.ru	domain	allow	178.130.128.27	178.130.128.27		373	category-insurance-ru	178.130.128.27
+ingos.ru	domain	blocked_timeout	195.245.206.101	195.245.206.101	tcp connect timeout; попыток: 2	64197	category-insurance-ru	
+renins.ru	domain	allow	155.212.234.79	155.212.234.79		369	category-insurance-ru	155.212.234.79
+reso.ru	domain	blocked_timeout	195.66.78.2	195.66.78.2	tcp connect timeout; попыток: 2	64226	category-insurance-ru	
+vsk.ru	domain	allow	185.71.67.58	185.71.67.58		356	category-insurance-ru	185.71.67.58
+makc.ru	domain	allow	178.176.229.208	178.176.229.208		1054	category-insurance-ru	178.176.229.208
+energogarant.ru	domain	allow	185.71.67.208	185.71.67.208		503	category-insurance-ru	185.71.67.208
+rgs.ru	domain	blocked_timeout	132.243.178.72	132.243.178.72	tcp connect timeout; попыток: 2	64243	category-insurance-ru	
+sogaz.ru	domain	blocked_timeout	185.173.80.30	185.173.80.30	tcp connect timeout; попыток: 2	64215	category-insurance-ru	
+alfastrah.ru	domain	blocked_timeout	185.65.151.250	185.65.151.250	tcp connect timeout; попыток: 2	64220	category-insurance-ru	
+renaissance.ru	domain	allow	87.226.166.137	87.226.166.137		592	category-insurance-ru	87.226.166.137
+autoins.ru	domain	blocked_timeout	90.156.206.245	90.156.206.245	tcp connect timeout; попыток: 2	64219	category-insurance-ru	
+amt-insurance.com	domain	allow	188.225.28.201	188.225.28.201		440	category-insurance-ru	188.225.28.201
+reso-med.com	domain	allow	185.71.67.195	185.71.67.195		735	category-insurance-ru	185.71.67.195
+tinkoffinsurancefuture.ru	domain	allow	178.130.128.27	178.130.128.27		377	category-insurance-ru	178.130.128.27
+tinsurancefuture.ru	domain	allow	178.130.128.27	178.130.128.27		349	category-insurance-ru	178.130.128.27
+sberbank-insurance.ru	domain	allow	185.169.155.195	185.169.155.195		371	category-insurance-ru	185.169.155.195
+sberbankins.ru	domain	blocked_timeout	85.112.98.143	85.112.98.143	tcp connect timeout; попыток: 2	64269	category-insurance-ru	
+psk.ru	domain	allow	178.248.233.86	178.248.233.86		1300	category-insurance-ru	178.248.233.86
+dom.gosuslugi.ru	domain	allow	217.107.108.114	217.107.108.114		632	category-jkh-ru	217.107.108.114
+mosenergosbyt.ru	domain	allow	195.82.140.164	195.82.140.164		542	category-jkh-ru	195.82.140.164
+nesk.ru	domain	blocked_timeout	188.43.92.25	188.43.92.25	tcp connect timeout; попыток: 2	64237	category-jkh-ru	
+cdek-am.com	domain	allow	155.212.234.107	155.212.234.107		468	category-logistics-ru	155.212.234.107
+cdek-bd.com	domain	allow	185.215.4.28	185.215.4.28		510	category-logistics-ru	185.215.4.28
+cdek-express.cn	domain	allow	176.57.66.95	176.57.66.95		985	category-logistics-ru	176.57.66.95
+cdek-express.in	domain	allow	185.215.4.28	185.215.4.28		604	category-logistics-ru	185.215.4.28
+cdek-express.uz	domain	allow	155.212.234.126	155.212.234.126		706	category-logistics-ru	155.212.234.126
+cdek-hk.com	domain	allow	185.215.4.28	185.215.4.28		492	category-logistics-ru	185.215.4.28
+cdek-il.com	domain	allow	185.215.4.28	185.215.4.28		540	category-logistics-ru	185.215.4.28
+cdek-th.com	domain	allow	185.215.4.28	185.215.4.28		561	category-logistics-ru	185.215.4.28
+cdek-tm.com	domain	allow	185.215.4.28	185.215.4.28		510	category-logistics-ru	185.215.4.28
+cdek.by	domain	blocked_timeout	212.67.25.16	212.67.25.16	tcp connect timeout; попыток: 2	64388	category-logistics-ru	
+cdek.ge	domain	allow	155.212.234.107	155.212.234.107		464	category-logistics-ru	155.212.234.107
+cdek.id	domain	allow	185.215.4.28	185.215.4.28		427	category-logistics-ru	185.215.4.28
+cdek.kg	domain	allow	155.212.234.107	155.212.234.107		630	category-logistics-ru	155.212.234.107
+cdek.kz	domain	blocked_timeout	212.67.24.4	212.67.24.4	tcp connect timeout; попыток: 2	64428	category-logistics-ru	
+cdek.media	domain	allow	185.215.4.20	185.215.4.20		484	category-logistics-ru	185.215.4.20
+cdek.ru	domain	allow	91.206.127.236	91.206.127.236		327	category-logistics-ru	91.206.127.236
+cdek.shopping	domain	allow	195.209.89.191	195.209.89.191 46.235.189.241 78.41.111.190		2102	category-logistics-ru	195.209.89.191 46.235.189.241 78.41.111.190
+cdek.vn	domain	allow	185.215.4.28	185.215.4.28		584	category-logistics-ru	185.215.4.28
+cdektr.com	domain	allow	185.215.4.28	185.215.4.28		644	category-logistics-ru	185.215.4.28
+dellin.ru	domain	allow	178.248.238.211	178.248.238.211		394	category-logistics-ru	178.248.238.211
+topdelivery.ru	domain	allow	81.177.165.117	81.177.165.117		401	category-logistics-ru	81.177.165.117
+pochta.ru	domain	allow	212.164.140.129	212.164.140.129 212.164.140.151 212.164.140.153		1267	category-logistics-ru	212.164.140.129 212.164.140.151 212.164.140.153
+russianpost.ru	domain	allow	91.215.36.177	91.215.36.177		518	category-logistics-ru	91.215.36.177
+boxberry.ru	domain	allow	5.45.196.38	5.45.196.38		491	category-logistics-ru	5.45.196.38
+baikalsr.ru	domain	blocked_timeout	185.178.210.41	185.178.210.41	tcp connect timeout; попыток: 2	64401	category-logistics-ru	
+jde.ru	domain	blocked_timeout	176.53.244.109	176.53.244.109	tcp connect timeout; попыток: 2	64258	category-logistics-ru	
+tk-kit.ru	domain	blocked_timeout	94.102.89.200	94.102.89.200	tcp connect timeout; попыток: 2	64251	category-logistics-ru	
+dpd.ru	domain	allow	185.169.155.177	185.169.155.177		512	category-logistics-ru	185.169.155.177
+ponyexpress.ru	domain	allow	91.206.127.163	91.206.127.163		710	category-logistics-ru	91.206.127.163
+ad-cdek.ru	domain	open_http	109.70.26.37	109.70.26.37 194.85.61.76	HTTP 200 ; попыток: 2	112434	category-logistics-ru	
+sberlogistics.ru	domain	allow	185.169.155.141	185.169.155.141		374	category-logistics-ru	185.169.155.141
+360.ru	domain	blocked_timeout	95.129.238.243	95.129.238.243	tcp connect timeout; попыток: 2	64238	category-media-ru	
+aif.ru	domain	allow	91.214.119.200	91.214.119.200 91.214.119.234		644	category-media-ru	91.214.119.200 91.214.119.234
+domashniy.ru	domain	blocked_timeout	155.212.235.134	155.212.235.134	tcp connect timeout; попыток: 2	64205	category-media-ru	
+dumatv.ru	domain	allow	193.107.234.251	193.107.234.251		760	category-media-ru	193.107.234.251
+friday.ru	domain	allow	185.178.210.70	185.178.210.70		373	category-media-ru	185.178.210.70
+gazeta.ru	domain	allow	81.19.72.0	81.19.72.0 81.19.72.1 81.19.72.2		768	category-media-ru	81.19.72.0 81.19.72.1 81.19.72.2
+iz.ru	domain	allow	185.178.208.4	185.178.208.4		349	category-media-ru	185.178.208.4
+kommersant.ru	domain	allow	178.248.238.19	178.248.238.19		419	category-media-ru	178.248.238.19
+kp.ru	domain	allow	185.71.64.65	185.71.64.65		344	category-media-ru	185.71.64.65
+lenta.ru	domain	allow	81.19.72.32	81.19.72.32 81.19.72.33 81.19.72.34		953	category-media-ru	81.19.72.32 81.19.72.33 81.19.72.34
+matchtv.ru	domain	allow	95.181.177.110	95.181.177.110		345	category-media-ru	95.181.177.110
+mir24.tv	domain	allow	195.128.157.168	195.128.157.168		827	category-media-ru	195.128.157.168
+mk.ru	domain	allow	85.193.70.155	85.193.70.155		405	category-media-ru	85.193.70.155
+muz-tv.ru	domain	blocked_timeout	155.212.235.135	155.212.235.135	tcp connect timeout; попыток: 2	64237	category-media-ru	
+newizv.ru	domain	allow	185.71.67.194	185.71.67.194		401	category-media-ru	185.71.67.194
+ntv.ru	domain	allow	185.129.100.162	185.129.100.162 185.129.100.166		635	category-media-ru	185.129.100.162 185.129.100.166
+radiomir.fm	domain	allow	195.128.157.168	195.128.157.168		979	category-media-ru	195.128.157.168
+radioplayer.ru	domain	allow	23.105.253.197	23.105.253.197		628	category-media-ru	23.105.253.197
+rbc.ru	domain	allow	178.248.235.46	178.248.235.46		310	category-media-ru	178.248.235.46
+ria.ru	domain	allow	194.190.139.47	194.190.139.47		866	category-media-ru	194.190.139.47
+spastv.ru	domain	blocked_timeout	89.223.25.35	89.223.25.35	tcp connect timeout; попыток: 2	64215	category-media-ru	
+soloviev.live	domain	blocked_timeout	90.156.201.46	90.156.201.113 90.156.201.36 90.156.201.38 90.156.201.46	tcp connect timeout; попыток: 2	256711	category-media-ru	
+sport24.ru	domain	blocked_timeout	178.248.238.127	178.248.238.127	tcp connect timeout; попыток: 2	64211	category-media-ru	
+tass.ru	domain	allow	91.221.165.118	91.221.165.118		462	category-media-ru	91.221.165.118
+tnt-online.ru	domain	blocked_timeout	91.207.59.163	91.207.59.163	tcp connect timeout; попыток: 2	64219	category-media-ru	
+sberpro.vedomosti.ru	domain	allow	185.216.195.147	185.216.195.147		292	category-media-ru	185.216.195.147
+vedomosti.ru	domain	allow	185.65.148.33	185.65.148.33		493	category-media-ru	185.65.148.33
+vitrina.tv	domain	allow	95.129.236.190	95.129.236.190		16534	category-media-ru	95.129.236.190
+vgtrk.ru	domain	blocked_timeout	185.65.150.49	185.65.150.49	tcp connect timeout; попыток: 2	64233	category-media-ru	
+tvzvezda.ru	domain	allow	95.129.232.3	95.129.232.3		816	category-media-ru	95.129.232.3
+rambler.ru	domain	allow	81.19.82.0	81.19.82.0 81.19.82.1 81.19.82.2		740	category-media-ru	81.19.82.0 81.19.82.1 81.19.82.2
+1tv.ru	domain	allow	178.248.233.188	178.248.233.188		277	category-media-ru	178.248.233.188
+ren.tv	domain	blocked_timeout	185.178.208.3	185.178.208.3	tcp connect timeout; попыток: 2	64276	category-media-ru	
+tvc.ru	domain	allow	178.248.233.127	178.248.233.127		351	category-media-ru	178.248.233.127
+5-tv.ru	domain	allow	91.215.42.192	91.215.42.192		337	category-media-ru	91.215.42.192
+tv3.ru	domain	allow	193.232.151.164	193.232.151.164		434	category-media-ru	193.232.151.164
+rg.ru	domain	allow	185.65.148.114	185.65.148.114		367	category-media-ru	185.65.148.114
+rusradio.ru	domain	allow	178.248.232.163	178.248.232.163		434	category-media-ru	178.248.232.163
+europaplus.ru	domain	blocked_timeout	188.246.228.26	188.246.228.26	tcp connect timeout; попыток: 2	64236	category-media-ru	
+retrofm.ru	domain	blocked_timeout	37.139.62.51	37.139.62.51	tcp connect timeout; попыток: 2	64258	category-media-ru	
+habr.com	domain	blocked_timeout	178.248.237.68	178.248.237.68	tcp connect timeout; попыток: 2	64195	category-media-ru	
+ctc.ru	domain	allow	91.206.127.24	91.206.127.24		334	category-media-ru	91.206.127.24
+forbes.ru	domain	blocked_timeout	5.252.32.223	5.252.32.223	tcp connect timeout; попыток: 2	64210	category-media-ru	
+1tv.com	domain	allow	185.129.100.25	185.129.100.25		442	category-media-ru	185.129.100.25
+1917live.red	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		869	category-media-ru	185.79.236.160 89.191.237.183
+actualidad-rt.com	domain	allow	89.191.237.193	89.191.237.193		453	category-media-ru	89.191.237.193
+ahilesva.info	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		605	category-media-ru	185.79.236.160 89.191.237.183
+arabicrt.ru	domain	allow	89.191.237.182	185.79.236.168 89.191.237.182		8439	category-media-ru	89.191.237.182
+baranky.com	domain	allow	89.191.237.151	185.79.236.51 89.191.237.151		8391	category-media-ru	89.191.237.151
+book1917.live	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		758	category-media-ru	185.79.236.160 89.191.237.183
+de-rt.com	domain	allow	89.191.237.195	89.191.237.195		471	category-media-ru	89.191.237.195
+de-rt.org	domain	allow	89.191.237.195	89.191.237.195		492	category-media-ru	89.191.237.195
+de-rtnews.com	domain	allow	185.79.236.191	185.79.236.191		408	category-media-ru	185.79.236.191
+de-rtnews.net	domain	allow	89.191.237.195	89.191.237.195		477	category-media-ru	89.191.237.195
+dert.online	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		734	category-media-ru	185.79.236.191 89.191.237.195
+dert.site	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		754	category-media-ru	185.79.236.191 89.191.237.195
+dert.tech	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		780	category-media-ru	185.79.236.191 89.191.237.195
+drobbox.pro	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		690	category-media-ru	185.79.236.160 89.191.237.183
+es-rt.com	domain	allow	185.79.236.175	185.79.236.175 89.191.237.193		580	category-media-ru	185.79.236.175 89.191.237.193
+esrt.online	domain	allow	185.79.236.175	185.79.236.175 89.191.237.193		795	category-media-ru	185.79.236.175 89.191.237.193
+esrt.press	domain	allow	185.79.236.175	185.79.236.175 89.191.237.193		807	category-media-ru	185.79.236.175 89.191.237.193
+esrt.site	domain	allow	178.176.128.128	178.176.128.128		448	category-media-ru	178.176.128.128
+esrt.space	domain	allow	178.176.128.128	178.176.128.128		344	category-media-ru	178.176.128.128
+esrt.tech	domain	allow	185.79.236.175	185.79.236.175 89.191.237.193		665	category-media-ru	185.79.236.175 89.191.237.193
+esrt.website	domain	allow	178.176.128.128	178.176.128.128		493	category-media-ru	178.176.128.128
+freeassange.tech	domain	allow	185.79.236.191	185.79.236.191		486	category-media-ru	185.79.236.191
+freede.tech	domain	allow	89.191.237.195	89.191.237.195		428	category-media-ru	89.191.237.195
+freedert.online	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		797	category-media-ru	185.79.236.191 89.191.237.195
+gatewaytorussia.ru	domain	allow	89.191.237.151	185.79.236.51 89.191.237.151		8476	category-media-ru	89.191.237.151
+gw2ru.com	domain	blocked_timeout	185.79.236.51	185.79.236.51	tcp connect timeout; попыток: 2	64438	category-media-ru	
+kanzlerdaddy.ru	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		563	category-media-ru	185.79.236.160 89.191.237.183
+noticias-rt.com	domain	allow	185.79.236.175	185.79.236.175 89.191.237.193		749	category-media-ru	185.79.236.175 89.191.237.193
+notimundo.press	domain	allow	185.79.236.175	185.79.236.175 89.191.237.193		746	category-media-ru	185.79.236.175 89.191.237.193
+oknovrossiu.ru	domain	allow	89.191.237.151	185.79.236.51 89.191.237.151		8371	category-media-ru	89.191.237.151
+pobeda.page	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		794	category-media-ru	185.79.236.160 89.191.237.183
+romanovs100.com	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		809	category-media-ru	185.79.236.160 89.191.237.183
+rt-school.online	domain	allow	178.177.17.227	178.177.17.227		374	category-media-ru	178.177.17.227
+rt.com	domain	allow	91.215.41.4	91.215.41.4		385	category-media-ru	91.215.41.4
+rt.rs	domain	allow	91.215.41.13	91.215.41.13		651	category-media-ru	91.215.41.13
+rtarabic.com	domain	blocked_timeout	185.79.236.60	185.79.236.60	tcp connect timeout; попыток: 2	64344	category-media-ru	
+rtarabic.net	domain	allow	89.191.237.191	185.79.236.173 89.191.237.191		8640	category-media-ru	89.191.237.191
+rtarabic.org	domain	allow	89.191.237.191	185.79.236.173 89.191.237.191		8510	category-media-ru	89.191.237.191
+rtarabic.ru	domain	allow	89.191.237.191	185.79.236.173 89.191.237.191		8503	category-media-ru	89.191.237.191
+rtbrasil.com	domain	blocked_timeout	185.79.236.157	185.79.236.157	tcp connect timeout; попыток: 2	64249	category-media-ru	
+rtbrasil.info	domain	allow	89.191.237.157	185.79.236.157 89.191.237.157		8466	category-media-ru	89.191.237.157
+rtde.agency	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		1092	category-media-ru	185.79.236.191 89.191.237.195
+rtde.expert	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		787	category-media-ru	185.79.236.191 89.191.237.195
+rtde.info	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		804	category-media-ru	185.79.236.191 89.191.237.195
+rtde.life	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		754	category-media-ru	185.79.236.191 89.191.237.195
+rtde.live	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		745	category-media-ru	185.79.236.191 89.191.237.195
+rtde.me	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		793	category-media-ru	185.79.236.191 89.191.237.195
+rtde.media	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		842	category-media-ru	185.79.236.191 89.191.237.195
+rtde.online	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		777	category-media-ru	185.79.236.191 89.191.237.195
+rtde.org	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		742	category-media-ru	185.79.236.191 89.191.237.195
+rtde.press	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		750	category-media-ru	185.79.236.191 89.191.237.195
+rtde.site	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		807	category-media-ru	185.79.236.191 89.191.237.195
+rtde.team	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		746	category-media-ru	185.79.236.191 89.191.237.195
+rtde.tech	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		710	category-media-ru	185.79.236.191 89.191.237.195
+rtde.website	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		767	category-media-ru	185.79.236.191 89.191.237.195
+rtde.world	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		750	category-media-ru	185.79.236.191 89.191.237.195
+rtde.xyz	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		712	category-media-ru	185.79.236.191 89.191.237.195
+rtdefree.info	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		739	category-media-ru	185.79.236.191 89.191.237.195
+rtdefree.me	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		677	category-media-ru	185.79.236.191 89.191.237.195
+rtdefree.online	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		744	category-media-ru	185.79.236.191 89.191.237.195
+rtdefree.tech	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		741	category-media-ru	185.79.236.191 89.191.237.195
+rtdoc.tv	domain	allow	91.215.41.11	91.215.41.11		459	category-media-ru	91.215.41.11
+rtdocumentary.online	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		747	category-media-ru	185.79.236.160 89.191.237.183
+rtenafrique.tv	domain	allow	89.191.237.196	185.79.236.192 89.191.237.196		8428	category-media-ru	89.191.237.196
+rtenfrancais.tv	domain	allow	91.215.41.17	91.215.41.17		390	category-media-ru	91.215.41.17
+rtenfrance.tv	domain	allow	178.176.128.128	178.176.128.128		357	category-media-ru	178.176.128.128
+rtespanol.com	domain	allow	185.79.236.175	185.79.236.175 89.191.237.193		760	category-media-ru	185.79.236.175 89.191.237.193
+rtfrance.tv	domain	allow	89.191.237.196	185.79.236.192 89.191.237.196		8445	category-media-ru	89.191.237.196
+rtnewsde.com	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		836	category-media-ru	185.79.236.191 89.191.237.195
+rtnewsde.online	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		778	category-media-ru	185.79.236.191 89.191.237.195
+rtnewsde.pro	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		772	category-media-ru	185.79.236.191 89.191.237.195
+rtnewsde.site	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		832	category-media-ru	185.79.236.191 89.191.237.195
+rtnewsde.tech	domain	allow	185.79.236.191	185.79.236.191 89.191.237.195		849	category-media-ru	185.79.236.191 89.191.237.195
+rtnewsru.com	domain	allow	89.191.237.192	185.79.236.174 89.191.237.192		8487	category-media-ru	89.191.237.192
+rtrunews.com	domain	allow	89.191.237.192	185.79.236.174 89.191.237.192		8427	category-media-ru	89.191.237.192
+rtxv.ru	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		663	category-media-ru	185.79.236.160 89.191.237.183
+runewsrt.com	domain	allow	89.191.237.192	185.79.236.174 89.191.237.192		8443	category-media-ru	89.191.237.192
+ruptly.agency	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64346	category-media-ru	
+rurtnews.com	domain	allow	89.191.237.192	185.79.236.174 89.191.237.192		8511	category-media-ru	89.191.237.192
+russiabeyond.com	domain	allow	89.191.237.151	185.79.236.51 89.191.237.151		8415	category-media-ru	89.191.237.151
+russiaislove.com	domain	allow	89.191.237.151	185.79.236.51 89.191.237.151		8380	category-media-ru	89.191.237.151
+russiatoday.ru	domain	allow	89.191.237.194	89.191.237.194		434	category-media-ru	89.191.237.194
+sentry.iptv.rt.ru	domain	allow	87.226.155.212	87.226.155.212		355	category-media-ru	87.226.155.212
+shop-rt.com	domain	allow	91.215.41.3	91.215.41.3		491	category-media-ru	91.215.41.3
+slavicstar.com	domain	allow	89.191.237.151	185.79.236.51 89.191.237.151		8347	category-media-ru	89.191.237.151
+sn-esp.site	domain	allow	185.79.236.175	185.79.236.175 89.191.237.193		579	category-media-ru	185.79.236.175 89.191.237.193
+swentr.site	domain	allow	89.191.237.192	185.79.236.174 89.191.237.192		8494	category-media-ru	89.191.237.192
+watchingthehawks.com	domain	allow	89.191.237.182	185.79.236.168 89.191.237.182		8388	category-media-ru	89.191.237.182
+xn--c1acbl2abdlkab1og.xn--p1ai	domain	allow	194.190.139.72	194.190.139.72		453	category-media-ru	194.190.139.72
+b2c-digest.ru	domain	allow	195.209.82.229	195.209.82.229 212.193.152.80 37.220.161.251 37.220.163.23		1460	category-media-ru	195.209.82.229 212.193.152.80 37.220.161.251 37.220.163.23
+baltnews.com	domain	allow	194.190.139.86	194.190.139.86		470	category-media-ru	194.190.139.86
+baltnews.lt	domain	allow	194.190.139.86	194.190.139.86		426	category-media-ru	194.190.139.86
+ferra.ru	domain	allow	81.19.72.52	81.19.72.52 81.19.72.53 81.19.72.54 81.19.72.55		1008	category-media-ru	81.19.72.52 81.19.72.53 81.19.72.54 81.19.72.55
+hardware.ru	domain	allow	81.19.72.52	81.19.72.52 81.19.72.53 81.19.72.54 81.19.72.55		1009	category-media-ru	81.19.72.52 81.19.72.53 81.19.72.54 81.19.72.55
+ixbt.media	domain	allow	185.215.4.27	185.215.4.27		606	category-media-ru	185.215.4.27
+ixbt.ru	domain	allow	81.19.72.52	81.19.72.52 81.19.72.53 81.19.72.54 81.19.72.55		1062	category-media-ru	81.19.72.52 81.19.72.53 81.19.72.54 81.19.72.55
+russoutdoor.ru	domain	allow	185.62.202.10	185.62.202.10		354	category-media-ru	185.62.202.10
+rbth.com	domain	allow	89.191.237.151	185.79.236.51 89.191.237.151		8495	category-media-ru	89.191.237.151
+seclab.lat	domain	allow	178.248.236.145	178.248.236.145		395	category-media-ru	178.248.236.145
+securitylab.ru	domain	allow	178.248.236.145	178.248.236.145		305	category-media-ru	178.248.236.145
+radiosputnik.ria.ru	domain	allow	194.190.139.47	194.190.139.47		381	category-media-ru	194.190.139.47
+radiosputnik.ru	domain	allow	194.190.139.4	194.190.139.4		427	category-media-ru	194.190.139.4
+sputnikglobe.com	domain	allow	194.190.139.3	194.190.139.3		476	category-media-ru	194.190.139.3
+sputnikimages.com	domain	allow	91.206.127.25	91.206.127.25		420	category-media-ru	91.206.127.25
+sputnikmediabank.com	domain	allow	91.206.127.25	91.206.127.25		597	category-media-ru	91.206.127.25
+sputniknews.com	domain	allow	194.190.139.3	194.190.139.3		398	category-media-ru	194.190.139.3
+thequestion.ru	domain	allow	213.180.204.242	213.180.204.242		447	category-media-ru	213.180.204.242
+tok.media	domain	allow	194.190.139.88	194.190.139.88		446	category-media-ru	194.190.139.88
+uma.media	domain	allow	81.161.98.179	155.212.235.232 81.161.98.179		8478	category-media-ru	81.161.98.179
+inosmi.ru	domain	allow	194.190.139.41	194.190.139.41		420	category-media-ru	194.190.139.41
+patriarchia.ru	domain	allow	95.129.232.101	95.129.232.101		406	category-media-ru	95.129.232.101
+posledovania.ru	domain	allow	151.236.72.248	151.236.72.248		672	category-media-ru	151.236.72.248
+xn--80adfddrquddgz.xn--p1ai	domain	allow	31.31.197.139	31.31.197.139		455	category-media-ru	31.31.197.139
+restream.ru	domain	allow	212.193.153.152	212.193.153.152 212.193.153.157 37.220.163.154		854	category-media-ru	212.193.153.152 212.193.153.157 37.220.163.154
+stv.ru	domain	open_http	109.70.26.37	109.70.26.37 194.85.61.76	HTTP 200 ; попыток: 2	112460	category-media-ru	
+t-j.ru	domain	allow	178.248.232.177	178.248.232.177		321	category-media-ru	178.248.232.177
+tinkoffjournal.ru	domain	allow	178.248.232.177	178.248.232.177		326	category-media-ru	178.248.232.177
+ukraina.ru	domain	allow	185.169.155.233	185.169.155.233		637	category-media-ru	185.169.155.233
+3dnews.ru	domain	allow	185.65.149.96	185.65.149.96		352	category-media-ru	185.65.149.96
+xn--80aglfyfk.xn--p1ai	domain	blocked_timeout	185.70.104.105	185.70.104.105	tcp connect timeout; попыток: 2	64271	category-media-ru	
+xn--80aglzei.xn--p1ai	domain	blocked_timeout	185.70.104.105	185.70.104.105	tcp connect timeout; попыток: 2	64289	category-media-ru	
+xn--b1agatafrepfl.xn--p1ai	domain	blocked_timeout	185.70.104.105	185.70.104.105	tcp connect timeout; попыток: 2	64252	category-media-ru	
+xn--b1agpaeoen.xn--p1ai	domain	blocked_timeout	185.70.104.105	185.70.104.105	tcp connect timeout; попыток: 2	64309	category-media-ru	
+xn--b1agzk.xn--p1ai	domain	blocked_timeout	185.70.104.105	185.70.104.105	tcp connect timeout; попыток: 2	64272	category-media-ru	
+xn--b1agzk9c.xn--p1ai	domain	blocked_timeout	185.70.104.105	185.70.104.105	tcp connect timeout; попыток: 2	64276	category-media-ru	
+servernews.ru	domain	allow	185.65.149.96	185.65.149.96		359	category-media-ru	185.65.149.96
+pravoslavie.ru	domain	blocked_timeout	178.248.238.199	178.248.238.199	tcp connect timeout; попыток: 2	64287	category-media-ru	
+tomsk.ru	domain	blocked_timeout	78.140.23.91	78.140.23.91	tcp connect timeout; попыток: 2	64287	category-media-ru	
+vc.ru	domain	allow	185.65.149.135	185.65.149.135		876	category-media-ru	185.65.149.135
+kurgan.ru	domain	blocked_timeout	141.8.192.184	141.8.192.184	tcp connect timeout; попыток: 2	64238	category-media-ru	
+mamadeti.ru	domain	allow	185.65.148.202	185.65.148.202		732	category-medicine-ru	185.65.148.202
+medsi.ru	domain	allow	212.109.215.214	212.109.215.214		705	category-medicine-ru	212.109.215.214
+smartmed.pro	domain	allow	212.109.215.139	212.109.215.139 213.108.128.246		8755	category-medicine-ru	212.109.215.139
+invitro.ru	domain	blocked_timeout	185.129.103.93	185.129.103.93	tcp connect timeout; попыток: 2	64257	category-medicine-ru	
+gemotest.ru	domain	blocked_timeout	185.11.199.148	185.11.199.148	tcp connect timeout; попыток: 2	64258	category-medicine-ru	
+apteka.ru	domain	blocked_timeout	178.248.238.97	178.248.238.97	tcp connect timeout; попыток: 2	64251	category-medicine-ru	
+eapteka.ru	domain	allow	195.209.82.243	195.209.82.243 37.220.162.231 37.220.165.220		1281	category-medicine-ru	195.209.82.243 37.220.162.231 37.220.165.220
+zdravcity.ru	domain	blocked_timeout	185.178.208.215	185.178.208.215	tcp connect timeout; попыток: 2	64219	category-medicine-ru	
+docdoc.ru	domain	allow	109.238.88.151	109.238.88.151		718	category-medicine-ru	109.238.88.151
+sberhealth.ru	domain	allow	91.206.127.224	91.206.127.224		459	category-medicine-ru	91.206.127.224
+aptekamos.ru	domain	blocked_timeout	185.165.123.34	185.165.123.34	tcp connect timeout; попыток: 2	64265	category-medicine-ru	
+prodoctorov.ru	domain	allow	91.221.164.73	91.221.164.73		500	category-medicine-ru	91.221.164.73
+aptekiplus.ru	domain	allow	178.248.232.66	178.248.232.66		317	category-medicine-ru	178.248.232.66
+eaptechka.online	domain	allow	37.140.192.68	37.140.192.68		429	category-medicine-ru	37.140.192.68
+genotek.ru	domain	allow	138.16.240.67	138.16.240.67		319	category-medicine-ru	138.16.240.67
+gorzdrav.org	domain	allow	185.71.64.131	185.71.64.131		404	category-medicine-ru	185.71.64.131
+gorzdrav.spb.ru	domain	allow	46.243.177.93	46.243.177.93		544	category-medicine-ru	46.243.177.93
+mosgorzdrav.ru	domain	allow	212.45.30.1	212.45.30.1 212.45.30.2 212.45.30.3		2990	category-medicine-ru	212.45.30.1 212.45.30.2 212.45.30.3
+zub.ru	domain	allow	95.129.232.55	95.129.232.55		685	category-medicine-ru	95.129.232.55
+farmlend.ru	domain	allow	178.248.232.109	178.248.232.109		328	category-medicine-ru	178.248.232.109
+megapteka.ru	domain	blocked_timeout	178.248.238.243	178.248.238.243	tcp connect timeout; попыток: 2	64186	category-medicine-ru	
+planetazdorovo.ru	domain	blocked_timeout	178.248.235.161	178.248.235.161	tcp connect timeout; попыток: 2	64200	category-medicine-ru	
+av.ru	domain	allow	109.238.90.194	109.238.90.194		313	category-retail-ru	109.238.90.194
+auchan.ru	domain	allow	178.248.232.180	178.248.232.180		488	category-retail-ru	178.248.232.180
+bristol.ru	domain	allow	178.248.233.140	178.248.233.140		372	category-retail-ru	178.248.233.140
+burgerkingrus.ru	domain	allow	194.190.0.37	194.190.0.37		302	category-retail-ru	194.190.0.37
+detmir.ru	domain	allow	95.129.232.159	95.129.232.159		298	category-retail-ru	95.129.232.159
+dixy.ru	domain	allow	178.248.233.46	178.248.233.46		590	category-retail-ru	178.248.233.46
+dns-shop.ru	domain	allow	185.65.148.196	185.65.148.196		258	category-retail-ru	185.65.148.196
+dodois.com	domain	blocked_timeout	150.171.109.195	150.171.109.195	tcp connect timeout; попыток: 2	64251	category-retail-ru	
+dodopizza.com	domain	allow	91.221.165.34	91.221.165.34		500	category-retail-ru	91.221.165.34
+dodopizza.ru	domain	allow	91.221.164.120	91.221.164.120		365	category-retail-ru	91.221.164.120
+dostaevsky.ru	domain	blocked_tls_timeout	178.248.236.74	178.248.236.74	tls handshake timeout; попыток: 2	66354	category-retail-ru	
+evrasia.rest	domain	blocked_timeout	217.197.238.66	217.197.238.66	tcp connect timeout; попыток: 2	64288	category-retail-ru	
+vkusnoitochka.ru	domain	allow	185.65.148.127	185.65.148.127 185.65.149.127		1917	category-retail-ru	185.65.148.127 185.65.149.127
+fix-price.com	domain	blocked_timeout	89.208.86.157	37.139.43.125 89.208.86.157	tcp connect timeout; попыток: 2	128329	category-retail-ru	
+krasyar.ru	domain	allow	178.248.239.241	178.248.239.241		372	category-retail-ru	178.248.239.241
+lemanapro.ru	domain	blocked_timeout	185.65.151.100	185.65.151.100	tcp connect timeout; попыток: 2	64207	category-retail-ru	
+lenta.com	domain	allow	178.248.232.88	178.248.232.88		369	category-retail-ru	178.248.232.88
+lenta.tech	domain	blocked_timeout	185.65.150.60	185.65.150.60	tcp connect timeout; попыток: 2	64291	category-retail-ru	
+kazanexpress.ru	domain	blocked_timeout	158.160.102.60	158.160.102.60	tcp connect timeout; попыток: 2	64318	category-retail-ru	
+magnit.ru	domain	allow	155.212.234.29	155.212.234.29		844	category-retail-ru	155.212.234.29
+mm.ru	domain	blocked_timeout	158.160.102.60	158.160.102.60	tcp connect timeout; попыток: 2	64301	category-retail-ru	
+metro-cc.ru	domain	allow	95.181.177.3	95.181.177.3		1310	category-retail-ru	95.181.177.3
+5ka.ru	domain	allow	91.221.164.42	91.221.164.42		301	category-retail-ru	91.221.164.42
+5post.market	domain	allow	193.232.108.210	193.232.108.210		425	category-retail-ru	193.232.108.210
+ads.x5.ru	domain	allow	91.206.100.25	91.206.100.25		338	category-retail-ru	91.206.100.25
+ads.x5media.ru	domain	allow	91.206.100.31	91.206.100.31		290	category-retail-ru	91.206.100.31
+chizhik.club	domain	allow	91.221.164.93	91.221.164.93		432	category-retail-ru	91.221.164.93
+clubx5.ru	domain	allow	193.232.108.22	193.232.108.22		344	category-retail-ru	193.232.108.22
+dialogx5.ru	domain	open_http	109.70.26.37	109.70.26.37 194.85.61.76	HTTP 200 ; попыток: 2	112459	category-retail-ru	
+e5.ru	domain	allow	188.72.103.101	188.72.103.101		557	category-retail-ru	188.72.103.101
+fivepost.ru	domain	allow	193.232.108.16	193.232.108.16		327	category-retail-ru	193.232.108.16
+idx5.ru	domain	allow	193.232.108.22	193.232.108.22		382	category-retail-ru	193.232.108.22
+jx5.ru	domain	allow	188.72.103.101	188.72.103.101		525	category-retail-ru	188.72.103.101
+keyx5.ru	domain	allow	193.232.108.22	193.232.108.22		357	category-retail-ru	193.232.108.22
+mnogolososya.ru	domain	blocked_timeout	158.160.150.74	158.160.150.74	tcp connect timeout; попыток: 2	64245	category-retail-ru	
+myapelsin.ru	domain	allow	193.232.108.68	193.232.108.68		502	category-retail-ru	193.232.108.68
+okolo.app	domain	allow	46.173.21.100	46.173.21.100 46.173.21.101 46.173.21.99		868	category-retail-ru	46.173.21.100 46.173.21.101 46.173.21.99
+perekrestok.ru	domain	allow	109.238.90.201	109.238.90.201		400	category-retail-ru	109.238.90.201
+sentry.x5.ru	domain	allow	91.206.100.17	91.206.100.17		353	category-retail-ru	91.206.100.17
+x5.com	domain	blocked_timeout	85.10.159.177	85.10.159.177	tcp connect timeout; попыток: 2	64443	category-retail-ru	
+x5.ru	domain	allow	91.206.100.17	91.206.100.17		358	category-retail-ru	91.206.100.17
+x5.tech	domain	allow	91.206.100.17	91.206.100.17		541	category-retail-ru	91.206.100.17
+x5club.ru	domain	allow	193.232.108.201	193.232.108.201		650	category-retail-ru	193.232.108.201
+x5id.ru	domain	allow	91.206.100.36	91.206.100.36		391	category-retail-ru	91.206.100.36
+x5l.ru	domain	allow	188.72.103.101	188.72.103.101		467	category-retail-ru	188.72.103.101
+x5media.ru	domain	allow	176.57.65.141	176.57.65.141		852	category-retail-ru	176.57.65.141
+x5paket.ru	domain	allow	193.232.108.16	193.232.108.16		371	category-retail-ru	193.232.108.16
+x5q.ru	domain	allow	188.72.103.101	188.72.103.101		483	category-retail-ru	188.72.103.101
+x5w.ru	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64250	category-retail-ru	
+krasnoeibeloe.ru	domain	allow	95.181.177.105	95.181.177.105		899	category-retail-ru	95.181.177.105
+okmarket.ru	domain	blocked_timeout	213.165.196.127	213.165.196.127	tcp connect timeout; попыток: 2	64284	category-retail-ru	
+rostics.ru	domain	allow	212.193.152.179	212.193.152.179 212.193.152.232 212.193.152.243 37.220.161.187		1121	category-retail-ru	212.193.152.179 212.193.152.232 212.193.152.243 37.220.161.187
+unirest.tech	domain	blocked_timeout	51.250.45.50	51.250.45.50	tcp connect timeout; попыток: 2	64318	category-retail-ru	
+ilovesakura.ru	domain	blocked_timeout	178.248.235.113	178.248.235.113	tcp connect timeout; попыток: 2	64421	category-retail-ru	
+myspar.ru	domain	allow	185.165.123.103	185.165.123.103		502	category-retail-ru	185.165.123.103
+sushiwok.ru	domain	blocked_timeout	138.16.207.46	138.16.207.46	tcp connect timeout; попыток: 2	64267	category-retail-ru	
+winelab.ru	domain	blocked_timeout	178.248.238.7	178.248.238.7	tcp connect timeout; попыток: 2	64231	category-retail-ru	
+vkusvill.ru	domain	allow	178.248.232.221	178.248.232.221		952	category-retail-ru	178.248.232.221
+mvideo.ru	domain	allow	185.71.67.88	185.71.67.88		304	category-retail-ru	185.71.67.88
+citilink.ru	domain	blocked_timeout	178.248.234.66	178.248.234.66	tcp connect timeout; попыток: 2	64208	category-retail-ru	
+goldapple.ru	domain	allow	195.209.90.166	195.209.90.166 195.209.92.146 212.193.153.24 37.220.162.254		1784	category-retail-ru	195.209.90.166 195.209.92.146 212.193.153.24 37.220.162.254
+letu.ru	domain	allow	37.220.162.232	37.220.162.232 37.220.165.162 37.220.165.219		2574	category-retail-ru	37.220.162.232 37.220.165.162 37.220.165.219
+rivegosh.ru	domain	blocked_timeout	82.97.243.107	82.97.243.107	tcp connect timeout; попыток: 2	64301	category-retail-ru	
+sportmaster.ru	domain	allow	178.248.232.80	178.248.232.80		412	category-retail-ru	178.248.232.80
+eldorado.ru	domain	allow	185.71.67.56	185.71.67.56		381	category-retail-ru	185.71.67.56
+petrovich.ru	domain	allow	78.155.198.17	78.155.198.17		372	category-retail-ru	78.155.198.17
+vseinstrumenti.ru	domain	allow	185.169.155.85	185.169.155.85		373	category-retail-ru	185.169.155.85
+ostin.com	domain	allow	178.248.232.245	178.248.232.245		788	category-retail-ru	178.248.232.245
+sokolov.ru	domain	allow	178.248.232.167	178.248.232.167		365	category-retail-ru	178.248.232.167
+ixbt.shop	domain	allow	176.57.64.62	176.57.64.62		447	category-retail-ru	176.57.64.62
+stolichki.ru	domain	allow	109.238.88.146	109.238.88.146		752	category-retail-ru	109.238.88.146
+1c-bitrix.ru	domain	allow	178.248.233.117	178.248.233.117		348	category-services-ru	178.248.233.117
+1c.ru	domain	allow	185.12.152.144	185.12.152.144		533	category-services-ru	185.12.152.144
+1cfresh.com	domain	allow	185.98.85.241	185.98.85.241 193.32.190.194		8487	category-services-ru	185.98.85.241
+bitrix24.ru	domain	blocked_timeout	178.248.238.120	178.248.238.120	tcp connect timeout; попыток: 2	64215	category-services-ru	
+bitrix24.tech	domain	blocked_timeout	178.248.238.120	178.248.238.120	tcp connect timeout; попыток: 2	64316	category-services-ru	
+2gis.ae	domain	allow	91.236.51.50	91.236.51.50		702	category-services-ru	91.236.51.50
+2gis.am	domain	allow	91.236.51.50	91.236.51.50		540	category-services-ru	91.236.51.50
+2gis.az	domain	allow	91.236.51.50	91.236.51.50		831	category-services-ru	91.236.51.50
+2gis.by	domain	allow	91.236.51.50	91.236.51.50		720	category-services-ru	91.236.51.50
+2gis.com	domain	allow	91.236.51.50	91.236.51.50		400	category-services-ru	91.236.51.50
+2gis.ge	domain	allow	91.236.51.50	91.236.51.50		504	category-services-ru	91.236.51.50
+2gis.kg	domain	allow	91.236.51.50	91.236.51.50		691	category-services-ru	91.236.51.50
+2gis.ru	domain	allow	91.236.51.50	91.236.51.50		417	category-services-ru	91.236.51.50
+2gis.tj	domain	allow	91.236.51.50	91.236.51.50		647	category-services-ru	91.236.51.50
+2gis.uz	domain	allow	91.236.51.50	91.236.51.50		459	category-services-ru	91.236.51.50
+atomen.ru	domain	blocked_timeout	185.179.36.228	185.179.36.228	tcp connect timeout; попыток: 2	64281	category-services-ru	
+belkacar.ru	domain	allow	94.139.240.134	94.139.240.134 94.139.240.135		634	category-services-ru	94.139.240.134 94.139.240.135
+delimobil.ru	domain	allow	178.248.237.193	178.248.237.193		300	category-services-ru	178.248.237.193
+markirovka.ru	domain	allow	91.215.43.140	91.215.43.140		812	category-services-ru	91.215.43.140
+meteum.ai	domain	allow	213.180.193.146	213.180.193.146		488	category-services-ru	213.180.193.146
+citydrive.ru	domain	allow	178.248.239.67	178.248.239.67		734	category-services-ru	178.248.239.67
+crrintegro.ru	domain	allow	91.221.164.212	91.221.164.212		665	category-services-ru	91.221.164.212
+csat.ru	domain	allow	195.149.197.11	195.149.197.11		352	category-services-ru	195.149.197.11
+dmclk.ru	domain	blocked_timeout	194.58.112.174	194.58.112.174	tcp connect timeout; попыток: 2	64218	category-services-ru	
+domclick.ru	domain	blocked_timeout	178.248.234.210	178.248.234.210	tcp connect timeout; попыток: 2	64196	category-services-ru	
+evotor.ru	domain	allow	185.170.207.139	185.170.207.139		421	category-services-ru	185.170.207.139
+f6.ru	domain	blocked_timeout	84.38.189.59	84.38.188.134 84.38.189.59	tcp connect timeout; попыток: 2	128433	category-services-ru	
+facct.ru	domain	blocked_timeout	77.223.101.245	77.223.101.245	tcp connect timeout; попыток: 2	64245	category-services-ru	
+giga.chat	domain	blocked_timeout	178.248.234.251	178.248.234.251	tcp connect timeout; попыток: 2	64492	category-services-ru	
+gismeteo.ru	domain	allow	31.172.76.57	31.172.76.57 31.172.76.58 31.172.76.59 31.172.76.60		8908	category-services-ru	31.172.76.57 31.172.76.59 31.172.76.60
+gpmdi.ru	domain	allow	176.57.66.94	176.57.66.94		417	category-services-ru	176.57.66.94
+gpnbonus.ru	domain	blocked_timeout	213.221.41.242	213.221.41.242	tcp connect timeout; попыток: 2	64222	category-services-ru	
+hh.ru	domain	allow	94.124.200.0	94.124.200.0		768	category-services-ru	94.124.200.0
+hr-link.ru	domain	allow	176.57.66.112	176.57.66.112		384	category-services-ru	176.57.66.112
+iitrust.ru	domain	allow	193.162.30.87	193.162.30.87		579	category-services-ru	193.162.30.87
+jivo.ru	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64269	category-services-ru	
+jivochat.com	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64368	category-services-ru	
+jivosite.com	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64324	category-services-ru	
+activate.activation-v2.kaspersky.com	domain	allow	93.159.229.150	77.74.182.140 93.159.229.150		8587	category-services-ru	93.159.229.150
+activation-v2.geo.kaspersky.com	domain	allow	93.159.229.150	77.74.182.140 93.159.229.150		8490	category-services-ru	93.159.229.150
+activation-v2.kaspersky.com	domain	allow	93.159.229.150	77.74.182.140 93.159.229.150		8350	category-services-ru	93.159.229.150
+crl.kaspersky.com	domain	allow	212.8.233.173	193.238.132.7 212.8.233.173 79.133.169.9		8579	category-services-ru	212.8.233.173 79.133.169.9
+dc1-cert.ksn.kaspersky-labs.com	domain	allow	79.133.168.56	193.238.132.57 193.238.133.12 79.133.168.56 79.133.169.142 79.133.170.5 79.133.170.66 79.133.170.69 79.133.171.60		17501	category-services-ru	79.133.168.56 79.133.169.142 79.133.170.5 79.133.170.66 79.133.170.69 79.133.171.60
+dc1-file.ksn.kaspersky-labs.com	domain	allow	79.133.168.9	193.238.132.57 193.238.132.60 193.238.132.8 79.133.168.9 79.133.169.139 79.133.169.145 79.133.169.30 79.133.171.57		25210	category-services-ru	79.133.168.9 79.133.169.139 79.133.169.145 79.133.169.30 79.133.171.57
+dc1-pp.ksn.kaspersky-labs.com	domain	allow	79.133.168.53	79.133.168.53 79.133.168.56 79.133.169.142 79.133.169.145 79.133.169.30 79.133.170.5 79.133.170.66 79.133.171.22		1755	category-services-ru	79.133.168.53 79.133.168.56 79.133.169.142 79.133.169.145 79.133.169.30 79.133.170.5 79.133.170.66 79.133.171.22
+dc1-st.ksn.kaspersky-labs.com	domain	allow	79.133.168.9	193.238.132.54 79.133.168.9 79.133.169.142 79.133.169.145 79.133.169.30 79.133.170.69 79.133.171.22 79.133.171.57		9656	category-services-ru	79.133.168.9 79.133.169.142 79.133.169.145 79.133.169.30 79.133.170.69 79.133.171.22 79.133.171.57
+dc1.ksn.kaspersky-labs.com	domain	allow	79.133.168.53	193.238.132.8 79.133.168.53 79.133.168.59 79.133.169.145 79.133.169.30 79.133.170.63 79.133.171.22 79.133.171.57		9663	category-services-ru	79.133.168.53 79.133.168.59 79.133.169.145 79.133.169.30 79.133.170.63 79.133.171.22 79.133.171.57
+dnl-00.geo.kaspersky.com	domain	allow	93.191.13.100	93.191.13.100		324	category-services-ru	93.191.13.100
+dnl-01.geo.kaspersky.com	domain	allow	93.191.13.100	93.191.13.100		396	category-services-ru	93.191.13.100
+dnl-02.geo.kaspersky.com	domain	allow	62.76.91.139	62.76.91.139		465	category-services-ru	62.76.91.139
+dnl-03.geo.kaspersky.com	domain	allow	62.76.91.139	62.76.91.139		414	category-services-ru	62.76.91.139
+dnl-04.geo.kaspersky.com	domain	allow	95.167.139.13	95.167.139.13		374	category-services-ru	95.167.139.13
+dnl-05.geo.kaspersky.com	domain	allow	95.167.139.13	95.167.139.13		354	category-services-ru	95.167.139.13
+dnl-06.geo.kaspersky.com	domain	blocked_timeout	193.238.133.3	193.238.133.3	tcp connect timeout; попыток: 2	64229	category-services-ru	
+dnl-07.geo.kaspersky.com	domain	blocked_timeout	193.238.133.3	193.238.133.3	tcp connect timeout; попыток: 2	64245	category-services-ru	
+dnl-08.geo.kaspersky.com	domain	blocked_timeout	193.238.132.3	193.238.132.3	tcp connect timeout; попыток: 2	64273	category-services-ru	
+dnl-09.geo.kaspersky.com	domain	blocked_timeout	193.238.132.3	193.238.132.3	tcp connect timeout; попыток: 2	64283	category-services-ru	
+dnl-10.geo.kaspersky.com	domain	allow	93.191.13.211	93.191.13.211		359	category-services-ru	93.191.13.211
+dnl-11.geo.kaspersky.com	domain	allow	46.46.184.59	46.46.184.59		413	category-services-ru	46.46.184.59
+dnl-12.geo.kaspersky.com	domain	allow	212.8.233.167	212.8.233.167		378	category-services-ru	212.8.233.167
+dnl-13.geo.kaspersky.com	domain	allow	95.167.139.6	95.167.139.6		532	category-services-ru	95.167.139.6
+dnl-14.geo.kaspersky.com	domain	allow	79.133.169.7	79.133.169.7		374	category-services-ru	79.133.169.7
+dnl-15.geo.kaspersky.com	domain	allow	46.46.184.59	46.46.184.59		399	category-services-ru	46.46.184.59
+dnl-16.geo.kaspersky.com	domain	allow	93.191.13.100	93.191.13.100		393	category-services-ru	93.191.13.100
+dnl-17.geo.kaspersky.com	domain	allow	62.76.91.139	62.76.91.139		394	category-services-ru	62.76.91.139
+dnl-18.geo.kaspersky.com	domain	allow	95.167.139.6	95.167.139.6		298	category-services-ru	95.167.139.6
+dnl-19.geo.kaspersky.com	domain	allow	95.167.139.6	95.167.139.6		467	category-services-ru	95.167.139.6
+edge.geo.kaspersky.com	domain	allow	212.8.233.173	212.8.233.173 79.133.169.9 95.167.139.3		810	category-services-ru	212.8.233.173 79.133.169.9 95.167.139.3
+kaspersky-labs.com	domain	blocked_dns		127.0.0.1	DNS sinkhole	96	category-services-ru	
+kaspersky.be	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64307	category-services-ru	
+kaspersky.ca	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64290	category-services-ru	
+kaspersky.co.in	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64341	category-services-ru	
+kaspersky.co.jp	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64567	category-services-ru	
+kaspersky.co.kr	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64664	category-services-ru	
+kaspersky.co.th	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64605	category-services-ru	
+kaspersky.co.uk	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64297	category-services-ru	
+kaspersky.co.za	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	67986	category-services-ru	
+kaspersky.com	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64347	category-services-ru	
+kaspersky.com.au	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64631	category-services-ru	
+kaspersky.com.br	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	66089	category-services-ru	
+kaspersky.com.cn	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64714	category-services-ru	
+kaspersky.com.hk	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64436	category-services-ru	
+kaspersky.com.pl	domain	blocked_timeout	87.98.236.253	87.98.236.253	tcp connect timeout; попыток: 2	64338	category-services-ru	
+kaspersky.com.tr	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64585	category-services-ru	
+kaspersky.com.tw	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64652	category-services-ru	
+kaspersky.com.vn	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64516	category-services-ru	
+kaspersky.cz	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64286	category-services-ru	
+kaspersky.de	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64350	category-services-ru	
+kaspersky.dk	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64325	category-services-ru	
+kaspersky.dz	domain	blocked_timeout	54.36.111.50	54.36.111.50	tcp connect timeout; попыток: 2	64700	category-services-ru	
+kaspersky.es	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64369	category-services-ru	
+kaspersky.fi	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64361	category-services-ru	
+kaspersky.fr	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64795	category-services-ru	
+kaspersky.gr	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64454	category-services-ru	
+kaspersky.it	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64526	category-services-ru	
+kaspersky.kz	domain	allow	82.202.191.110	82.202.191.110		504	category-services-ru	82.202.191.110
+kaspersky.ma	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64583	category-services-ru	
+kaspersky.my	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64479	category-services-ru	
+kaspersky.nl	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64353	category-services-ru	
+kaspersky.pt	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64345	category-services-ru	
+kaspersky.ro	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64572	category-services-ru	
+kaspersky.rs	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64362	category-services-ru	
+kaspersky.ru	domain	allow	82.202.191.110	82.202.191.110		397	category-services-ru	82.202.191.110
+kaspersky.se	domain	blocked_timeout	185.85.15.46	185.85.15.46	tcp connect timeout; попыток: 2	64328	category-services-ru	
+ksn-dc1-cert.geoksn.kaspersky.com	domain	allow	79.133.168.56	193.238.132.60 193.238.133.18 79.133.168.56 79.133.169.142 79.133.169.145 79.133.170.63 79.133.170.69 79.133.171.57		17183	category-services-ru	79.133.168.56 79.133.169.142 79.133.169.145 79.133.170.63 79.133.170.69 79.133.171.57
+ksn-dc1-file.geoksn.kaspersky.com	domain	allow	79.133.168.56	193.238.132.54 193.238.133.15 193.238.133.8 79.133.168.56 79.133.168.9 79.133.169.139 79.133.169.142 79.133.169.145		24932	category-services-ru	79.133.168.56 79.133.168.9 79.133.169.139 79.133.169.142 79.133.169.145
+ksn-dc1.geoksn.kaspersky.com	domain	allow	79.133.170.63	193.238.132.54 193.238.132.60 193.238.133.15 193.238.133.18 193.238.133.8 79.133.170.63 79.133.171.22 79.133.171.54		40687	category-services-ru	79.133.170.63 79.133.171.22 79.133.171.54
+p00.upd.kaspersky.com	domain	allow	93.191.13.100	93.191.13.100		450	category-services-ru	93.191.13.100
+p01.upd.kaspersky.com	domain	allow	93.191.13.100	93.191.13.100		381	category-services-ru	93.191.13.100
+p02.upd.kaspersky.com	domain	allow	62.76.91.139	62.76.91.139		361	category-services-ru	62.76.91.139
+p03.upd.kaspersky.com	domain	allow	62.76.91.139	62.76.91.139		335	category-services-ru	62.76.91.139
+p04.upd.kaspersky.com	domain	allow	95.167.139.13	95.167.139.13		361	category-services-ru	95.167.139.13
+p05.upd.kaspersky.com	domain	allow	95.167.139.13	95.167.139.13		376	category-services-ru	95.167.139.13
+p06.upd.kaspersky.com	domain	blocked_timeout	193.238.132.3	193.238.132.3	tcp connect timeout; попыток: 2	64257	category-services-ru	
+p07.upd.kaspersky.com	domain	blocked_timeout	193.238.132.3	193.238.132.3	tcp connect timeout; попыток: 2	64308	category-services-ru	
+p08.upd.kaspersky.com	domain	allow	46.46.184.59	46.46.184.59		359	category-services-ru	46.46.184.59
+p09.upd.kaspersky.com	domain	blocked_timeout	193.238.133.3	193.238.133.3	tcp connect timeout; попыток: 2	64216	category-services-ru	
+p10.upd.kaspersky.com	domain	blocked_timeout	193.238.132.3	193.238.132.3	tcp connect timeout; попыток: 2	64217	category-services-ru	
+p11.upd.kaspersky.com	domain	blocked_timeout	193.238.132.3	193.238.132.3	tcp connect timeout; попыток: 2	64298	category-services-ru	
+p12.upd.kaspersky.com	domain	allow	212.8.233.167	212.8.233.167		407	category-services-ru	212.8.233.167
+p13.upd.kaspersky.com	domain	allow	95.167.139.6	95.167.139.6		380	category-services-ru	95.167.139.6
+p14.upd.kaspersky.com	domain	allow	79.133.169.7	79.133.169.7		382	category-services-ru	79.133.169.7
+p15.upd.kaspersky.com	domain	allow	46.46.184.59	46.46.184.59		381	category-services-ru	46.46.184.59
+p16.upd.kaspersky.com	domain	allow	93.191.13.211	93.191.13.211		355	category-services-ru	93.191.13.211
+p17.upd.kaspersky.com	domain	allow	93.191.13.100	93.191.13.100		344	category-services-ru	93.191.13.100
+p18.upd.kaspersky.com	domain	allow	62.76.91.139	62.76.91.139		390	category-services-ru	62.76.91.139
+p19.upd.kaspersky.com	domain	allow	212.8.233.167	212.8.233.167		438	category-services-ru	212.8.233.167
+refresh-bkg.activation-v2.kaspersky.com	domain	allow	93.159.229.150	77.74.182.140 93.159.229.150		8414	category-services-ru	93.159.229.150
+s00.upd.kaspersky.com	domain	allow	93.191.13.100	93.191.13.100		285	category-services-ru	93.191.13.100
+s01.upd.kaspersky.com	domain	allow	93.191.13.100	93.191.13.100		476	category-services-ru	93.191.13.100
+s02.upd.kaspersky.com	domain	allow	62.76.91.139	62.76.91.139		307	category-services-ru	62.76.91.139
+s03.upd.kaspersky.com	domain	allow	62.76.91.139	62.76.91.139		457	category-services-ru	62.76.91.139
+s04.upd.kaspersky.com	domain	allow	95.167.139.13	95.167.139.13		318	category-services-ru	95.167.139.13
+s05.upd.kaspersky.com	domain	allow	95.167.139.13	95.167.139.13		308	category-services-ru	95.167.139.13
+s06.upd.kaspersky.com	domain	allow	46.46.184.59	46.46.184.59		314	category-services-ru	46.46.184.59
+s07.upd.kaspersky.com	domain	allow	93.191.13.211	93.191.13.211		368	category-services-ru	93.191.13.211
+s08.upd.kaspersky.com	domain	blocked_timeout	193.238.133.3	193.238.133.3	tcp connect timeout; попыток: 2	64261	category-services-ru	
+s09.upd.kaspersky.com	domain	blocked_timeout	193.238.133.3	193.238.133.3	tcp connect timeout; попыток: 2	64270	category-services-ru	
+s10.upd.kaspersky.com	domain	blocked_timeout	193.238.132.3	193.238.132.3	tcp connect timeout; попыток: 2	64229	category-services-ru	
+s11.upd.kaspersky.com	domain	blocked_timeout	193.238.132.3	193.238.132.3	tcp connect timeout; попыток: 2	64295	category-services-ru	
+s12.upd.kaspersky.com	domain	allow	212.8.233.167	212.8.233.167		297	category-services-ru	212.8.233.167
+s13.upd.kaspersky.com	domain	allow	95.167.139.6	95.167.139.6		484	category-services-ru	95.167.139.6
+s14.upd.kaspersky.com	domain	allow	79.133.169.7	79.133.169.7		323	category-services-ru	79.133.169.7
+s15.upd.kaspersky.com	domain	allow	93.191.13.211	93.191.13.211		296	category-services-ru	93.191.13.211
+s16.upd.kaspersky.com	domain	allow	46.46.184.59	46.46.184.59		314	category-services-ru	46.46.184.59
+s17.upd.kaspersky.com	domain	allow	93.191.13.211	93.191.13.211		301	category-services-ru	93.191.13.211
+s18.upd.kaspersky.com	domain	allow	212.8.233.167	212.8.233.167		414	category-services-ru	212.8.233.167
+s19.upd.kaspersky.com	domain	allow	95.167.139.6	95.167.139.6		279	category-services-ru	95.167.139.6
+cntd.ru	domain	blocked_timeout	5.61.15.145	5.61.15.145	tcp connect timeout; попыток: 2	64293	category-services-ru	
+kodeks.ru	domain	blocked_timeout	5.61.15.145	5.61.15.145	tcp connect timeout; попыток: 2	64237	category-services-ru	
+kontur-inc.com	domain	allow	46.17.203.154	46.17.203.154		437	category-services-ru	46.17.203.154
+kontur.ru	domain	allow	46.17.206.11	46.17.206.11		355	category-services-ru	46.17.206.11
+metrika.kontur.ru	domain	allow	46.17.203.250	46.17.203.250		311	category-services-ru	46.17.203.250
+sentry.kontur.host	domain	allow	46.17.203.17	46.17.203.17		451	category-services-ru	46.17.203.17
+lizaalert.org	domain	blocked_timeout	89.208.78.55	89.208.78.55	tcp connect timeout; попыток: 2	64366	category-services-ru	
+imgsmail.ru	domain	allow	89.221.239.2	89.221.239.2 90.156.232.41		528	category-services-ru	89.221.239.2 90.156.232.41
+mail.ru	domain	allow	185.180.201.1	185.180.201.1 89.221.239.1 90.156.232.4		848	category-services-ru	185.180.201.1 89.221.239.1 90.156.232.4
+my.com	domain	no_dns			no A records; попыток: 2	4286	category-services-ru	
+memealerts.com	domain	allow	91.215.42.81	91.215.42.81		436	category-services-ru	91.215.42.81
+mindbox.ru	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64200	category-services-ru	
+xn--80afnfom.xn--80ahmohdapg.xn--80asehdb	domain	blocked_timeout	194.226.55.22	194.226.55.22	tcp connect timeout; попыток: 2	64714	category-services-ru	
+xn--80asg7a0b.xn--80ahmohdapg.xn--80asehdb	domain	blocked_timeout	194.226.55.22	194.226.55.22	tcp connect timeout; попыток: 2	64702	category-services-ru	
+netmonet.co	domain	allow	185.65.148.240	185.65.148.240		583	category-services-ru	185.65.148.240
+pravo.ru	domain	blocked_timeout	89.108.74.51	89.108.74.51	tcp connect timeout; попыток: 2	64328	category-services-ru	
+retailrocket.ru	domain	blocked_timeout	95.143.190.233	92.53.65.172 95.143.190.232 95.143.190.233	tcp connect timeout; попыток: 2	192464	category-services-ru	
+ads-integration.rustore.ru	domain	allow	95.163.61.56	95.163.61.56		339	category-services-ru	95.163.61.56
+ads.rustore.ru	domain	allow	95.163.61.56	95.163.61.56		288	category-services-ru	95.163.61.56
+adv.rustore.ru	domain	allow	95.163.61.56	95.163.61.56		299	category-services-ru	95.163.61.56
+click.rustore.ru	domain	allow	217.20.157.129	217.20.157.129		322	category-services-ru	217.20.157.129
+pixel.rustore.ru	domain	allow	217.20.157.129	217.20.157.129		291	category-services-ru	217.20.157.129
+rustore.ru	domain	allow	95.163.61.31	95.163.61.31		311	category-services-ru	95.163.61.31
+stats.rustore.ru	domain	allow	90.156.232.47	90.156.232.47		286	category-services-ru	90.156.232.47
+ametrica.org	domain	blocked_timeout	84.201.184.133	84.201.184.133	tcp connect timeout; попыток: 2	64177	category-services-ru	
+edna.id	domain	blocked_timeout	52.60.87.163	52.60.87.163	tcp connect timeout; попыток: 2	64207	category-services-ru	
+ruwiki.ru	domain	blocked_timeout	178.248.238.63	178.248.238.63	tcp connect timeout; попыток: 2	64228	category-services-ru	
+sbermarketing.ru	domain	allow	185.71.64.196	185.71.64.196		619	category-services-ru	185.71.64.196
+shedevrum.ai	domain	allow	87.250.254.169	87.250.254.169		595	category-services-ru	87.250.254.169
+sleza.media	domain	allow	185.65.148.108	185.65.148.108		437	category-services-ru	185.65.148.108
+sourcecraft.dev	domain	allow	158.160.46.143	158.160.46.143		794	category-services-ru	158.160.46.143
+targetads.io	domain	allow	185.215.4.40	185.215.4.40		354	category-services-ru	185.215.4.40
+tilda.cc	domain	blocked_timeout	194.48.203.4	194.48.203.4	tcp connect timeout; попыток: 2	64294	category-services-ru	
+tilda.ru	domain	allow	178.248.233.147	178.248.233.147		344	category-services-ru	178.248.233.147
+tilda.ws	domain	blocked_timeout	178.248.234.146	178.248.234.146	tcp connect timeout; попыток: 2	64208	category-services-ru	
+tildacdn.com	domain	blocked_timeout	95.213.201.187	95.213.201.187	tcp connect timeout; попыток: 2	64283	category-services-ru	
+tensor.ru	domain	allow	91.232.93.39	91.232.93.39		667	category-services-ru	91.232.93.39
+trueconf.ru	domain	allow	185.71.64.152	185.71.64.152		4086	category-services-ru	185.71.64.152
+zentotem.net	domain	blocked_timeout	185.151.241.25	185.151.241.25	tcp connect timeout; попыток: 2	64294	category-services-ru	
+usedesk.ru	domain	allow	176.57.65.17	176.57.65.17		354	category-services-ru	176.57.65.17
+uxfeedback.ru	domain	allow	213.180.193.247	213.180.193.247		436	category-services-ru	213.180.193.247
+whoosh.bike	domain	allow	185.129.100.112	185.129.100.112		469	category-services-ru	185.129.100.112
+adfox.ru	domain	allow	213.180.193.191	213.180.193.191		359	category-services-ru	213.180.193.191
+adfox.yandex.ru	domain	allow	213.180.193.191	213.180.193.191		473	category-services-ru	213.180.193.191
+adfstat.yandex.ru	domain	allow	87.250.250.145	87.250.250.145		293	category-services-ru	87.250.250.145
+ads.yandex.com	domain	allow	87.250.250.25	87.250.250.25		569	category-services-ru	87.250.250.25
+ads.yandex.ru	domain	allow	87.250.250.25	87.250.250.25		543	category-services-ru	87.250.250.25
+adsdk.yandex.ru	domain	allow	87.250.250.120	87.250.250.120		380	category-services-ru	87.250.250.120
+adv.yandex.com	domain	allow	213.180.204.242	213.180.204.242		330	category-services-ru	213.180.204.242
+adv.yandex.ru	domain	allow	213.180.204.50	213.180.204.50		380	category-services-ru	213.180.204.50
+alice.yandex.ru	domain	allow	213.180.193.143	213.180.193.143		585	category-services-ru	213.180.193.143
+alicepro.yandex.ru	domain	blocked_timeout	5.45.205.1	5.45.205.1	tcp connect timeout; попыток: 2	64222	category-services-ru	
+amc.yandex.ru	domain	allow	87.250.250.254	87.250.250.254		337	category-services-ru	87.250.250.254
+an.yandex.ru	domain	allow	213.180.193.90	213.180.193.90 213.180.204.90 77.88.21.90 87.250.250.90 93.158.134.90		1298	category-services-ru	213.180.193.90 213.180.204.90 77.88.21.90 87.250.250.90 93.158.134.90
+appmetrica.yandex.com	domain	allow	93.158.134.167	93.158.134.167		366	category-services-ru	93.158.134.167
+appmetrica.yandex.ru	domain	allow	93.158.134.167	93.158.134.167		367	category-services-ru	93.158.134.167
+arenda.yandex.ru	domain	allow	213.180.204.188	213.180.204.188		478	category-services-ru	213.180.204.188
+bs.yandex.ru	domain	allow	213.180.193.90	213.180.193.90 213.180.204.90 77.88.21.90 87.250.250.90 93.158.134.90		1292	category-services-ru	213.180.193.90 213.180.204.90 77.88.21.90 87.250.250.90 93.158.134.90
+clck.ru	domain	allow	213.180.204.221	213.180.204.221		440	category-services-ru	213.180.204.221
+clck.yandex.com	domain	allow	213.180.193.14	213.180.193.14 213.180.204.14 77.88.21.14 87.250.250.14 87.250.251.14 93.158.134.14		1684	category-services-ru	213.180.193.14 213.180.204.14 77.88.21.14 87.250.250.14 87.250.251.14 93.158.134.14
+clck.yandex.ru	domain	allow	213.180.193.14	213.180.193.14 213.180.204.14 77.88.21.14 87.250.250.14 87.250.251.14 93.158.134.14		1661	category-services-ru	213.180.193.14 213.180.204.14 77.88.21.14 87.250.250.14 87.250.251.14 93.158.134.14
+counter.yandex.ru	domain	allow	213.180.204.242	213.180.204.242		400	category-services-ru	213.180.204.242
+dzen.ru	domain	allow	95.163.218.220	95.163.218.220		282	category-services-ru	95.163.218.220
+informer.yandex.ru	domain	allow	87.250.250.119	87.250.250.119 87.250.251.119		538	category-services-ru	87.250.250.119 87.250.251.119
+log.dzen.ru	domain	allow	95.163.218.201	95.163.218.201		352	category-services-ru	95.163.218.201
+log.strm.yandex.ru	domain	allow	141.8.134.71	141.8.134.71		319	category-services-ru	141.8.134.71
+mc.yandex.com	domain	allow	77.88.21.119	77.88.21.119 87.250.250.119 87.250.251.119		839	category-services-ru	77.88.21.119 87.250.250.119 87.250.251.119
+mc.yandex.ru	domain	allow	77.88.21.119	77.88.21.119 87.250.250.119 87.250.251.119		899	category-services-ru	77.88.21.119 87.250.250.119 87.250.251.119
+metrika.yandex.com	domain	allow	87.250.251.77	87.250.251.77		505	category-services-ru	87.250.251.77
+metrika.yandex.ru	domain	allow	87.250.251.77	87.250.251.77		402	category-services-ru	87.250.251.77
+ms.dzen.ru	domain	allow	95.163.218.255	95.163.218.255		329	category-services-ru	95.163.218.255
+naydex.net	domain	allow	87.250.251.92	87.250.251.92		381	category-services-ru	87.250.251.92
+pixel.yandex.com	domain	allow	213.180.204.242	213.180.204.242		388	category-services-ru	213.180.204.242
+report.ap.yandex-net.ru	domain	allow	141.8.134.77	141.8.134.77		335	category-services-ru	141.8.134.77
+rostaxi.org	domain	allow	87.250.251.140	87.250.251.140		440	category-services-ru	87.250.251.140
+webvisor.com	domain	allow	87.250.251.77	87.250.251.77		417	category-services-ru	87.250.251.77
+xn--d1acpjx3f.xn--p1ai	domain	allow	213.180.204.242	213.180.204.242		444	category-services-ru	213.180.204.242
+ya.ru	domain	allow	5.255.255.242	5.255.255.242 77.88.44.242 77.88.55.242		860	category-services-ru	5.255.255.242 77.88.44.242 77.88.55.242
+yandex-images.clstorage.net	domain	allow	87.250.251.92	87.250.251.92		418	category-services-ru	87.250.251.92
+yandex-team.ru	domain	allow	93.158.134.170	93.158.134.170		411	category-services-ru	93.158.134.170
+yandex.aero	domain	allow	213.180.204.242	213.180.204.242		550	category-services-ru	213.180.204.242
+yandex.az	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1383	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.by	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1297	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.co.il	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1437	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.com	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1189	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.com.am	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1387	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.com.ge	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1363	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.com.ru	domain	allow	213.180.204.242	213.180.204.242		450	category-services-ru	213.180.204.242
+yandex.com.tr	domain	blocked_timeout	45.148.65.5	45.148.65.5	tcp connect timeout; попыток: 2	64191	category-services-ru	
+yandex.de	domain	allow	213.180.204.242	213.180.204.242		421	category-services-ru	213.180.204.242
+yandex.ee	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1053	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.eu	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1020	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.fi	domain	allow	213.180.204.242	213.180.204.242		316	category-services-ru	213.180.204.242
+yandex.fr	domain	allow	213.180.204.242	213.180.204.242		378	category-services-ru	213.180.204.242
+yandex.jobs	domain	allow	213.180.204.242	213.180.204.242		569	category-services-ru	213.180.204.242
+yandex.kz	domain	blocked_timeout	45.138.0.2	45.138.0.2	tcp connect timeout; попыток: 2	64176	category-services-ru	
+yandex.lt	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1048	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.lv	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1005	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.md	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1241	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.net	domain	allow	213.180.204.242	213.180.204.242		400	category-services-ru	213.180.204.242
+yandex.org	domain	allow	213.180.204.242	213.180.204.242		418	category-services-ru	213.180.204.242
+yandex.pl	domain	allow	213.180.204.242	213.180.204.242		383	category-services-ru	213.180.204.242
+yandex.ru	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		958	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.st	domain	allow	37.9.64.225	37.9.64.225		196	category-services-ru	37.9.64.225
+yandex.tj	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1294	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.tm	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1569	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandex.uz	domain	allow	5.255.255.77	5.255.255.77 77.88.44.55 77.88.55.88		1167	category-services-ru	5.255.255.77 77.88.44.55 77.88.55.88
+yandexadexchange.net	domain	allow	213.180.193.90	213.180.193.90 213.180.204.90 77.88.21.90 87.250.250.90 93.158.134.90		1314	category-services-ru	213.180.193.90 213.180.204.90 77.88.21.90 87.250.250.90 93.158.134.90
+yandexcom.net	domain	blocked_timeout	75.2.53.3	35.71.159.45 75.2.53.3	tcp connect timeout; попыток: 2	128333	category-services-ru	
+yastat.net	domain	allow	37.9.64.225	37.9.64.225		352	category-services-ru	37.9.64.225
+yastatic-net.ru	domain	allow	37.9.64.225	37.9.64.225		216	category-services-ru	37.9.64.225
+yastatic.net	domain	allow	37.9.64.225	37.9.64.225		232	category-services-ru	37.9.64.225
+inappstory.com	domain	blocked_timeout	63.185.10.204	63.183.162.144 63.185.10.204	tcp connect timeout; попыток: 2	128606	category-services-ru	
+inappstory.ru	domain	allow	158.160.210.100	158.160.210.100		738	category-services-ru	158.160.210.100
+yandex-pogoda.static-storage.net	domain	allow	87.250.251.92	87.250.251.92		614	category-services-ru	87.250.251.92
+edadeal.io	domain	allow	93.158.134.210	93.158.134.210	TLS ok, HTTP/2 error from server	379	category-services-ru	93.158.134.210
+edadeal.ru	domain	allow	93.158.134.210	93.158.134.210		379	category-services-ru	93.158.134.210
+cian.ru	domain	blocked_timeout	168.113.248.168	168.113.248.168	tcp connect timeout; попыток: 2	64269	category-services-ru	
+rabota.ru	domain	blocked_timeout	155.212.235.180	155.212.235.180	tcp connect timeout; попыток: 2	64224	category-services-ru	
+moysklad.ru	domain	allow	185.71.67.15	185.71.67.15		393	category-services-ru	185.71.67.15
+sbis.ru	domain	allow	91.213.144.237	91.213.144.237		399	category-services-ru	91.213.144.237
+myoffice.ru	domain	blocked_timeout	193.32.60.27	193.32.60.27	tcp connect timeout; попыток: 2	64239	category-services-ru	
+b17.ru	domain	allow	91.215.42.213	91.215.42.213		449	category-services-ru	91.215.42.213
+drweb.com	domain	allow	178.248.233.94	178.248.233.94		337	category-services-ru	178.248.233.94
+drweb.ru	domain	allow	178.248.232.183	178.248.232.183		390	category-services-ru	178.248.232.183
+xn--90absjljw3g.xn--p1ai	domain	blocked_timeout	91.218.230.232	91.218.230.232	tcp connect timeout; попыток: 2	64377	category-services-ru	
+gainstech.ru	domain	allow	178.130.128.39	178.130.128.39		563	category-services-ru	178.130.128.39
+id.ru	domain	allow	185.71.64.201	185.71.64.201		654	category-services-ru	185.71.64.201
+bargipsy.com	domain	allow	185.215.4.28	185.215.4.28		608	category-services-ru	185.215.4.28
+hacksoft.ru	domain	allow	178.248.236.145	178.248.236.145		431	category-services-ru	178.248.236.145
+hh.by	domain	allow	94.124.200.1	94.124.200.1		409	category-services-ru	94.124.200.1
+hhcdn.ru	domain	allow	94.124.200.0	94.124.200.0		305	category-services-ru	94.124.200.0
+jivo.chat	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64397	category-services-ru	
+jivochat.com.tr	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64332	category-services-ru	
+jivochat.ru	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64375	category-services-ru	
+jumpwork.ru	domain	allow	178.130.128.39	178.130.128.39		801	category-services-ru	178.130.128.39
+polza.ai	domain	blocked_timeout	91.184.237.15	91.184.237.149 91.184.237.15	tcp connect timeout; попыток: 2	128470	category-services-ru	
+rugpt.io	domain	allow	91.221.164.48	91.221.164.48		613	category-services-ru	91.221.164.48
+sberdevices.ru	domain	allow	95.181.177.60	95.181.177.60		351	category-services-ru	95.181.177.60
+sberdisk.ru	domain	allow	185.71.64.55	185.71.64.55		393	category-services-ru	185.71.64.55
+talantix.ru	domain	allow	94.124.200.1	94.124.200.1		400	category-services-ru	94.124.200.1
+cxhub.ru	domain	allow	90.156.232.30	90.156.232.30		654	category-services-ru	90.156.232.30
+hrtek.ru	domain	allow	95.163.37.196	95.163.37.196		328	category-services-ru	95.163.37.196
+yclients.com	domain	allow	109.238.90.138	109.238.90.138		330	category-services-ru	109.238.90.138
+berizaryad.ru	domain	allow	5.45.196.103	5.45.196.103		542	category-services-ru	5.45.196.103
+xn--80aaeib8abrryx4k.xn--p1ai	domain	allow	51.250.123.126	51.250.123.126		495	category-services-ru	51.250.123.126
+zarplata.ru	domain	allow	94.124.200.1	94.124.200.1		685	category-services-ru	94.124.200.1
+karmahelp.ru	domain	allow	178.130.128.40	178.130.128.40		383	category-services-ru	178.130.128.40
+ktalk.ru	domain	allow	46.17.203.9	46.17.203.9		349	category-services-ru	46.17.203.9
+lifestyle-tec.ru	domain	allow	178.130.128.39	178.130.128.39		569	category-services-ru	178.130.128.39
+ligadobra.ru	domain	allow	176.57.67.28	176.57.67.28		474	category-services-ru	176.57.67.28
+mts-link.ru	domain	allow	37.130.193.75	37.130.193.75		484	category-services-ru	37.130.193.75
+multifactor.ru	domain	allow	31.31.197.11	31.31.197.11		499	category-services-ru	31.31.197.11
+xn--80aaafbpzn5blfby1p.xn--p1ai	domain	allow	51.250.123.126	51.250.123.126		595	category-services-ru	51.250.123.126
+poudobnee.com	domain	allow	176.57.66.25	176.57.66.25		478	category-services-ru	176.57.66.25
+analytics.mobile.yandex.net	domain	allow	141.8.134.77	141.8.134.77		440	category-services-ru	141.8.134.77
+armgs.team	domain	allow	89.221.236.26	89.221.236.26		2572	category-services-ru	89.221.236.26
+bitrix24public.com	domain	allow	95.163.249.170	109.120.182.255 195.208.185.4 46.235.53.58 46.235.53.67 46.235.53.69 89.208.228.119 95.163.249.170		48564	category-services-ru	95.163.249.170
+bitrix24shop.ru	domain	allow	185.137.235.2	185.137.235.2		420	category-services-ru	185.137.235.2
+bitrix24site.ru	domain	allow	185.137.235.2	185.137.235.2		402	category-services-ru	185.137.235.2
+clck.yandex.net	domain	allow	93.158.134.32	93.158.134.32		324	category-services-ru	93.158.134.32
+drweb-av.it	domain	allow	213.79.65.58	213.79.65.58		1557	category-services-ru	213.79.65.58
+drweb-av.pl	domain	allow	213.79.65.58	213.79.65.58		374	category-services-ru	213.79.65.58
+drweb.by	domain	allow	213.79.65.58	213.79.65.58		388	category-services-ru	213.79.65.58
+electronicsignature.ru	domain	allow	178.130.128.39	178.130.128.39		533	category-services-ru	178.130.128.39
+envybox.kg	domain	allow	185.215.4.60	185.215.4.60		454	category-services-ru	185.215.4.60
+gismeteo.by	domain	allow	31.172.76.57	31.172.76.57 31.172.76.59		684	category-services-ru	31.172.76.57 31.172.76.59
+idecosoftware.ru	domain	allow	185.215.4.13	185.215.4.13		411	category-services-ru	185.215.4.13
+jivochat.co.in	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64322	category-services-ru	
+jivochat.co.za	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64324	category-services-ru	
+jivochat.com.br	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64481	category-services-ru	
+jivochat.com.co	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64401	category-services-ru	
+jivochat.com.pe	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64312	category-services-ru	
+jivochat.de	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64360	category-services-ru	
+jivochat.es	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64248	category-services-ru	
+jivosite.ru	domain	blocked_timeout	95.181.182.182	95.181.182.182	tcp connect timeout; попыток: 2	64315	category-services-ru	
+meteoinfo.ru	domain	allow	193.7.160.228	193.7.160.228		558	category-services-ru	193.7.160.228
+movika.com	domain	allow	217.20.155.54	217.20.155.54		419	category-services-ru	217.20.155.54
+mytopf.com	domain	allow	90.156.233.120	90.156.233.120		417	category-services-ru	90.156.233.120
+reaviz.com	domain	allow	194.190.0.94	194.190.0.94		390	category-services-ru	194.190.0.94
+reaviz.ru	domain	allow	91.221.164.2	91.221.164.2		564	category-services-ru	91.221.164.2
+rustore.team	domain	allow	95.163.61.31	95.163.61.31		437	category-services-ru	95.163.61.31
+rustore.tv	domain	allow	95.163.61.56	95.163.61.56		483	category-services-ru	95.163.61.56
+sage-observability.tech	domain	allow	178.130.128.39	178.130.128.39		1339	category-services-ru	178.130.128.39
+servicepipe.ru	domain	allow	91.206.127.56	91.206.127.56		375	category-services-ru	91.206.127.56
+servicepipe.tech	domain	allow	155.212.234.5	155.212.234.5		283	category-services-ru	155.212.234.5
+srv-hub.org	domain	allow	193.17.93.93	193.17.93.93		364	category-services-ru	193.17.93.93
+t-ofp.ru	domain	allow	178.130.128.39	178.130.128.39		4634	category-services-ru	178.130.128.39
+t-tech.dev	domain	allow	178.130.128.39	178.130.128.39		965	category-services-ru	178.130.128.39
+t-tech.ru	domain	allow	178.130.128.39	178.130.128.39		381	category-services-ru	178.130.128.39
+t-tech.team	domain	allow	31.31.196.17	31.31.196.17		399	category-services-ru	31.31.196.17
+t-technologies.ru	domain	allow	178.130.128.39	178.130.128.39		935	category-services-ru	178.130.128.39
+tarantool.io	domain	allow	95.163.41.75	95.163.41.75		399	category-services-ru	95.163.41.75
+tarantoolplus.ru	domain	allow	95.163.41.75	95.163.41.75		411	category-services-ru	95.163.41.75
+time-messenger.ru	domain	allow	178.130.128.39	178.130.128.39		1025	category-services-ru	178.130.128.39
+trace-flow.ru	domain	allow	155.212.204.159	155.212.204.159 155.212.204.16 155.212.204.92		804	category-services-ru	155.212.204.159 155.212.204.16 155.212.204.92
+ukit.me	domain	allow	185.129.100.126	185.129.100.126		633	category-services-ru	185.129.100.126
+vigo.tech	domain	allow	176.57.66.114	176.57.66.114		480	category-services-ru	176.57.66.114
+vsemrabota.ru	domain	allow	185.62.202.4	185.62.202.4		444	category-services-ru	185.62.202.4
+ya.cc	domain	allow	213.180.193.221	213.180.193.221		336	category-services-ru	213.180.193.221
+yadi.sk	domain	allow	87.250.250.50	87.250.250.50		642	category-services-ru	87.250.250.50
+yandex-ad.cn	domain	allow	213.180.204.50	213.180.204.50		1486	category-services-ru	213.180.204.50
+yandex-team.com	domain	allow	93.158.134.170	93.158.134.170		418	category-services-ru	93.158.134.170
+yandex.asia	domain	allow	213.180.204.242	213.180.204.242		624	category-services-ru	213.180.204.242
+yandex.it	domain	allow	213.180.204.242	213.180.204.242		469	category-services-ru	213.180.204.242
+yandex.mobi	domain	allow	213.180.204.242	213.180.204.242		457	category-services-ru	213.180.204.242
+yandex.net.ru	domain	allow	213.180.204.242	213.180.204.242		570	category-services-ru	213.180.204.242
+yandex.pro	domain	allow	93.158.134.42	93.158.134.42		557	category-services-ru	93.158.134.42
+yandex.tr	domain	allow	213.180.204.242	213.180.204.242		459	category-services-ru	213.180.204.242
+rabota.by	domain	allow	94.124.200.1	94.124.200.1		891	category-services-ru	94.124.200.1
+otello.ru	domain	allow	91.236.51.50	91.236.51.50		364	category-services-ru	91.236.51.50
+warehouse.domains	domain	allow	85.198.79.18	85.198.76.12 85.198.77.102 85.198.79.18		16521	category-services-ru	85.198.79.18
+shedevrum.com	domain	allow	87.250.254.169	87.250.254.169		433	category-services-ru	87.250.254.169
+shedevrum.ru	domain	allow	87.250.254.169	87.250.254.169		371	category-services-ru	87.250.254.169
+realtyverif.ru	domain	allow	213.180.204.188	213.180.204.188		413	category-services-ru	213.180.204.188
+workspace.vk.ru	domain	allow	217.69.139.215	217.69.139.215 217.69.139.216 94.100.180.215 94.100.180.216		1721	category-services-ru	217.69.139.215 217.69.139.216 94.100.180.215 94.100.180.216
+comss.ru	domain	blocked_timeout	178.248.239.174	178.248.239.174	tcp connect timeout; попыток: 2	64224	category-services-ru	
+gitverse.ru	domain	blocked_timeout	178.248.234.76	178.248.234.76	tcp connect timeout; попыток: 2	64253	category-services-ru	
+botmechanic.io	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64325	category-services-ru	
+ceosummit.ru	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64268	category-services-ru	
+mind-box.ru	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64243	category-services-ru	
+mindbox-notifications.ru	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64244	category-services-ru	
+mindbox.group	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64288	category-services-ru	
+mindbox.site	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64281	category-services-ru	
+mindbox.so	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64304	category-services-ru	
+popmechanic.io	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64329	category-services-ru	
+popmechanic.ru	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64249	category-services-ru	
+sentry.popmechanic.ru	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64270	category-services-ru	
+summitceo.ru	domain	blocked_timeout	178.248.234.187	178.248.234.187	tcp connect timeout; попыток: 2	64283	category-services-ru	
+ptsecurity.com	domain	blocked_timeout	178.248.239.151	178.248.239.151	tcp connect timeout; попыток: 2	64284	category-services-ru	
+standoff365.com	domain	allow	178.248.233.160	178.248.233.160		415	category-services-ru	178.248.233.160
+sberspasibo.ru	domain	allow	178.248.236.183	178.248.236.183		373	category-services-ru	178.248.236.183
+spasibo.digital	domain	blocked_timeout	178.248.237.166	178.248.237.166	tcp connect timeout; попыток: 2	64312	category-services-ru	
+spasibo.market	domain	allow	178.248.236.183	178.248.236.183		447	category-services-ru	178.248.236.183
+spasibosberbank.ru	domain	allow	178.248.236.183	178.248.236.183		482	category-services-ru	178.248.236.183
+getsynapse.io	domain	allow	178.248.233.99	178.248.233.99		424	category-services-ru	178.248.233.99
+sbertech.ru	domain	allow	185.65.149.227	185.65.149.227		380	category-services-ru	185.65.149.227
+mycdn.me	domain	allow	217.20.152.226	217.20.152.226 217.20.155.82 217.20.156.72		812	category-social-media-ru	217.20.152.226 217.20.155.82 217.20.156.72
+odnoklassniki.co.ee	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		638	category-social-media-ru	217.20.157.145 5.61.21.121
+ok.ru	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		1043	category-social-media-ru	217.20.157.145 5.61.21.121
+okcdn.ru	domain	allow	217.20.152.226	217.20.152.226 217.20.155.82 217.20.156.72		782	category-social-media-ru	217.20.152.226 217.20.155.82 217.20.156.72
+apptracer.ru	domain	allow	217.20.147.7	217.20.147.7 217.20.155.82 217.20.156.72		1087	category-social-media-ru	217.20.147.7 217.20.155.82 217.20.156.72
+max.ru	domain	allow	155.212.204.5	155.212.204.5		326	category-social-media-ru	155.212.204.5
+tamtam.chat	domain	allow	178.22.89.168	178.22.89.168 185.16.148.34		669	category-social-media-ru	178.22.89.168 185.16.148.34
+adblogger.vk.com	domain	allow	95.163.61.52	95.163.61.52		405	category-social-media-ru	95.163.61.52
+adblogger.vk.ru	domain	allow	95.163.61.52	95.163.61.52		458	category-social-media-ru	95.163.61.52
+ads.vk.com	domain	allow	5.61.21.185	5.61.21.185		366	category-social-media-ru	5.61.21.185
+ads.vk.ru	domain	allow	5.61.21.185	5.61.21.185		387	category-social-media-ru	5.61.21.185
+adv.vk.com	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1998	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+adv.vk.ru	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1900	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+advk.vk.ru	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		2019	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+analytics.vk.com	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1846	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+analytics.vk.ru	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1788	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+mvk.com	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1948	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+st-ok-pts.cdn-vk.ru	domain	allow	95.163.58.192	95.163.58.192 95.163.58.193 95.163.58.198 95.163.58.200 95.163.58.207 95.163.58.209 95.163.58.213 95.163.58.214 95.163.58.217 95.163.58.218		6734	category-social-media-ru	95.163.58.192 95.163.58.193 95.163.58.198 95.163.58.200 95.163.58.207 95.163.58.209 95.163.58.213 95.163.58.214 95.163.58.217 95.163.58.218
+st-ok.cdn-vk.ru	domain	allow	95.163.58.193	95.163.58.193 95.163.58.195 95.163.58.201 95.163.58.202 95.163.58.203 95.163.58.209 95.163.58.212 95.163.58.215 95.163.58.219 95.163.60.61		9390	category-social-media-ru	95.163.58.193 95.163.58.195 95.163.58.201 95.163.58.202 95.163.58.203 95.163.58.209 95.163.58.212 95.163.58.215 95.163.58.219 95.163.60.61
+stacks.vk-portal.net	domain	allow	95.213.22.90	95.213.22.90		365	category-social-media-ru	95.213.22.90
+stats.vk-portal.net	domain	allow	87.240.129.132	87.240.129.132		481	category-social-media-ru	87.240.129.132
+target.vk.com	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1877	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+target.vk.ru	domain	allow	5.61.21.185	5.61.21.185		360	category-social-media-ru	5.61.21.185
+userapi.com	domain	allow	87.240.129.187	87.240.129.187 87.240.190.64		731	category-social-media-ru	87.240.129.187 87.240.190.64
+vk-analytics.ru	domain	no_dns			no A records; попыток: 2	4303	category-social-media-ru	
+vk-apps.com	domain	allow	95.213.27.254	95.213.27.254		1551	category-social-media-ru	95.213.27.254
+vk-apps.ru	domain	allow	95.213.27.254	95.213.27.254		504	category-social-media-ru	95.213.27.254
+vk-portal.net	domain	allow	87.240.129.191	87.240.129.191		367	category-social-media-ru	87.240.129.191
+vk.cc	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1949	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+vk.com	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1838	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+vk.company	domain	allow	89.221.239.148	89.221.239.148		547	category-social-media-ru	89.221.239.148
+vk.design	domain	allow	87.240.129.187	87.240.129.187 87.240.190.64		947	category-social-media-ru	87.240.129.187 87.240.190.64
+vk.link	domain	allow	87.240.129.187	87.240.129.187 87.240.190.64		833	category-social-media-ru	87.240.129.187 87.240.190.64
+vk.me	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1923	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+vk.ru	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		5262	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+vk.team	domain	allow	89.221.239.148	89.221.239.148		333	category-social-media-ru	89.221.239.148
+vkcloud-static.ru	domain	allow	95.163.254.192	95.163.254.192 95.163.254.193 95.163.254.194		6100	category-social-media-ru	95.163.254.192 95.163.254.193 95.163.254.194
+vkontakte.ru	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1882	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+vkuser.net	domain	blocked_timeout	95.213.37.126	95.213.37.126	tcp connect timeout; попыток: 2	64280	category-social-media-ru	
+vkuserphoto.ru	domain	allow	87.240.129.187	87.240.129.187 87.240.190.64		708	category-social-media-ru	87.240.129.187 87.240.190.64
+my.mail.ru	domain	allow	89.221.236.44	89.221.236.44		2599	category-social-media-ru	89.221.236.44
+pikabu.ru	domain	blocked_timeout	185.178.210.201	185.178.210.201	tcp connect timeout; попыток: 2	64238	category-social-media-ru	
+ads.icq.com	domain	open_http	155.212.203.195	155.212.203.195	HTTP 404 ; попыток: 2	936	category-social-media-ru	
+ciciq.net	domain	allow	178.237.20.20	178.237.20.20		503	category-social-media-ru	178.237.20.20
+goicq.org	domain	allow	178.237.20.20	178.237.20.20		496	category-social-media-ru	178.237.20.20
+icq-download.com	domain	allow	178.237.20.20	178.237.20.20		494	category-social-media-ru	178.237.20.20
+icq-mobile.com	domain	allow	178.237.20.20	178.237.20.20		430	category-social-media-ru	178.237.20.20
+icq-online.com	domain	allow	178.237.20.20	178.237.20.20		475	category-social-media-ru	178.237.20.20
+icq-phone.com	domain	allow	178.237.20.20	178.237.20.20		485	category-social-media-ru	178.237.20.20
+icq-phone.org	domain	allow	178.237.20.20	178.237.20.20		482	category-social-media-ru	178.237.20.20
+icq.asia	domain	allow	178.237.20.20	178.237.20.20		430	category-social-media-ru	178.237.20.20
+icq.at	domain	allow	178.237.20.20	178.237.20.20		493	category-social-media-ru	178.237.20.20
+icq.biz	domain	allow	178.237.20.20	178.237.20.20		444	category-social-media-ru	178.237.20.20
+icq.com	domain	allow	95.163.61.100	95.163.61.100		349	category-social-media-ru	95.163.61.100
+icq.de	domain	allow	178.237.20.20	178.237.20.20		456	category-social-media-ru	178.237.20.20
+icq.eu	domain	allow	178.237.20.20	178.237.20.20		441	category-social-media-ru	178.237.20.20
+icq.fr	domain	allow	178.237.20.20	178.237.20.20		474	category-social-media-ru	178.237.20.20
+icq.im	domain	allow	95.163.254.24	95.163.254.24		2478	category-social-media-ru	95.163.254.24
+icq.mobi	domain	allow	178.237.20.20	178.237.20.20		420	category-social-media-ru	178.237.20.20
+icq.org	domain	allow	178.237.20.20	178.237.20.20		486	category-social-media-ru	178.237.20.20
+icq.ru	domain	allow	178.237.20.20	178.237.20.20		455	category-social-media-ru	178.237.20.20
+icq.sg	domain	allow	178.237.20.20	178.237.20.20		643	category-social-media-ru	178.237.20.20
+icq2mobile.com	domain	allow	178.237.20.20	178.237.20.20		487	category-social-media-ru	178.237.20.20
+icq5.com	domain	allow	178.237.20.20	178.237.20.20		460	category-social-media-ru	178.237.20.20
+icqanywhere.com	domain	allow	178.237.20.20	178.237.20.20		469	category-social-media-ru	178.237.20.20
+icqbrasil.com	domain	allow	178.237.20.20	178.237.20.20		452	category-social-media-ru	178.237.20.20
+icqbrazil.com	domain	allow	178.237.20.20	178.237.20.20		541	category-social-media-ru	178.237.20.20
+icqchat.com	domain	allow	178.237.20.20	178.237.20.20		494	category-social-media-ru	178.237.20.20
+icqflirting.com	domain	allow	178.237.20.20	178.237.20.20		516	category-social-media-ru	178.237.20.20
+icqgame.com	domain	allow	178.237.20.20	178.237.20.20		475	category-social-media-ru	178.237.20.20
+icqgames.com	domain	allow	178.237.20.20	178.237.20.20		456	category-social-media-ru	178.237.20.20
+icqkids.com	domain	allow	178.237.20.20	178.237.20.20		488	category-social-media-ru	178.237.20.20
+icqmail.com	domain	allow	95.163.61.101	95.163.61.101		420	category-social-media-ru	95.163.61.101
+icqonline.com	domain	allow	178.237.20.20	178.237.20.20		493	category-social-media-ru	178.237.20.20
+icqpassword.com	domain	allow	178.237.20.20	178.237.20.20		448	category-social-media-ru	178.237.20.20
+icqpeople.com	domain	allow	178.237.20.20	178.237.20.20		416	category-social-media-ru	178.237.20.20
+icqservers.com	domain	allow	178.237.20.20	178.237.20.20		441	category-social-media-ru	178.237.20.20
+icqservice.com	domain	allow	178.237.20.20	178.237.20.20		446	category-social-media-ru	178.237.20.20
+icqsupportteam.com	domain	allow	178.237.20.20	178.237.20.20		484	category-social-media-ru	178.237.20.20
+icqsystem.com	domain	allow	178.237.20.20	178.237.20.20		541	category-social-media-ru	178.237.20.20
+icqsystems.com	domain	allow	178.237.20.20	178.237.20.20		419	category-social-media-ru	178.237.20.20
+icqtoday.com	domain	allow	178.237.20.20	178.237.20.20		458	category-social-media-ru	178.237.20.20
+icqtutor.com	domain	allow	178.237.20.20	178.237.20.20		430	category-social-media-ru	178.237.20.20
+icqvideo.com	domain	allow	178.237.20.20	178.237.20.20		455	category-social-media-ru	178.237.20.20
+mailicq.org	domain	allow	178.237.20.20	178.237.20.20		493	category-social-media-ru	178.237.20.20
+mirabilis.com	domain	allow	178.237.20.20	178.237.20.20		520	category-social-media-ru	178.237.20.20
+mirandaicq.com	domain	allow	178.237.20.20	178.237.20.20		457	category-social-media-ru	178.237.20.20
+mobile-bb.com	domain	allow	178.248.232.165	178.248.232.165 178.248.232.25		703	category-social-media-ru	178.248.232.165 178.248.232.25
+mobile-icq.com	domain	allow	178.237.20.20	178.237.20.20		441	category-social-media-ru	178.237.20.20
+mobileicq.com	domain	allow	178.237.20.20	178.237.20.20		560	category-social-media-ru	178.237.20.20
+xn-----6kc7adj0c9esa.com	domain	allow	178.237.20.20	178.237.20.20		462	category-social-media-ru	178.237.20.20
+xn----7sbaba0dc6cdn7cxcj.com	domain	allow	178.237.20.20	178.237.20.20		447	category-social-media-ru	178.237.20.20
+xn----7sbabae2a0bnvtsfr4loc.com	domain	allow	178.237.20.20	178.237.20.20		505	category-social-media-ru	178.237.20.20
+xn----7sbbab6bregnh7b8if5b.com	domain	allow	178.237.20.20	178.237.20.20		475	category-social-media-ru	178.237.20.20
+xn----7sbbamm1bv2bh7i.com	domain	allow	178.237.20.20	178.237.20.20		479	category-social-media-ru	178.237.20.20
+xn----8sbaroledu6bi7j.com	domain	allow	178.237.20.20	178.237.20.20		512	category-social-media-ru	178.237.20.20
+xn----8sbeoy5bze.com	domain	allow	178.237.20.20	178.237.20.20		450	category-social-media-ru	178.237.20.20
+xn--80aqcf7a6do.com	domain	allow	178.237.20.20	178.237.20.20		481	category-social-media-ru	178.237.20.20
+1l-hit.mail.ru	domain	allow	90.156.232.38	90.156.232.38		380	category-social-media-ru	90.156.232.38
+ad.mail.ru	domain	allow	155.212.203.195	155.212.203.195		338	category-social-media-ru	155.212.203.195
+ad4.mail.ru	domain	allow	155.212.203.195	155.212.203.195		414	category-social-media-ru	155.212.203.195
+alt-ad.mail.ru	domain	allow	155.212.203.195	155.212.203.195		333	category-social-media-ru	155.212.203.195
+an.mail.ru	domain	allow	155.212.203.195	155.212.203.195		285	category-social-media-ru	155.212.203.195
+appsmail.ru	domain	allow	89.221.236.44	89.221.236.44		2636	category-social-media-ru	89.221.236.44
+attachmail.ru	domain	allow	89.221.239.2	89.221.239.2 90.156.232.41		632	category-social-media-ru	89.221.239.2 90.156.232.41
+b2.mail.ru	domain	allow	155.212.203.195	155.212.203.195		346	category-social-media-ru	155.212.203.195
+bk.ru	domain	allow	95.163.50.30	95.163.50.30		1023	category-social-media-ru	95.163.50.30
+bs.mail.ru	domain	allow	155.212.203.195	155.212.203.195		345	category-social-media-ru	155.212.203.195
+inbox.ru	domain	allow	89.221.239.2	89.221.239.2 90.156.232.41		630	category-social-media-ru	89.221.239.2 90.156.232.41
+internet.ru	domain	allow	89.221.239.2	89.221.239.2 90.156.232.41		689	category-social-media-ru	89.221.239.2 90.156.232.41
+r.mail.ru	domain	allow	155.212.203.196	155.212.203.196		439	category-social-media-ru	155.212.203.196
+r0.mail.ru	domain	allow	155.212.203.196	155.212.203.196		353	category-social-media-ru	155.212.203.196
+r0.mradx.net	domain	allow	94.100.180.12	94.100.180.12		2377	category-social-media-ru	94.100.180.12
+r1.mail.ru	domain	open_http	155.212.203.196	155.212.203.196	HTTP 404 ; попыток: 2	742	category-social-media-ru	
+radar.imgsmail.ru	domain	allow	95.163.59.194	95.163.59.194		306	category-social-media-ru	95.163.59.194
+reklama.mail.ru	domain	allow	155.212.203.195	155.212.203.195		348	category-social-media-ru	155.212.203.195
+rs.mail.ru	domain	allow	155.212.203.196	155.212.203.196		309	category-social-media-ru	155.212.203.196
+sentry-ng.g.smailru.net	domain	allow	89.221.236.9	89.221.236.9		381	category-social-media-ru	89.221.236.9
+t.mail.ru	domain	allow	155.212.203.196	155.212.203.196		361	category-social-media-ru	155.212.203.196
+target.my.com	domain	allow	5.61.21.185	5.61.21.185		361	category-social-media-ru	5.61.21.185
+tech-mail.ru	domain	allow	95.163.58.173	95.163.58.173		492	category-social-media-ru	95.163.58.173
+top-fwz1.mail.ru	domain	allow	90.156.233.120	90.156.233.120		316	category-social-media-ru	90.156.233.120
+top-staging.mail.ru	domain	allow	95.163.61.39	95.163.61.39		2533	category-social-media-ru	95.163.61.39
+tracker-api.my.com	domain	allow	90.156.232.26	90.156.232.26		2476	category-social-media-ru	90.156.232.26
+tracker.my.com	domain	allow	90.156.232.26	90.156.232.26		1903	category-social-media-ru	90.156.232.26
+vmailru.net	domain	allow	89.221.239.148	89.221.239.148		333	category-social-media-ru	89.221.239.148
+whiteline.mail.ru	domain	allow	155.212.203.195	155.212.203.195		476	category-social-media-ru	155.212.203.195
+xmail.ru	domain	allow	89.221.239.2	89.221.239.2 90.156.232.41		864	category-social-media-ru	89.221.239.2 90.156.232.41
+xn--80asgb.xn--p1ai	domain	allow	185.180.201.1	185.180.201.1 89.221.239.1 90.156.232.4		857	category-social-media-ru	185.180.201.1 89.221.239.1 90.156.232.4
+xn--e1aigb.xn--p1ai	domain	allow	185.180.201.1	185.180.201.1 89.221.239.1 90.156.232.4		894	category-social-media-ru	185.180.201.1 89.221.239.1 90.156.232.4
+xray.mail.ru	domain	allow	95.163.59.194	95.163.59.194		365	category-social-media-ru	95.163.59.194
+apiok.ru	domain	allow	185.16.148.105	185.16.148.105 5.61.23.12		592	category-social-media-ru	185.16.148.105 5.61.23.12
+boosty.to	domain	allow	95.181.179.160	95.181.179.160		742	category-social-media-ru	95.181.179.160
+donationalerts.com	domain	allow	95.181.179.165	95.181.179.165		463	category-social-media-ru	95.181.179.165
+odkl.ru	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		763	category-social-media-ru	217.20.157.145 5.61.21.121
+odnoklasniki.by	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		707	category-social-media-ru	217.20.157.145 5.61.21.121
+odnoklassniki.am	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		741	category-social-media-ru	217.20.157.145 5.61.21.121
+odnoklassniki.by	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		728	category-social-media-ru	217.20.157.145 5.61.21.121
+odnoklassniki.eu	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		682	category-social-media-ru	217.20.157.145 5.61.21.121
+odnoklassniki.lv	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		670	category-social-media-ru	217.20.157.145 5.61.21.121
+odnoklassniki.ru	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		618	category-social-media-ru	217.20.157.145 5.61.21.121
+odnoklassniki.tj	domain	allow	217.20.157.145	217.20.157.145 5.61.21.121		850	category-social-media-ru	217.20.157.145 5.61.21.121
+ok.me	domain	allow	217.20.156.11	217.20.155.6 217.20.156.11 5.61.23.4		13007	category-social-media-ru	217.20.156.11 5.61.23.4
+oktech.ru	domain	allow	217.20.147.7	217.20.147.7 217.20.152.226 217.20.155.82 217.20.156.72		1186	category-social-media-ru	217.20.147.7 217.20.152.226 217.20.155.82 217.20.156.72
+userapi.ru	domain	allow	87.240.129.187	87.240.129.187 87.240.190.64		868	category-social-media-ru	87.240.129.187 87.240.190.64
+vkcdnservice.com	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1933	category-social-media-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+vkclips.app	domain	allow	87.240.129.187	87.240.129.187 87.240.132.64		876	category-social-media-ru	87.240.129.187 87.240.132.64
+vkontakte.com	domain	allow	95.142.192.76	95.142.192.76		440	category-social-media-ru	95.142.192.76
+vkpay.app	domain	allow	95.163.39.86	95.163.39.86 95.163.39.87		4979	category-social-media-ru	95.163.39.86 95.163.39.87
+vkpay.com	domain	allow	95.163.39.86	95.163.39.86 95.163.39.87		4952	category-social-media-ru	95.163.39.86 95.163.39.87
+vkpay.io	domain	allow	95.163.39.87	95.163.39.87		2760	category-social-media-ru	95.163.39.87
+vkpay.ru	domain	allow	95.163.39.87	95.163.39.87		2132	category-social-media-ru	95.163.39.87
+vkuserlive.net	domain	allow	87.240.129.187	87.240.129.187 87.240.190.64		746	category-social-media-ru	87.240.129.187 87.240.190.64
+setka.ru	domain	allow	94.124.200.0	94.124.200.0		629	category-social-media-ru	94.124.200.0
+championat.com	domain	allow	81.19.86.0	81.19.86.0 81.19.86.1 81.19.86.2		891	category-sport-ru	81.19.86.0 81.19.86.1 81.19.86.2
+khl.ru	domain	allow	109.238.88.141	109.238.88.141		404	category-sport-ru	109.238.88.141
+sport-express.ru	domain	allow	95.129.236.96	95.129.236.96		408	category-sport-ru	95.129.236.96
+rfs.ru	domain	blocked_timeout	178.176.229.212	178.176.229.212	tcp connect timeout; попыток: 2	64206	category-sport-ru	
+betboom.ru	domain	allow	178.248.232.165	178.248.232.165 178.248.232.25		594	category-sport-ru	178.248.232.165 178.248.232.25
+fon.bet	domain	allow	185.169.155.31	185.169.155.31		327	category-sport-ru	185.169.155.31
+rutube.sport	domain	allow	178.248.237.55	178.248.237.55 185.71.67.50		2190	category-sport-ru	178.248.237.55 185.71.67.50
+worldcuprussia.com	domain	allow	89.191.237.182	185.79.236.168 89.191.237.182		8449	category-sport-ru	89.191.237.182
+zenit.ru	domain	allow	185.71.64.169	185.71.64.169		363	category-sport-ru	185.71.64.169
+ligastavok.ru	domain	allow	178.248.232.191	178.248.232.191		412	category-sport-ru	178.248.232.191
+vk-stadium.ru	domain	allow	185.215.4.26	185.215.4.26		393	category-sport-ru	185.215.4.26
+sportmail.ru	domain	allow	185.180.201.199	185.180.201.199		434	category-sport-ru	185.180.201.199
+winline.ru	domain	blocked_timeout	178.248.237.177	178.248.237.177	tcp connect timeout; попыток: 2	64217	category-sport-ru	
+winlinebet.ru	domain	blocked_timeout	178.248.237.177	178.248.237.177	tcp connect timeout; попыток: 2	64287	category-sport-ru	
+24h.tv	domain	blocked_timeout	178.248.235.155	178.248.235.155	tcp connect timeout; попыток: 2	64294	category-streaming-ru	
+beeline.tv	domain	blocked_timeout	80.243.79.211	80.243.79.211	tcp connect timeout; попыток: 2	64492	category-streaming-ru	
+beepopcorn.ru	domain	blocked_timeout	80.243.79.232	80.243.79.230 80.243.79.231 80.243.79.232	tcp connect timeout; попыток: 2	192512	category-streaming-ru	
+ivi.ru	domain	allow	80.67.43.1	80.67.43.1 80.67.43.33 80.67.43.65		801	category-streaming-ru	80.67.43.1 80.67.43.33 80.67.43.65
+ivi.tv	domain	allow	80.67.43.1	80.67.43.1 80.67.43.33 80.67.43.65		732	category-streaming-ru	80.67.43.1 80.67.43.33 80.67.43.65
+kinopoisk-ru.clstorage.net	domain	allow	87.250.251.92	87.250.251.92		466	category-streaming-ru	87.250.251.92
+kinopoisk.ru	domain	allow	213.180.199.9	213.180.199.9		376	category-streaming-ru	213.180.199.9
+kp-configs-smart-tv.s3.eu-central-1.amazonaws.com	domain	blocked_timeout	52.219.171.146	3.5.122.111 3.5.122.157 3.5.122.170 3.5.137.159 3.5.137.168 3.5.139.148 52.219.140.16 52.219.171.146	tcp connect timeout; попыток: 2	513305	category-streaming-ru	
+okko.sport	domain	allow	109.238.90.217	109.238.90.217		402	category-streaming-ru	109.238.90.217
+okko.tv	domain	allow	185.169.155.118	185.169.155.118		402	category-streaming-ru	185.169.155.118
+okkoapi.tv	domain	allow	31.132.34.2	31.132.34.2		381	category-streaming-ru	31.132.34.2
+playfamily.ru	domain	allow	178.18.218.7	178.18.218.7		391	category-streaming-ru	178.18.218.7
+premier.one	domain	allow	185.65.149.69	155.212.235.231 185.65.149.69		8455	category-streaming-ru	185.65.149.69
+rutube.ru	domain	allow	109.238.90.239	109.238.90.239 178.248.233.148		723	category-streaming-ru	109.238.90.239 178.248.233.148
+rutubelist.ru	domain	allow	89.248.230.8	89.248.230.8	TLS ok, HTTP/2 error from server	304	category-streaming-ru	89.248.230.8
+smotrim.ru	domain	allow	178.248.234.241	178.248.234.241		420	category-streaming-ru	178.248.234.241
+vkuseraudio.com	domain	allow	87.240.129.187	87.240.129.187		2011	category-streaming-ru	87.240.129.187
+vkuseraudio.net	domain	allow	87.240.129.187	87.240.129.187		416	category-streaming-ru	87.240.129.187
+vkuseraudio.ru	domain	allow	87.240.129.187	87.240.129.187		557	category-streaming-ru	87.240.129.187
+vkuservideo.com	domain	allow	87.240.129.187	87.240.129.187		924	category-streaming-ru	87.240.129.187
+vkuservideo.net	domain	allow	87.240.129.187	87.240.129.187		456	category-streaming-ru	87.240.129.187
+vkuservideo.ru	domain	allow	87.240.129.187	87.240.129.187		2274	category-streaming-ru	87.240.129.187
+vkvideo.ru	domain	allow	87.240.129.133	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194		1871	category-streaming-ru	87.240.129.133 87.240.132.67 87.240.132.72 87.240.132.78 87.240.137.164 93.186.225.194
+wink.am	domain	allow	212.193.153.157	212.193.153.157		869	category-streaming-ru	212.193.153.157
+wink.ru	domain	allow	212.193.153.133	212.193.153.133 212.193.153.141 212.193.153.154 37.220.163.129 37.220.163.130 37.220.163.151 37.220.163.152 37.220.163.156 37.220.165.244		4985	category-streaming-ru	212.193.153.133 212.193.153.141 212.193.153.154 37.220.163.129 37.220.163.130 37.220.163.151 37.220.163.152 37.220.163.156 37.220.165.244
+boom.ru	domain	allow	87.240.129.191	87.240.129.191 87.240.190.66		909	category-streaming-ru	87.240.129.191 87.240.190.66
+zvuk-b2b.com	domain	allow	185.215.4.42	185.215.4.42		642	category-streaming-ru	185.215.4.42
+zvuk.com	domain	allow	91.221.164.24	91.221.164.24		382	category-streaming-ru	91.221.164.24
+kion.ru	domain	allow	185.65.148.187	185.65.148.187		1345	category-streaming-ru	185.65.148.187
+start.ru	domain	blocked_timeout	185.243.86.7	185.243.86.7	tcp connect timeout; попыток: 2	64223	category-streaming-ru	
+more.tv	domain	allow	212.193.153.131	212.193.153.131 212.193.153.139		1059	category-streaming-ru	212.193.153.131 212.193.153.139
+amediateka.ru	domain	blocked_timeout	3.174.113.86	3.174.113.35 3.174.113.66 3.174.113.68 3.174.113.86	tcp connect timeout; попыток: 2	256721	category-streaming-ru	
+viju.ru	domain	blocked_timeout	178.248.237.198	178.248.237.198	tcp connect timeout; попыток: 2	64325	category-streaming-ru	
+viju.tv	domain	blocked_timeout	178.248.237.198	178.248.237.198	tcp connect timeout; попыток: 2	64302	category-streaming-ru	
+bookmate.ru	domain	allow	87.250.254.107	87.250.254.107		399	category-streaming-ru	87.250.254.107
+khangar.net	domain	allow	185.79.236.160	185.79.236.160 89.191.237.183		586	category-streaming-ru	185.79.236.160 89.191.237.183
+vkplay.live	domain	allow	89.221.236.4	89.221.236.4		2543	category-streaming-ru	89.221.236.4
+vkplay.ru	domain	allow	95.163.61.43	95.163.61.43		348	category-streaming-ru	95.163.61.43
+ivicdn.tv	domain	allow	80.67.43.1	80.67.43.1 80.67.43.33 80.67.43.65		810	category-streaming-ru	80.67.43.1 80.67.43.33 80.67.43.65
+1cloud.ru	domain	allow	178.248.236.173	178.248.236.173		515	category-telecom-ru	178.248.236.173
+beeline.ru	domain	allow	217.118.87.98	217.118.87.98		445	category-telecom-ru	217.118.87.98
+fastvps.ru	domain	allow	185.71.67.74	185.71.67.74		422	category-telecom-ru	185.71.67.74
+megafon.ru	domain	allow	178.177.13.149	178.177.13.149 188.162.60.210		799	category-telecom-ru	178.177.13.149 188.162.60.210
+mgfn.ru	domain	allow	178.177.13.149	178.177.13.149 188.162.60.210		676	category-telecom-ru	178.177.13.149 188.162.60.210
+motivtelecom.ru	domain	allow	217.148.54.180	217.148.54.180		649	category-telecom-ru	217.148.54.180
+a.mts.ru	domain	allow	213.87.47.6	213.87.47.6		370	category-telecom-ru	213.87.47.6
+mts.ru	domain	allow	178.248.238.27	178.248.238.27		502	category-telecom-ru	178.248.238.27
+mymts.ru	domain	allow	178.248.238.27	178.248.238.27		386	category-telecom-ru	178.248.238.27
+nextmobile.ru	domain	allow	92.246.149.217	92.246.149.217		664	category-telecom-ru	92.246.149.217
+qms.ru	domain	allow	87.226.249.86	87.226.249.86		449	category-telecom-ru	87.226.249.86
+rostelecom.ru	domain	allow	87.226.162.216	87.226.162.216		368	category-telecom-ru	87.226.162.216
+rt.ru	domain	allow	87.226.162.216	87.226.162.216		435	category-telecom-ru	87.226.162.216
+sberbank-tele.com	domain	allow	185.163.159.146	185.163.159.146		379	category-telecom-ru	185.163.159.146
+sbermobile.ru	domain	allow	185.163.159.108	185.163.159.108		923	category-telecom-ru	185.163.159.108
+t2.ru	domain	allow	212.193.152.80	212.193.152.80 37.220.161.251 37.220.161.64 37.220.163.23		1210	category-telecom-ru	212.193.152.80 37.220.161.251 37.220.161.64 37.220.163.23
+tele2.ru	domain	allow	212.193.152.137	212.193.152.137 212.193.152.85 37.220.161.200 37.220.161.212		1063	category-telecom-ru	212.193.152.137 212.193.152.85 37.220.161.200 37.220.161.212
+ertelecom.ru	domain	allow	91.221.164.66	91.221.164.66		1335	category-telecom-ru	91.221.164.66
+vtbmobile.ru	domain	allow	178.248.232.252	178.248.232.252		326	category-telecom-ru	178.248.232.252
+scartel.ru	domain	allow	178.177.13.149	178.177.13.149 188.162.60.210		722	category-telecom-ru	178.177.13.149 188.162.60.210
+xn--80a9a4b.xn--p1ai	domain	allow	178.177.13.149	178.177.13.149 188.162.60.210		652	category-telecom-ru	178.177.13.149 188.162.60.210
+xn--80aj3b.xn--p1ai	domain	allow	178.177.13.149	178.177.13.149 188.162.60.210		661	category-telecom-ru	178.177.13.149 188.162.60.210
+xn--80arpq.xn--p1ai	domain	allow	178.177.13.149	178.177.13.149 188.162.60.210		722	category-telecom-ru	178.177.13.149 188.162.60.210
+yota.ru	domain	allow	178.177.13.241	178.177.13.241 188.170.66.75		584	category-telecom-ru	178.177.13.241 188.170.66.75
+yotagamer.ru	domain	allow	178.177.13.149	178.177.13.149 188.162.60.210		637	category-telecom-ru	178.177.13.149 188.162.60.210
+mgts.ru	domain	allow	195.178.108.240	195.178.108.240		477	category-telecom-ru	195.178.108.240
+dom.ru	domain	allow	194.190.0.234	194.190.0.234		442	category-telecom-ru	194.190.0.234
+ttk.ru	domain	blocked_timeout	62.33.186.12	62.33.186.12	tcp connect timeout; попыток: 2	64248	category-telecom-ru	
+volnamobile.ru	domain	allow	185.15.39.100	185.15.39.100		582	category-telecom-ru	185.15.39.100
+akado.ru	domain	allow	185.169.155.180	185.169.155.180		515	category-telecom-ru	185.169.155.180
+ufanet.ru	domain	blocked_timeout	81.30.199.238	81.30.199.238	tcp connect timeout; попыток: 2	64409	category-telecom-ru	
+mtt.ru	domain	blocked_timeout	185.200.242.8	185.200.242.8	tcp connect timeout; попыток: 2	64223	category-telecom-ru	
+tinkoffmobile.ru	domain	blocked_timeout	91.226.31.83	91.226.31.83	tcp connect timeout; попыток: 2	64299	category-telecom-ru	
+aeroflot.ru	domain	allow	195.209.82.227	195.209.82.227 195.209.82.84 212.193.153.14 212.193.153.166 37.220.161.51 37.220.163.4 37.220.163.9 37.220.165.164		2460	category-transport-ru	195.209.82.227 195.209.82.84 212.193.153.14 212.193.153.166 37.220.161.51 37.220.163.4 37.220.163.9 37.220.165.164
+dzvr.ru	domain	blocked_timeout	188.43.103.240	188.43.103.240	tcp connect timeout; попыток: 2	64271	category-transport-ru	
+rzd-bonus.ru	domain	allow	185.71.67.111	185.71.67.111		571	category-transport-ru	185.71.67.111
+rzd.ru	domain	allow	212.164.138.120	212.164.138.120 212.164.138.121 212.164.138.122 212.164.138.123 212.164.138.124 212.164.138.125 212.164.138.126 212.164.138.127 212.164.138.128 212.164.138.129 212.164.138.130 212.164.138.131 212.164.140.170 212.164.140.180		20045	category-transport-ru	212.164.138.120 212.164.138.121 212.164.138.122 212.164.138.123 212.164.138.124 212.164.138.125 212.164.138.126 212.164.138.127 212.164.138.128 212.164.138.129 212.164.138.130 212.164.138.131
+grandtrain.ru	domain	allow	95.129.236.237	95.129.236.237		619	category-transport-ru	95.129.236.237
+taximaxim.ru	domain	allow	178.248.237.53	178.248.237.53		1290	category-transport-ru	178.248.237.53
+taxsee.ru	domain	allow	195.209.117.20	195.209.117.20		491	category-transport-ru	195.209.117.20
+mosmetro.ru	domain	allow	178.178.127.20	178.178.127.20		466	category-transport-ru	178.178.127.20
+pobeda.aero	domain	allow	194.190.0.152	194.190.0.152		646	category-transport-ru	194.190.0.152
+rossiya-airlines.com	domain	blocked_timeout	217.195.76.247	217.195.76.247	tcp connect timeout; попыток: 2	64349	category-transport-ru	
+flyredwings.com	domain	allow	91.215.43.65	91.215.43.65		785	category-transport-ru	91.215.43.65
+nordwind.aero	domain	allow	193.24.8.15	193.24.8.15		418	category-transport-ru	193.24.8.15
+uralairlines.ru	domain	blocked_timeout	178.248.239.188	178.248.239.188	tcp connect timeout; попыток: 2	64288	category-transport-ru	
+s7.ru	domain	allow	155.212.234.239	155.212.234.239		396	category-transport-ru	155.212.234.239
+mosgortrans.ru	domain	blocked_timeout	109.70.24.77	109.70.24.77	tcp connect timeout; попыток: 2	64299	category-transport-ru	
+azurair.ru	domain	allow	212.193.152.55	212.193.152.55 37.220.163.101 37.220.163.108 37.220.165.197		1535	category-transport-ru	212.193.152.55 37.220.163.101 37.220.163.108 37.220.165.197
+city-mobil.ru	domain	allow	185.169.155.2	185.169.155.2		473	category-transport-ru	185.169.155.2
+taxi.yandex.ru	domain	allow	37.9.112.5	37.9.112.5		986	category-transport-ru	37.9.112.5
+yandex.taxi	domain	allow	87.250.250.8	87.250.250.8		506	category-transport-ru	87.250.250.8
+fasten.ru	domain	allow	87.250.251.188	87.250.251.188		528	category-transport-ru	87.250.251.188
+vezet.ru	domain	allow	87.250.251.23	87.250.251.23		702	category-transport-ru	87.250.251.23
+jump.taxi	domain	allow	178.130.128.39	178.130.128.39		1319	category-transport-ru	178.130.128.39
+podorozhnik.spb.ru	domain	allow	62.89.202.115	62.89.202.115		456	category-transport-ru	62.89.202.115
+rutaxi.ru	domain	allow	87.250.251.23	87.250.251.23		504	category-transport-ru	87.250.251.23
+sbertroika.ru	domain	allow	185.215.4.43	185.215.4.43		419	category-transport-ru	185.215.4.43
+taxsee.com	domain	allow	195.209.117.20	195.209.117.20		559	category-transport-ru	195.209.117.20
+whoosh-bike.ru	domain	allow	185.215.4.20	185.215.4.20		425	category-transport-ru	185.215.4.20
+onetwotrip.com	domain	allow	185.65.148.238	185.65.148.238		819	category-travel-ru	185.65.148.238
+ostrovok.ru	domain	blocked_timeout	78.155.198.113	78.155.198.113	tcp connect timeout; попыток: 2	64231	category-travel-ru	
+sutochno.ru	domain	allow	194.190.0.245	194.190.0.245		515	category-travel-ru	194.190.0.245
+travel.yandex.ru	domain	allow	93.158.134.81	93.158.134.81		334	category-travel-ru	93.158.134.81
+yandex.travel	domain	allow	213.180.204.242	213.180.204.242		411	category-travel-ru	213.180.204.242
+tutu.ru	domain	allow	178.248.234.61	178.248.234.61		440	category-travel-ru	178.248.234.61
+ozon.travel	domain	allow	185.73.193.82	185.73.193.82 185.73.194.107		633	category-travel-ru	185.73.193.82 185.73.194.107
+booking-tec.ru	domain	allow	178.130.128.39	178.130.128.39		541	category-travel-ru	178.130.128.39
+travel-tec.ru	domain	allow	178.130.128.39	178.130.128.39		531	category-travel-ru	178.130.128.39
